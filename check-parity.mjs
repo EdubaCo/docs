@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 import { readdirSync, existsSync } from 'fs';
-import { join } from 'path';
+import { dirname, join } from 'path';
+import { fileURLToPath } from 'url';
 
-const ROOT = new URL('.', import.meta.url).pathname;
+const ROOT = dirname(fileURLToPath(import.meta.url));
 const I18N_DIR = join(ROOT, 'i18n');
 // Each English source tree and where its translations live under i18n/<locale>/ (the docs at /docs, the legal
 // pages at /legal).
