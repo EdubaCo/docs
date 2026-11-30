@@ -26,7 +26,7 @@ Create a new workflow called **Simple document review**. This example asks one p
 
    <img className="workflow-shot--dark" src="/img/workflow-guide/decision-en-dark.jpg" alt="Decision settings with outcome labels and values" />
 4. Add a **Branch** after the decision. Connect it to two **End** steps. Name the exits **Approved** and **Rejected**.
-5. On the Approved exit, enter `outcome = "approved"`. Make the Rejected exit the default. See [Conditions with FEEL](./workflow-feel.md).
+5. On the Approved exit, enter `outcome = "approved"`. Select the Rejected exit, open **Change element**, and choose **Default flow**. Leave its condition empty. See [Conditions with FEEL](./workflow-feel.md).
 6. Validate and fix any errors. Check the assignee, decision outcomes, branch exits, conditions, and reachable End steps. Publish the workflow.
 7. Create a task from the published workflow in **My Work** and choose a Responsible person. That person completes the decision. Open the run to check which path followed the result.
 8. Edit and publish another revision, then start a second task. The first task continues on the revision with which it started.
