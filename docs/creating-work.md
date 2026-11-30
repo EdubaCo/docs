@@ -22,3 +22,4 @@ Creating a task starts its governing workflow run. You need the `createTask` and
 Assignment is checked against the workspace's access rules, and the workflow determines where each step goes. If the workflow is no longer published, select another or ask an administrator to publish it. If creation or assignment is denied, ask an administrator to check your permissions and the workflow configuration.
 
 See [Your first task](./getting-started/your-first-task.md) for completing assigned work, and [Workflow designer](./workflow-designer.md) for preparing a workflow.
+For a guided example, see [Your first workflow](./workflow-first.md).
