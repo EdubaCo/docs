@@ -1,0 +1,27 @@
+---
+id: workflow-assignees
+slug: /workflow-designer/assignees
+title: Choosing an assignee
+sidebar_label: Choosing an assignee
+description: Decide who receives a human workflow step.
+---
+
+# Choosing an assignee
+
+Select a human step to choose who will receive it in **My Work**.
+
+<img className="workflow-shot--light" src="/img/workflow-guide/assignee-en-light.jpg" alt="The Decision panel with This task and Task responsible selected" />
+
+<img className="workflow-shot--dark" src="/img/workflow-guide/assignee-en-dark.jpg" alt="The Decision panel with This task and Task responsible selected" />
+
+| Choice | Who receives the step |
+| --- | --- |
+| This task | The person currently named Responsible or Reviewer on the task. Fill that slot before the step opens. |
+| Role | Current holders of the role throughout the workspace. A role is not restricted to the project's team. |
+| User | One selected person. |
+| Group | Members of the selected group. |
+| Dynamic | A person determined from data produced while the workflow runs. |
+| Rule | A configured assignment rule. |
+| Advanced | A structured assignment for cases the other choices cannot express. |
+
+**Assign team** lets an authorized person set the task's Responsible and Reviewer before later steps use those slots. If a selected slot is empty when a step starts, nobody receives it. For a first workflow, choose the Responsible person when creating the task.
