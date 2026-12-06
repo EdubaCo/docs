@@ -87,7 +87,7 @@ site in the browser's site settings, then switch the device on again.
 Push travels through your browser's own service (Google for Chrome and Android,
 Mozilla for Firefox, Apple for Safari and iPhone). The message is encrypted, so
 that service sees only that a message was sent to your device. See the
-[privacy policy](../legal/privacy.md).
+[privacy policy](/legal/privacy).
 
 ### For administrators of a self-hosted install
 
