@@ -13,6 +13,58 @@
   "homepage.gettingStarted.link": {
     "message": "شروع کار"
   },
+  "homepage.card.start.title": {
+    "message": "شروع کار",
+    "description": "Homepage card title"
+  },
+  "homepage.card.start.body": {
+    "message": "بفهمید Eduba چیست و در چند دقیقه نخستین وظیفه‌تان را انجام دهید.",
+    "description": "Homepage card text"
+  },
+  "homepage.card.work.title": {
+    "message": "کارهای من",
+    "description": "Homepage card title"
+  },
+  "homepage.card.work.body": {
+    "message": "ببینید چه چیزی منتظر شماست، وظیفه را باز کنید و تمامش کنید.",
+    "description": "Homepage card text"
+  },
+  "homepage.card.workflows.title": {
+    "message": "طراح گردش‌کار",
+    "description": "Homepage card title"
+  },
+  "homepage.card.workflows.body": {
+    "message": "مسیر کار را بین افراد، نقش‌ها و سامانه‌ها طراحی کنید.",
+    "description": "Homepage card text"
+  },
+  "homepage.card.notifications.title": {
+    "message": "اعلان‌ها",
+    "description": "Homepage card title"
+  },
+  "homepage.card.notifications.body": {
+    "message": "انتخاب کنید چه چیزی در برنامه، با ایمیل و به صورت اعلان فوری به شما برسد.",
+    "description": "Homepage card text"
+  },
+  "homepage.card.settings.title": {
+    "message": "تنظیمات",
+    "description": "Homepage card title"
+  },
+  "homepage.card.settings.body": {
+    "message": "رمز عبور، ورود و تنظیمات فضای کاری را مدیریت کنید.",
+    "description": "Homepage card text"
+  },
+  "homepage.card.releases.title": {
+    "message": "یادداشت‌های انتشار",
+    "description": "Homepage card title"
+  },
+  "homepage.card.releases.body": {
+    "message": "ببینید در هر نسخه چه چیزی تغییر کرده است.",
+    "description": "Homepage card text"
+  },
+  "homepage.more": {
+    "message": "مطالب دیگر",
+    "description": "Homepage heading above the topic cards"
+  },
   "articleFeedback.prompt": {
     "message": "اشتباهی دیدید؟ درخواست تغییر بدهید.",
     "description": "Prompt above the article feedback control"
