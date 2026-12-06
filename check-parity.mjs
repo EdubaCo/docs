@@ -6,10 +6,11 @@ import { fileURLToPath } from 'url';
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const I18N_DIR = join(ROOT, 'i18n');
 // Each English source tree and where its translations live under i18n/<locale>/ (the docs at /docs, the legal
-// pages at /legal).
+// pages at /legal, the release notes at /release-notes).
 const TREES = [
   { src: 'docs', tr: 'docusaurus-plugin-content-docs/current' },
   { src: 'legal', tr: 'docusaurus-plugin-content-docs-legal/current' },
+  { src: 'release-notes', tr: 'docusaurus-plugin-content-docs-release-notes/current' },
 ];
 
 function walkMd(dir, base) {
