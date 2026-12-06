@@ -4,7 +4,7 @@ slug: /notifications
 title: Notifications
 sidebar_label: Notifications
 sidebar_position: 11.5
-description: Track real-time in-app alerts, review the notification feed, and configure per-event email and in-app delivery preferences.
+description: Track real-time in-app alerts, review the notification feed, and choose per-event in-app, email and push delivery.
 ---
 
 # Notifications
@@ -12,8 +12,8 @@ description: Track real-time in-app alerts, review the notification feed, and co
 Eduba notifies you as work moves through your workspace — when a step lands in
 your inbox, an SLA deadline approaches, a run fails, a referenced standard
 updates, or a customer revision resets a task. Notifications appear in real time
-in the top-bar bell and can also be delivered by email according to your
-preferences.
+in the top-bar bell and can also reach you by email or as push notifications on
+your phone or computer, according to your preferences.
 
 ## The notification bell and feed
 
@@ -47,9 +47,62 @@ Open **Settings → Notifications** to choose how each event type reaches you:
   workspace email delivery is configured).
 - **Muted** — suppresses notifications for that event type.
 
-Each change saves automatically. If emails do not arrive even when **In-app
+The email has an **View in Eduba** button that opens the task or run the
+notification is about. Each change saves automatically. If emails do not arrive even when **In-app
 and email** is selected, ask a workspace administrator to verify outbound email
 (SMTP) configuration.
+
+## Push notifications
+
+Push notifications reach your phone or computer even when Eduba is closed. They
+show the same title and text as the email, in your language. If you do not see
+a **Push notifications** card under **Settings → Notifications**, your
+workspace does not offer push yet; ask your administrator.
+
+### Turn push on for a device
+
+1. Open **Settings → Notifications** on the device. On an iPhone or iPad, first
+   add Eduba to your Home Screen (**Share → Add to Home Screen**) and open it
+   from there; iOS delivers push only to an installed app.
+2. Switch on **Get push notifications on this device** and allow notifications
+   when your browser asks. Eduba asks only when you switch it on.
+3. In the **Push** column, choose which events notify you. Events that need you to act
+   (task assigned, task due soon, review requested, workflow failed, a step
+   without an assignee, failed or escalated) push by default; the others are
+   off. An event set to **Muted** never pushes, and its box stays locked.
+
+### What you get
+
+- Tapping a notification opens the exact task or run and marks it read. If Eduba
+  is already open, it comes to the front.
+- A newer push about the same step replaces the earlier one on your device.
+- While you are looking at Eduba, no push is shown; the bell already tells you.
+
+### Remove a device or fix a block
+
+Under **Your devices**, select **Remove** next to a device to stop push there.
+If this browser shows that notifications are blocked, allow them for the Eduba
+site in the browser's site settings, then switch the device on again.
+
+Push travels through your browser's own service (Google for Chrome and Android,
+Mozilla for Firefox, Apple for Safari and iPhone). The message is encrypted, so
+that service sees only that a message was sent to your device. See the
+[privacy policy](../legal/privacy.md).
+
+### For administrators of a self-hosted install
+
+Push is off until you set `WEB_PUSH_ENABLED=true` for both the API and the worker. Then:
+
+- The worker must reach `fcm.googleapis.com`, `updates.push.services.mozilla.com`
+  and `web.push.apple.com` over HTTPS; behind a filtered network, set
+  `WEB_PUSH_PROXY` for the worker.
+- The platform creates its push key pair the first time it is needed and keeps it
+  encrypted in the platform database. `WEB_PUSH_VAPID_PUBLIC_KEY` and
+  `WEB_PUSH_VAPID_PRIVATE_KEY` supply your own. `WEB_PUSH_SUBJECT` is the contact
+  address sent to the browser services (default: `EMAIL_FROM`).
+- Replacing the key pair makes every device subscribe again; people's devices do
+  this quietly the next time they open Eduba.
+- Leave `WEB_PUSH_ENABLED` blank to turn push off again.
 
 ## Related
 
