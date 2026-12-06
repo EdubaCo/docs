@@ -10,7 +10,7 @@ description: What personal data Eduba collects, why, where it is kept, for how l
 # Privacy policy
 
 :::warning Draft
-Draft, version 0.1, last updated 2026-11-25. This text is incomplete: the bracketed parts are still to be filled in.
+Draft, version 0.1, last updated 2026-12-06. This text is incomplete: the bracketed parts are still to be filled in.
 :::
 
 This policy covers the Eduba service: the workspaces we host for companies, the access-request form, and this documentation site.
@@ -34,6 +34,7 @@ Your name and work e-mail, and if you give them, your company, team size and mes
 
 - **Your account:** your name, your e-mail, your roles and groups, and the settings you choose. Your password is stored only as a one-way hash (argon2id). If you turn on two-step sign-in, its authenticator secret is stored encrypted.
 - **Sign-in sessions:** a random session token with its expiry time.
+- **Push devices (only if you turn on push):** for each device, the address your browser's push service gives it, the encryption keys for it (stored encrypted), the browser and system name, and when it was added and last used.
 - **Audit log:** a record of actions in the workspace (who did what, and when), including successful and failed sign-ins.
 - **Workspace content:** what your company puts in Eduba, such as tasks, workflows and their runs, documents, uploaded files and comments.
 
@@ -67,6 +68,10 @@ You can change both choices at any time in **Settings → Privacy**.
 
 Some plans include AI features, such as the workflow assistant and AI review steps. When someone in your workspace uses one, the text it needs is sent to an AI provider to produce the answer. On Eduba's service the default provider is Anthropic. Where your plan allows, your workspace admin can set your company's own provider instead; that provider then receives the text.
 
+## Push notifications (opt-in)
+
+If the service offers push notifications and you switch them on for a device in **Settings → Notifications**, we send notifications to that device through your browser's push service: Google (Chrome and Android), Mozilla (Firefox) or Apple (Safari and iPhone). Each message is encrypted so that only your device can read it. The push service sees the device's address, the size of the message and when it was sent. Nothing is sent to a device you have not added. Remove a device in the same place to stop it.
+
 ## E-mail
 
 We send e-mail from our own mail server: invitations, sign-in and password-reset links, workflow notifications, and replies to access requests.
@@ -79,12 +84,13 @@ If your company connects its own database, file storage or mailbox to its worksp
 
 ## Who else receives data
 
-We do not sell personal data and do not use it for advertising. Only these two services receive personal data from us:
+We do not sell personal data and do not use it for advertising. Only these three services receive personal data from us:
 
 | Who | What for | When |
 |---|---|---|
 | PostHog Inc. (EU region) | Usage analytics | Only if you opt in |
 | Anthropic | AI features | Only when someone in your workspace uses an AI feature, and your workspace uses the default provider |
+| Your browser's push service (Google, Mozilla or Apple) | Delivering push notifications to your device, encrypted | Only for a device where you switched push on |
 
 We may also disclose data when the law requires it.
 
