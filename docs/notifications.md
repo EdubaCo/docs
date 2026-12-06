@@ -47,7 +47,7 @@ Open **Settings → Notifications** to choose how each event type reaches you:
   workspace email delivery is configured).
 - **Muted** — suppresses notifications for that event type.
 
-The email has an **View in Eduba** button that opens the task or run the
+The email has a **View in Eduba** button that opens the task or run the
 notification is about. Each change saves automatically. If emails do not arrive even when **In-app
 and email** is selected, ask a workspace administrator to verify outbound email
 (SMTP) configuration.
