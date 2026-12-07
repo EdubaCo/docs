@@ -109,7 +109,7 @@ curl -sS https://your-tenant.example.com/api/v1/mcp \
 
 `call_api` در این حالت‌ها رد می‌کند:
 
-- `404 unknown_operation`: چنین `operationId`ای وجود ندارد.
+- `404 unknown_operation`: چنین `operationId`ای در سیستم نیست.
 - `403 not_over_token`: توکن هیچ‌وقت نمی‌تواند آن را صدا بزند. پاسخ دلیلش را می‌گوید.
 - `403 token_scope`: عملیات نوشتن با توکن فقط خواندن.
 - `400 validation_failed`: پارامترهای مسیر، کوئری یا بدنه نمی‌خوانند.
