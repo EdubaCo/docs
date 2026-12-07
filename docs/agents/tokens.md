@@ -41,19 +41,24 @@ The token list shows each token's name, last four characters, access, last use, 
 
 ## What a token can never do
 
-{/* To update for E1.38-272: replace this list with the final session-only list. */}
+A token can do whatever its machine user's roles allow, in the web app's own terms, except the actions below. These need a signed-in person, and the API refuses a token on them:
 
-A token can do whatever its machine user's roles allow, except these actions, which need a signed-in person:
-
-- Use `/auth` or `/admin` routes.
-- Create, rotate, revoke or list tokens.
-- Change roles, set or reset a password, or erase a member.
-- Complete, claim or delegate a step.
-- Confirm a proposal of the in-app assistant.
+- Sign in, and a person's own session, password and MFA.
+- OAuth sign-in, and the platform admin area.
+- Create, rotate, revoke or list API tokens.
+- Change role assignments or role definitions.
+- Set or reset a password, revoke an invite, or erase a person.
+- Administer accounts: machine users, bulk import, deactivating, reactivating or retiring a member.
+- Complete, claim, release, reassign, escalate or delegate a step.
+- Change tenant security, MFA and SSO settings.
+- Change settings that hold or return credentials: secrets, storage, database, connectors, the AI provider and the generic settings.
+- Create share links.
+- Use the in-app assistant, confirm its proposals, or use the designer's AI helper.
+- Manage Web Push subscriptions.
 
 An invite sent over a token also cannot carry a password, the `tenant_admin` role or any role that manages users, and it goes out by e-mail only: the response never carries the invite link.
 
-A route that is session-only in the [OpenAPI document](./rest-reference.md) refuses tokens.
+Passing this list is only the first check. The route then checks the machine user's own roles, exactly as it would for a person holding them. A route that is session-only in the [OpenAPI document](./rest-reference.md) answers a token with `403 not_over_token`.
 
 ## Audit trail
 

@@ -31,9 +31,10 @@ An error body is `{ "error": "message", "code": "stable_code" }`. The message ca
 | `token_scope` | 403 | A Read only token tried to change something |
 | `session_only` | 403 | The action needs a signed-in person, never a token |
 | `tenant_admin_only` | 403 | Only the workspace administrator may do this |
-| `not_over_token` | 403 | An invite over a token asked for a password, `tenant_admin` or a role that manages users |
+| `not_over_token` | 403 | Tokens may never do this: the route is session-only, or an invite asked for a password, `tenant_admin` or a role that manages users |
 | `forbidden` | 403 | The machine user lacks the role or right for this call |
 | `mcp_disabled` | 403 | MCP is not switched on for this workspace, or the plan is not Enterprise |
+| `mcp_requires_enterprise` | 402 | An administrator tried to switch MCP on below the Enterprise plan |
 | `rate_limited` | 429 | More than 600 requests a minute for this token |
 
 ## Requests
@@ -46,6 +47,7 @@ An error body is `{ "error": "message", "code": "stable_code" }`. The message ca
 | `idempotency_key_with_password` | 400 | A request that sets a password cannot carry a key |
 | `idempotency_key_reused` | 409 | That key was used with a different body |
 | `not_found` | 404 | The id does not exist, or the machine user cannot see it |
+| `unknown_operation` | 404 | `call_api` or `describe_operation` got an `operationId` that does not exist |
 
 ## Workflows, projects and tasks
 

@@ -18,9 +18,9 @@ Use it as the reference for paths, parameters, request bodies and the error code
 
 ## Which operations take a token
 
-Each operation carries two marks.
+Every route declares what a token may do there, and the document shows it. Each operation carries two marks.
 
-- **`security`**: `bearer` appears next to `session` when the operation accepts an API token. An operation with only `session` is session-only and refuses tokens.
+- **`security`**: `bearer` appears next to `session` when the operation accepts an API token. An operation with only `session` is a `never` route: it is not callable with a token.
 - **`x-token-access`**: `read` means a Read only token may call it, whatever its method (a few reads are POST calls because their body is large). `write` means it needs a Read and write token.
 
 A token's machine user must also hold the roles the operation checks. A `write` operation called with a read token answers `403 token_scope`.

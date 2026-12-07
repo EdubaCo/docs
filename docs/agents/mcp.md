@@ -11,7 +11,7 @@ description: Connect an MCP client to Eduba and use every tool, including the tw
 The MCP server lets an AI assistant work in Eduba through a list of tools instead of raw HTTP calls.
 
 :::info Requirements
-MCP is available on the Enterprise plan, and only after it is switched on for the workspace. A workspace where it is off answers `403 mcp_disabled`. It takes an API token only: a session cookie gets `401 token_required`.
+MCP is available on the Enterprise plan only. A workspace administrator switches it on in **Settings → AI assistant**, with the **MCP server for agents** switch. Below Enterprise the switch answers `402 mcp_requires_enterprise`, and a workspace where MCP is off answers `403 mcp_disabled`. MCP takes an API token only: a session cookie gets `401 token_required`.
 :::
 
 ## Connect a client
@@ -81,31 +81,41 @@ Send a fresh `idempotencyKey` with `invite_member`, `create_project` and `start_
 
 ## Subflow tools
 
-{/* To update for E1.38-272: arguments and notes, once the tools are final. */}
+Subflows are reusable fragments of a workflow. Their tools mirror the workflow tools. A subflow `id` is a slug that starts with `sf_`, not a uuid.
 
-Subflows are reusable fragments of a workflow. They have their own tools, which work like the workflow tools.
-
-| Tool | Kind | What it does |
+| Tool | Arguments | Notes |
 |---|---|---|
-| `list_subflows` | read | Lists subflows |
-| `get_subflow` | read | Reads one subflow with its draft and revisions |
-| `validate_subflow` | read | Validates a subflow draft. Changes nothing |
-| `create_subflow` | write | Creates a new, empty subflow draft |
-| `save_subflow_draft` | write | Replaces a subflow draft |
-| `publish_subflow` | two calls | Publishes a draft as a new revision |
-| `reopen_subflow` | two calls | Opens a published subflow as a new draft |
+| `list_subflows` | `page?`, `pageSize?`, filters | Read |
+| `get_subflow` | `id` | Read. One subflow with its draft and revisions |
+| `validate_subflow` | `id`, `graph?`, `interface?`, `interfaceEdges?` | Read. With only `id` it validates the saved draft. Changes nothing |
+| `create_subflow` | `displayName`, `description?` | Write. Returns the `subflowId` |
+| `save_subflow_draft` | `id`, `interface`, `body`, `displayName?`, `description?` | Write. Replaces the draft |
+| `publish_subflow` | `id`, `acknowledgeCertifiedReview?`, `confirmationId?` | Two calls. The preview is `validate_subflow` |
+| `reopen_subflow` | `id`, `confirmationId?` | Two calls. The preview is `get_subflow` |
 
 ## Generic tools
 
-The named tools cover the common jobs. Three generic tools reach every other operation the machine user's roles allow, with the same checks as the REST API.
+The named tools cover the common jobs. Three generic tools reach every other operation that tokens may call, with the same checks as the REST API.
 
 | Tool | Arguments | What it does |
 |---|---|---|
-| `list_operations` | none | Lists the operations the token may call, by `operationId` |
-| `describe_operation` | `operationId` | Shows one operation's path parameters, query, body and whether it changes anything |
-| `call_api` | `operationId`, `pathParams?`, `query?`, `body?`, `idempotencyKey?`, `confirmationId?` | Calls the operation. An operation that needs confirmation follows the two-call rule below |
+| `list_operations` | `tag?` | Lists the operations the token may call, each with `operationId`, `method`, `path`, `summary`, `tag`, `access` and `confirm`. A Read only token sees read operations only |
+| `describe_operation` | `operationId` | Returns the operation's OpenAPI description |
+| `call_api` | `operationId`, `pathParams?`, `query?`, `body?`, `idempotencyKey?`, `confirmationId?` | Calls the operation as its REST route, with your token. It sends JSON only |
 
-Call `list_operations`, then `describe_operation`, then `call_api`. A Read only token can call read operations only, and a session-only operation is refused.
+Call `list_operations`, then `describe_operation`, then `call_api`.
+
+`call_api` needs two calls for every `DELETE`, and for every operation whose path ends in `/publish`, `/archive`, `/deprecate` or `/edit`. The first call stores the operation and answers with a `confirmationId`; send the same arguments with it to run the operation.
+
+`call_api` refuses with:
+
+- `404 unknown_operation`: there is no such `operationId`.
+- `403 not_over_token`: tokens may never call it. The answer says why.
+- `403 token_scope`: a write operation with a Read only token.
+- `400 validation_failed`: the path parameters, query or body do not fit.
+- `confirmation_*`: the confirmation is missing, used, expired or for other arguments.
+
+Any other refusal is the route's own answer.
 
 ## Confirm tools: two calls
 
