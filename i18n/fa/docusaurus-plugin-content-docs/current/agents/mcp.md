@@ -1,0 +1,127 @@
+---
+id: agent-mcp
+slug: /agents/mcp
+title: راه‌اندازی MCP و ابزارها
+sidebar_label: MCP و ابزارها
+description: یک کلاینت MCP را به Eduba وصل کنید و همهٔ ابزارها را به کار ببرید، از جمله تأیید دومرحله‌ای انتشار.
+---
+
+# راه‌اندازی MCP و ابزارها
+
+سرور MCP به دستیار هوش مصنوعی اجازه می‌دهد به‌جای فراخوانی‌های خام HTTP، با فهرستی از ابزارها در Eduba کار کند.
+
+:::info پیش‌نیازها
+MCP در طرح Enterprise در دسترس است، آن هم فقط بعد از اینکه برای فضای کاری روشن شود. فضای کاری‌ای که MCP در آن خاموش است `403 mcp_disabled` می‌دهد. MCP فقط توکن API می‌پذیرد؛ کوکی نشست `401 token_required` می‌گیرد.
+:::
+
+## وصل کردن کلاینت
+
+یک کلاینت MCP از نوع streamable HTTP را به `POST /api/v1/mcp` روی میزبان فضای کاری وصل کنید، با توکن و نام کوتاه فضای کاری در سرآیندها. سرور حالت ندارد (stateless)؛ هر درخواست مستقل است.
+
+```json
+{
+  "mcpServers": {
+    "eduba": {
+      "type": "http",
+      "url": "https://your-tenant.example.com/api/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer edb_YOUR_TOKEN",
+        "x-tenant-slug": "your-tenant"
+      }
+    }
+  }
+}
+```
+
+این شکل فایل `.mcp.json` در Claude Code است؛ کلاینت‌های دیگر نام فیلدها را متفاوت می‌نویسند اما همین سه چیز را لازم دارند. توکن را از متغیر محیطی یا ابزار مدیریت رمزها بخوانید و در فایلی که کامیت می‌شود ذخیره نکنید.
+
+برای آزمودن اتصال، فهرست ابزارها را دستی بگیرید:
+
+```bash
+curl -sS https://your-tenant.example.com/api/v1/mcp \
+  -H "authorization: Bearer edb_YOUR_TOKEN" \
+  -H "x-tenant-slug: your-tenant" \
+  -H "content-type: application/json" \
+  -H "accept: application/json, text/event-stream" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
+```
+
+توکن فقط خواندن فقط ابزارهای خواندن را می‌بیند و توکن خواندن و نوشتن همه را. هر توکن در دقیقه ۶۰۰ فراخوانی می‌تواند داشته باشد.
+
+## ابزارهای خواندن
+
+| ابزار | آرگومان‌ها | خروجی |
+|---|---|---|
+| `list_members` | `kind?` (`human` یا `machine`) | عضوها، با نقش‌هایی که می‌توان داد |
+| `find_member` | `email` | عضوی که این ایمیل را دارد، یا فهرست خالی |
+| `list_roles` | ندارد | نقش‌ها با تعداد عضو هر کدام |
+| `list_workflows` | `page?`، `pageSize?`، `status?` (`draft`، `published`، `archived`) | گردش‌کارها با وضعیت و اجراهای فعال |
+| `get_workflow` | `id` | یک گردش‌کار با پیش‌نویس و بازنگری‌هایش |
+| `validate_workflow` | `id`، `graph?` (BPMN XML) | یافته‌های اعتبارسنجی پیش‌نویس ذخیره‌شده یا XML ارسالی. چیزی را تغییر نمی‌دهد |
+| `get_run` | `runId` | وضعیت، گردش‌کار و مرحله‌های فعلی یک اجرا |
+| `get_run_timeline` | `runId`، `afterSeq?`، `limit?` (تا ۵۰۰) | خط زمانی اجرا، از قدیم به جدید |
+| `get_project_history` | `id`، `page?`، `pageSize?` | تصمیم‌ها، بازگشایی‌ها و بازنگری‌های یک پروژه |
+| `list_tasks` | `page?`، `pageSize?`، `projectId?`، `assigneeUserId?`، `status?` (`active`، `completed`، `cancelled`)، `hasRun?` (`'true'` یا `'false'`)، `priority?`، `ownerUnitId?`، `dueAfter?`، `dueBefore?` | وظیفه‌هایی که کاربر ماشینی اجازهٔ دیدنشان را دارد |
+| `search_docs`، `get_doc`، `list_docs` | `query` / `slug` / `section?`، و `locale?` | مستندات، اگر نصب شما آن را ارائه کند |
+
+## ابزارهای نوشتن
+
+ابزار نوشتن در یک فراخوانی اجرا می‌شود. هر کدام وضعیت و بدنهٔ مسیر REST را که اجرا کرده برمی‌گرداند.
+
+| ابزار | آرگومان‌ها | نکته |
+|---|---|---|
+| `invite_member` | `email`، `roleIds` (دست‌کم یکی)، `displayName?`، `idempotencyKey?` | فقط با ایمیل، بدون رمز عبور و بدون لینک دعوت. نقش `tenant_admin` و نقش‌های مدیریت کاربران را رد می‌کند |
+| `create_workflow_draft` | `name` | یک پیش‌نویس خالی تازه. اگر نام تکراری باشد `409 definition_name_taken` |
+| `save_workflow_draft` | `id`، `graph` (BPMN XML)، `expectedUpdatedAt?` | `updatedAt` آخرین خواندن را بفرستید؛ اگر بعد از آن کسی پیش‌نویس را تغییر داده باشد `409 stale_draft` می‌گیرید |
+| `create_project` | `name`، `customer?`، `projectType?`، `description?`، `workflowDefinitionId?`، `workflowRevisionId?`، `revisionSeriesId?`، `idempotencyKey?` | با `workflowDefinitionId` یک گردش‌کار منتشرشده را به پروژه وصل کنید |
+| `start_task` | `name`، `definitionId`، `revisionId?`، `projectId?`، `responsible?`، `reviewer?`، `description?`، `dueAt?`، `priority?`، `ownerUnitId?`، `variables?`، `idempotencyKey?` | `responsible` و `reviewer` به شکل `{ "type": "user", "userId": "..." }` هستند، یا `role` با `roleId`، یا `group` با `groupId` |
+| `upload_attachment` | `taskId`، `fileName`، `mimeType?`، `contentBase64` | تا ۴ مگابایت (MiB)، base64 استاندارد. `documentId`، `revisionId` و `revisionNumber` را برمی‌گرداند. همان `fileName` دوباره، بازنگری تازه‌ای اضافه می‌کند |
+
+برای `invite_member`، `create_project` و `start_task` یک `idempotencyKey` تازه بفرستید و اگر همان فراخوانی را تکرار می‌کنید، همان کلید را به کار ببرید.
+
+## ابزارهای زیرگردش
+
+{/* To update for E1.38-272: arguments and notes, once the tools are final. */}
+
+زیرگردش تکه‌ای از گردش‌کار است که می‌شود دوباره به کار برد. ابزارهای خودش را دارد و مثل ابزارهای گردش‌کار کار می‌کند.
+
+| ابزار | نوع | کارش |
+|---|---|---|
+| `list_subflows` | خواندن | زیرگردش‌ها را فهرست می‌کند |
+| `get_subflow` | خواندن | یک زیرگردش را با پیش‌نویس و بازنگری‌هایش می‌خواند |
+| `validate_subflow` | خواندن | پیش‌نویس زیرگردش را اعتبارسنجی می‌کند. چیزی را تغییر نمی‌دهد |
+| `create_subflow` | نوشتن | پیش‌نویس خالی تازه‌ای برای زیرگردش می‌سازد |
+| `save_subflow_draft` | نوشتن | پیش‌نویس زیرگردش را جایگزین می‌کند |
+| `publish_subflow` | دو فراخوانی | پیش‌نویس را به‌عنوان بازنگری تازه منتشر می‌کند |
+| `reopen_subflow` | دو فراخوانی | زیرگردش منتشرشده را به‌عنوان پیش‌نویس تازه باز می‌کند |
+
+## ابزارهای عمومی
+
+ابزارهای نام‌دار کارهای رایج را پوشش می‌دهند. سه ابزار عمومی به هر عملیات دیگری که نقش‌های کاربر ماشینی اجازه می‌دهند می‌رسند، با همان بررسی‌های REST API.
+
+| ابزار | آرگومان‌ها | کارش |
+|---|---|---|
+| `list_operations` | ندارد | عملیاتی را که توکن می‌تواند صدا بزند، با `operationId`، فهرست می‌کند |
+| `describe_operation` | `operationId` | پارامترهای مسیر، کوئری و بدنهٔ یک عملیات را نشان می‌دهد، و اینکه چیزی را تغییر می‌دهد یا نه |
+| `call_api` | `operationId`، `pathParams?`، `query?`، `body?`، `idempotencyKey?`، `confirmationId?` | عملیات را صدا می‌زند. عملیاتی که تأیید می‌خواهد از قاعدهٔ دو فراخوانی پایین پیروی می‌کند |
+
+اول `list_operations`، بعد `describe_operation` و بعد `call_api` را صدا بزنید. توکن فقط خواندن فقط عملیات خواندن را می‌تواند صدا بزند، و عملیاتی که فقط برای نشست است رد می‌شود.
+
+## ابزارهای تأییدی: دو فراخوانی
+
+`publish_workflow` (`id`، `graph?`)، `reopen_workflow` (`id`)، `publish_subflow` و `reopen_subflow` گردش‌کار یا زیرگردشی را تغییر می‌دهند که شاید مردم به آن تکیه کرده باشند، برای همین دو فراخوانی می‌خواهند.
+
+1. ابزار را صدا بزنید. چیزی تغییر نمی‌کند. پاسخ `confirmationRequired: true` است، با `confirmationId`، `expiresAt`، آرگومان‌ها و `preview`: نتیجهٔ اعتبارسنجی برای انتشار، یا خود گردش‌کار یا زیرگردش برای بازکردن دوباره.
+2. پیش‌نمایش را به یک نفر نشان دهید یا خودتان بررسی کنید. بعد ابزار را با **همان آرگومان‌ها** و `confirmationId` دوباره صدا بزنید.
+
+تأیید ۱۰ دقیقه اعتبار دارد، فقط یک بار کار می‌کند و به همان کاربر توکن، همان ابزار و همان آرگومان‌ها بسته است. شناسهٔ دیگر، آرگومان تغییرکرده، شناسهٔ استفاده‌شده یا منقضی‌شده رد می‌شود (`confirmation_not_found`، `confirmation_args_changed`، `confirmation_used`، `confirmation_expired`).
+
+انتشار گردش‌کاری که خطای اعتبارسنجی دارد با `422 publish_rejected` شکست می‌خورد، و انتشار چیزی که پیش‌نویس نیست با `409 not_draft`.
+
+:::warning محافظ است، نه قفل
+هر دو فراخوانی را یک توکن می‌فرستد، پس فراخوانی دوم جلوی اشتباه‌خواندن را می‌گیرد، نه جلوی عاملی با نیت بد را. [قواعد ایمنی](./safety.md) را ببینید.
+:::
+
+## خطای ابزار
+
+فراخوانی ناموفق ابزار `isError: true` برمی‌گرداند و متن آن JSON است: `{ "status": 409, "error": { "error": "message", "code": "stale_draft" } }`. `status` همان وضعیت REST است. صفحهٔ [خطاها](./errors.md) را ببینید.

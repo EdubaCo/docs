@@ -6,5 +6,9 @@
   "sidebar.docsSidebar.category.Getting started": {
     "message": "شروع کار",
     "description": "The label for category Getting started in sidebar docsSidebar"
+  },
+  "sidebar.docsSidebar.category.Agents and API": {
+    "message": "عامل‌ها و API",
+    "description": "The label for category Agents and API in sidebar docsSidebar"
   }
 }
