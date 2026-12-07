@@ -105,7 +105,7 @@ The named tools cover the common jobs. Three generic tools reach every other ope
 
 Call `list_operations`, then `describe_operation`, then `call_api`.
 
-`call_api` needs two calls for every `DELETE`, and for every operation whose path ends in `/publish`, `/archive`, `/deprecate` or `/edit`. The first call stores the operation and answers with a `confirmationId`; send the same arguments with it to run the operation.
+`call_api` needs two calls for every `DELETE`, for adding a rule to a role (`POST /roles/:id/rules`), and for every operation whose path ends in `/publish`, `/archive`, `/deprecate` or `/edit`. The first call stores the operation and answers with a `confirmationId`; send the same arguments with it to run the operation.
 
 `call_api` refuses with:
 

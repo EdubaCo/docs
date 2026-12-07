@@ -105,7 +105,7 @@ curl -sS https://your-tenant.example.com/api/v1/mcp \
 
 اول `list_operations`، بعد `describe_operation` و بعد `call_api` را صدا بزنید.
 
-`call_api` برای هر `DELETE` و هر عملیاتی که مسیرش به `/publish`، `/archive`، `/deprecate` یا `/edit` ختم شود دو فراخوانی می‌خواهد. فراخوانی اول عملیات را نگه می‌دارد و `confirmationId` می‌دهد؛ همان آرگومان‌ها را با آن بفرستید تا عملیات اجرا شود.
+`call_api` برای هر `DELETE`، برای افزودن قانون دسترسی به یک نقش (`POST /roles/:id/rules`) و برای هر عملیاتی که مسیرش به `/publish`، `/archive`، `/deprecate` یا `/edit` ختم شود دو فراخوانی می‌خواهد. فراخوانی اول عملیات را نگه می‌دارد و `confirmationId` می‌دهد؛ همان آرگومان‌ها را با آن بفرستید تا عملیات اجرا شود.
 
 `call_api` در این حالت‌ها رد می‌کند:
 

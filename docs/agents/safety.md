@@ -22,7 +22,8 @@ An agent that works fast can do a lot of damage fast. These rules keep it small.
 - Make one machine user per agent, with only the roles that agent needs. Roles are the ceiling for every token.
 - Start with a **Read only** token and move to **Read and write** only when the agent must change something.
 - Use short expiry dates and rotate tokens on a schedule. Revoke a token as soon as an agent is retired or you suspect a leak.
-- Eduba never lets a token act as the workspace administrator, set a password, change roles or erase a member. Do not look for ways around it.
+- Eduba never lets a token act as the workspace administrator, set a password, assign roles to members or erase a member. Do not look for ways around it.
+- A machine user that may manage users can also edit role definitions over a token, including a role it holds itself. Give that permission only to an agent that must edit roles.
 
 ## Keep secrets and personal data out of logs
 

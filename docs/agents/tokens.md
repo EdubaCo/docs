@@ -46,7 +46,7 @@ A token can do whatever its machine user's roles allow, in the web app's own ter
 - Sign in, and a person's own session, password and MFA.
 - OAuth sign-in, and the platform admin area.
 - Create, rotate, revoke or list API tokens.
-- Change role assignments or role definitions.
+- Change role assignments. Role definitions are open to a token whose machine user may manage users; adding a rule needs the two-call confirmation over MCP.
 - Set or reset a password, revoke an invite, or erase a person.
 - Administer accounts: machine users, bulk import, deactivating, reactivating or retiring a member.
 - Complete, claim, release, reassign, escalate or delegate a step.

@@ -19,7 +19,7 @@ An agent is a script or an AI assistant that works in Eduba without a browser. I
 - Read tasks, runs, run timelines and project history.
 - Call any other operation the machine user's roles allow, through the generic MCP tools or the REST API.
 
-An agent cannot sign in, manage tokens, change roles, set passwords, erase members, or complete, claim or delegate steps. [Tokens](./agents/tokens.md) lists everything a token can never do.
+An agent cannot sign in, manage tokens, assign roles to members, set passwords, erase members, or complete, claim or delegate steps. [Tokens](./agents/tokens.md) lists everything a token can never do.
 
 ## REST API or MCP
 
