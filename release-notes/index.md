@@ -10,6 +10,27 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.3.0 {#v0-3-0}
+
+*7 December 2026.*
+
+### New
+
+- **Unit heads.** A workspace administrator names the head of each unit in **Settings → Org chart**. The head can open the work of everyone in their unit and the units under it, open or completed, where that person created the task, is responsible for it or reviews it. The head can read that work but cannot change it.
+- **Team work.** Heads get a **Team work** page in Pro with their team's open and completed tasks, filtered by person, and a **My team** panel on the Easy home showing each report's open and overdue work.
+- **Changes from the assistant wait for you.** When you ask the assistant to change something, for example to create a project, it shows a card with the change. Nothing happens until you confirm it.
+- **Agents and API tokens.** Scripts and AI agents can work in Eduba as a machine user, with an API token that a workspace administrator creates under **Settings → Members**. A token can do only what the machine user's roles allow. The [agent guide](/docs/agents) explains tokens, the REST API, its OpenAPI description and the MCP server.
+- **MCP server.** On the Enterprise plan, an administrator can switch on the MCP server in **Settings → AI assistant**, so AI agents can read and build workflows and subflows, start tasks and more. Publishing, reopening and deleting take two calls: the agent sees what will change first.
+
+### Improved
+
+- The run inspector diagram no longer shows the bpmn.io logo.
+
+### For administrators
+
+- Set a member's password or revoke a pending invite from the member's menu in **Settings → Members**.
+- Every change to who can read whose work (a unit head, a move in the org chart, a member's unit) is written to the audit log, and the audit log says whether a change came from the web app, the API, MCP or the assistant.
+
 ## 0.2.0 {#v0-2-0}
 
 *7 December 2026.*
