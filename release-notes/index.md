@@ -17,6 +17,7 @@ What changed in each release, newest first. The user menu shows the version you 
 ### Fixed
 
 - If a step reaches you through a role, a group or a delegation, you can now attach files to the task and upload new revisions. Before, the upload button was shown but the upload was refused. The button now shows only when you may upload.
+- After you submit a step, the run page no longer stays on "Waiting" when a live update is lost: it refreshes itself within about 10 seconds. The run page and the task page now show the same step count.
 
 ## 0.4.0 {#v0-4-0}
 
