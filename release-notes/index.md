@@ -10,6 +10,25 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.5.0 {#v0-5-0}
+
+*8 December 2026.*
+
+### New
+
+- **The org chart is now a tree, and everyone can see it.** It draws your departments and teams from the top down, with each unit's head and members, and you can fold branches. On a phone it is an indented list. In Easy mode, open it from the account menu. Only people who manage members can change it.
+
+### Improved
+
+- **Settings shows only what you can change.** Most people now see the org chart and their own preferences. Members, roles, user groups, storage, subscription, email and the other administration pages appear only for those allowed to manage them.
+- When you pick a person, to assign a task, staff a step or delegate your work, you see their name and unit.
+- Other people's e-mail addresses, account status and roles are now visible only to those who manage them, in the app and through the API.
+
+### For administrators
+
+- API tokens and AI agents whose account may not manage members can no longer list members or roles (`list_members`, `find_member`, `list_roles`). Use `list_directory`, which returns names and units.
+- The general settings API no longer changes the workspace's sign-in security or appearance settings. Use **Settings → Access & audit** and **Settings → Branding**, or their own API routes.
+
 ## 0.4.1 {#v0-4-1}
 
 *8 December 2026.*
