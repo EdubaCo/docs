@@ -9,7 +9,7 @@ sourceFiles:
   - apps/web/src/features/settings/roles/RolesPage.tsx
   - apps/web/src/features/settings/org-chart/OrgChartPage.tsx
   - apps/web/src/features/settings/members/RoleMultiSelect.tsx
-sourceHash: c1b81fc441f11e95560e91137166435ee5e934b6c4ab4d8c765683260f732c57
+sourceHash: 0ba13ce94afcffc8226f7cc9cb0f1fa7caf6b434158fb80ecd024d950554ce58
 ---
 
 # نقش‌ها و چارت سازمانی
