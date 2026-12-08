@@ -10,6 +10,23 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.4.0 {#v0-4-0}
+
+*8 December 2026.*
+
+### New
+
+- **A review step.** Workflow designers can use the new **Review** block for a step that approves work or returns it. Whoever returns the work must write why, and the reason shows on the task and in the run inspector. The designer can also list earlier steps whose performer may not review them, so nobody approves their own work.
+
+### Improved
+
+- A deadline and its overdue reminder now work on every human step, including steps placed straight from the block palette. An escalation chain on such a step still runs only inside a subflow; the designer warns you when it will not run.
+- Decision steps that run side by side each keep their own result, so each path after them follows its own choice.
+
+### Fixed
+
+- Automated steps in a workspace could stop running when a workflow had two of them waiting at the same time. They now keep going.
+
 ## 0.3.0 {#v0-3-0}
 
 *7 December 2026.*
