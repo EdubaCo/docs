@@ -9,7 +9,7 @@ description: Personal preferences and workspace administration.
 
 # Settings
 
-**Settings** contains personal preferences and workspace administration. You see your personal preferences, the [org chart](./roles-org.md), and only the sections you have permission to change; which exist also depends on your plan and workspace configuration. Platform operators use a separate [back office](./app-admin.md).
+**Settings** contains personal preferences and workspace administration. The sections and actions you can use depend on your permissions, plan, and workspace configuration. Platform operators use a separate [back office](./app-admin.md).
 
 ## Personal preferences
 

@@ -52,10 +52,9 @@ curl -sS https://your-tenant.example.com/api/v1/mcp \
 
 | ابزار | آرگومان‌ها | خروجی |
 |---|---|---|
-| `list_directory` | `role?` | نام و واحد افراد، با نام نقش‌ها و گروه‌ها |
-| `list_members` | `kind?` (`human` یا `machine`) | عضوها، با نقش‌هایی که می‌توان داد. به `manageUsers` نیاز دارد |
-| `find_member` | `email` | عضوی که این ایمیل را دارد، یا فهرست خالی. به `manageUsers` نیاز دارد |
-| `list_roles` | ندارد | نقش‌ها با تعداد عضو هر کدام. به `manageUsers` نیاز دارد |
+| `list_members` | `kind?` (`human` یا `machine`) | عضوها، با نقش‌هایی که می‌توان داد |
+| `find_member` | `email` | عضوی که این ایمیل را دارد، یا فهرست خالی |
+| `list_roles` | ندارد | نقش‌ها با تعداد عضو هر کدام |
 | `list_workflows` | `page?`، `pageSize?`، `status?` (`draft`، `published`، `archived`) | گردش‌کارها با وضعیت و اجراهای فعال |
 | `get_workflow` | `id` | یک گردش‌کار با پیش‌نویس و بازنگری‌هایش |
 | `validate_workflow` | `id`، `graph?` (BPMN XML) | یافته‌های اعتبارسنجی پیش‌نویس ذخیره‌شده یا XML ارسالی. چیزی را تغییر نمی‌دهد |

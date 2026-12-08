@@ -52,10 +52,9 @@ A Read only token sees the read tools only. A Read and write token sees them all
 
 | Tool | Arguments | Returns |
 |---|---|---|
-| `list_directory` | `role?` | People by name and unit, with role and group names |
-| `list_members` | `kind?` (`human` or `machine`) | Members, with the roles you can assign. Needs `manageUsers` |
-| `find_member` | `email` | The member with that e-mail, or an empty list. Needs `manageUsers` |
-| `list_roles` | none | Roles with member counts. Needs `manageUsers` |
+| `list_members` | `kind?` (`human` or `machine`) | Members, with the roles you can assign |
+| `find_member` | `email` | The member with that e-mail, or an empty list |
+| `list_roles` | none | Roles with member counts |
 | `list_workflows` | `page?`, `pageSize?`, `status?` (`draft`, `published`, `archived`) | Workflows with status and active runs |
 | `get_workflow` | `id` | One workflow with its draft and revisions |
 | `validate_workflow` | `id`, `graph?` (BPMN XML) | Validation findings for the saved draft, or for the XML you pass. Changes nothing |
