@@ -10,6 +10,14 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.4.1 {#v0-4-1}
+
+*8 December 2026.*
+
+### Fixed
+
+- If a step reaches you through a role, a group or a delegation, you can now attach files to the task and upload new revisions. Before, the upload button was shown but the upload was refused. The button now shows only when you may upload.
+
 ## 0.4.0 {#v0-4-0}
 
 *8 December 2026.*
