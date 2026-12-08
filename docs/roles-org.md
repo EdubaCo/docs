@@ -9,7 +9,7 @@ sourceFiles:
   - apps/web/src/features/settings/roles/RolesPage.tsx
   - apps/web/src/features/settings/org-chart/OrgChartPage.tsx
   - apps/web/src/features/settings/members/RoleMultiSelect.tsx
-sourceHash: c1b81fc441f11e95560e91137166435ee5e934b6c4ab4d8c765683260f732c57
+sourceHash: 0ba13ce94afcffc8226f7cc9cb0f1fa7caf6b434158fb80ecd024d950554ce58
 ---
 
 # Roles and org chart
@@ -21,8 +21,9 @@ with system roles (`tenant_admin`, `workflow_admin`, `task_worker`,
 them to users through the members picker. [User groups](./groups.md) are separate assignment pools; membership does not grant roles.
 
 :::info Permission
-Managing roles and the org chart is a tenant-admin task and requires the
-**`manageUsers`** capability. See [Policy rules](./policy.md).
+Everyone can view the org chart. Managing roles and changing the org chart is a
+tenant-admin task and requires the **`manageUsers`** capability. See
+[Policy rules](./policy.md).
 :::
 
 ## The Roles screen
@@ -63,9 +64,21 @@ and type, and move members in and out of a unit through its manage-members
 dialog. The editor validates moves server-side so a unit can never become its
 own ancestor — the tree is always well-formed.
 
-Access to the org chart is permission-controlled, and changes require
-`manageUsers`. Its reporting structure feeds
-delegation, escalation, and a user's org tier elsewhere in the product.
+The reporting structure feeds delegation, escalation, and a user's org tier
+elsewhere in the product. A tenant admin can also name a **head** for a unit,
+who can read the work of everyone in it and in the units under it.
+
+## Reading the org chart
+
+Every user can open the org chart, in **Settings → Org chart** or, in Easy
+mode, from the account menu. It is drawn as a tree, from the top unit down, and
+as an indented list on a phone. Each unit shows its type, its head, how many
+members it has and their names; open **more** to see the rest. Fold a branch
+with the button under its unit, or use **Expand all** and **Collapse all**. A
+large chart starts with the lower levels folded.
+
+Without `manageUsers` the chart is read-only. It shows names, never e-mail
+addresses or other people's roles.
 
 ## Using roles in workflow routing
 
