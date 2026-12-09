@@ -40,6 +40,12 @@ A step gets a reference name when you place it, such as `review_1`. To choose a 
 
 A name may use English letters, digits and `_`, must start with a letter or `_`, and may not contain two underscores in a row, end with `Sla`, or match another step. Two steps cannot differ only by letter case. A few steps the product looks up by name, such as the department triage step, keep their name. A workflow that already has a step named in a way a condition cannot read still publishes, with a warning.
 
+## See where a condition reads from
+
+Select a Branch and the panel lists every path leaving it: where it goes, its condition as a sentence, and the steps that condition reads. A path with no condition and no default is marked **No condition yet**. Select the Branch or one of its paths and the steps its conditions read are outlined on the diagram and joined to the Branch by dashed lines. Click a step name under a condition, or the target icon on a row, to scroll that step into view without leaving the Branch. The outline and the lines are only a view and are never saved.
+
+A published version cannot be edited. Its panel is read-only, conditions read as sentences, and the diagram does not move or change. Press **Edit** to open it as a draft.
+
 ## Check the condition
 
 Under the box the designer says **Valid**, or what is wrong. A field that the step does not have, or a condition that can never be true or false, stops publishing. A name it does not know, a step that does not run before the Branch, or a value the field cannot take is a warning.
