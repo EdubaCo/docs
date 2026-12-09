@@ -17,6 +17,8 @@ Search the list, filter by workflow, SLA or context, and group by project, workf
 
 Use **Quick peek** on a row to preview progress and the latest activity without leaving the inbox, or open the task to inspect its details and submit your action; see [Task detail](./task-detail.md). Depending on your permissions and whether the step is shared, the row's actions menu can offer **Claim**, **Release**, **Assign**, or **Reassign step**. A watch-only task can be viewed but cannot be submitted by you while held by someone else.
 
+When a step is offered to several people, **Claim** makes it yours alone until you **Release** it; submitting a shared step claims it for you. Only the person who claimed a step can submit it or hand it to another member of its pool. If someone holds a step and does not move it, a workspace administrator can take it back or hand it to anyone, giving a reason. The task's **Activity** tab records each claim, release and handoff.
+
 ## Arrange cover
 
 Under **Settings → Away & delegation**, you can delegate your own roles to a colleague for a selected period. The delegate receives the permissions granted by those roles during that period. Administrators need `manageDelegations` to manage delegations for other members. See [Delegations](./delegations.md) and [Settings](./settings.md).
