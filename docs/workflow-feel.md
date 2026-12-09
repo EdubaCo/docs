@@ -24,6 +24,12 @@ A human Decision makes its result available to the following Branch as `outcome`
 
 Use your configured outcome values. Put the condition on an exit from a Branch, use `=` to compare values, and put quotation marks around text values. Name every exit so people can understand the path it represents. Validate before publishing, then check the result with a trial task.
 
+## Build a condition from rows
+
+Open a Branch exit and its condition shows as rows. Each row has a field from the steps that run before the Branch, a comparison and a value. The comparisons and values follow the field: a result with set values offers those values, a checkbox offers **is ticked** and **is not ticked**, a number offers `=`, `<`, `>` and the rest. Add a row for each test. Choose **all of these are true** or **any one of these is true** to say how the rows combine, and add a group to mix both, for example "result is approved, and either the checkbox is ticked or the amount is at least 5000". A group holds rows only, not another group.
+
+The rows write the same FEEL text you would type. **Advanced (FEEL text)** shows that text and lets you edit it. A condition the rows cannot show, such as one that calls a function or compares two fields with each other, opens in Advanced and stays exactly as written. **Back to rows** is available again once the text is something rows can show. A published version shows the condition as a sentence and cannot be edited.
+
 ## Pick fields instead of typing names
 
 In the Advanced text editor, start typing a step's name or a field's name in the condition box and pick it from the list. The list holds the fields of the steps that run before the Branch. After `=` it offers the values that field can take. Behind each choice is a reference such as `review_1__outcome`: the step's reference name, two underscores, then the field.
