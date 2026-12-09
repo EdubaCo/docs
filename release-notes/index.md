@@ -10,6 +10,29 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.6.0 {#v0-6-0}
+
+*9 December 2026.*
+
+### New
+
+- **Start a linked task from a running task.** A workflow can list the workflows its tasks may start. From a task's **Actions** menu, choose **Start linked task…**, pick one of those workflows and fill in its details. A workflow step can also start a linked task by itself, and a later step can wait until the linked tasks are done.
+- **Linked work on the task page.** A task lists the linked tasks it started that you may open, with their workflow, status and who started them. A linked task says which task it was started from.
+- **A claimed step is yours alone.** When a step is offered to several people, **Claim** keeps it for you until you **Release** it, and submitting a shared step claims it for you. Others see who holds it and cannot submit it. Only the person who claimed it can release it or hand it to another member of its pool.
+
+### Improved
+
+- **Administrators can take back a held step.** If someone holds a step and does not move it, a workspace administrator can take it back or hand it to anyone, giving a reason.
+- **The task's Activity tab shows who claimed, released, took back or handed on each step,** with the reason.
+- A claim goes back to the pool when the task is assigned to someone else, when the claimer loses the step's role or is deactivated, and when an overdue step moves up its escalation chain.
+- Role and group changes now apply at once. Before, a removed permission kept working for up to a minute.
+- **Settings → Notifications** describes your own notification preferences.
+
+### Fixed
+
+- The AI assistant's guided interview for building a workflow works again.
+- Live updates resume by themselves after a short server interruption. Before, the run and task pages could stop updating until the server was restarted.
+
 ## 0.5.0 {#v0-5-0}
 
 *8 December 2026.*
