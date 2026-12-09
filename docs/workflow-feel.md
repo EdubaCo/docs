@@ -26,7 +26,7 @@ Use your configured outcome values. Put the condition on an exit from a Branch, 
 
 ## Pick fields instead of typing names
 
-Start typing a step's name or a field's name in the condition box and pick it from the list. The list holds the fields of the steps that run before the Branch. After `=` it offers the values that field can take. Behind each choice is a reference such as `review_1__outcome`: the step's reference name, two underscores, then the field.
+In the Advanced text editor, start typing a step's name or a field's name in the condition box and pick it from the list. The list holds the fields of the steps that run before the Branch. After `=` it offers the values that field can take. Behind each choice is a reference such as `review_1__outcome`: the step's reference name, two underscores, then the field.
 
 ## Change a step's reference name
 
