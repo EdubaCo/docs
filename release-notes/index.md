@@ -10,6 +10,29 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.7.0 {#v0-7-0}
+
+*9 December 2026.*
+
+### New
+
+- **Build a gate's condition without typing a step name.** In the designer, each exit of a gate offers rows: pick a step, one of its fields, an operator and a value. Join rows with **All of** or **Any of**, and add a group for more. **Advanced (FEEL text)** is still there for what rows cannot say, and a condition written earlier opens in it unchanged.
+- **Suggestions and checks while you write a condition.** The text editor lists the steps before the gate and their fields as "Step › Field", then the values a field can take. It checks the condition as you type. A field the step does not have, or a condition that is never true or false (for example `==` instead of `=`), stops publishing; an unknown name or a value the field cannot take only warns.
+- **Mark an exit as "Otherwise".** One exit of a gate can be its default path, taken when no condition matches. A gate with several conditions and no default shows a warning.
+- **Reference names you can see and change.** A step that produces values has a **Reference name** under its name; new steps get readable ones such as `review_1`. Renaming one updates every condition and setting that uses it, in one undo step, and keeps the step's translated labels. A name another element already uses is refused, and the message says which.
+- **See where a gate's conditions come from.** Select a gate or one of its exits and the designer lists all its exits together, highlights the steps the conditions read and draws dashed lines to them. They disappear when you select something else and are never saved in the diagram.
+
+### Improved
+
+- When no exit of a gate matches and there is no "Otherwise" exit, the run stops with a plain message instead of an internal error.
+- A checkbox the person leaves out on a human step now counts as unticked, so a gate can test it. Before, an API call that left out a required checkbox was rejected.
+- A published version opens read-only in the designer.
+- The run page names its steps and shows their hints from the version the run started on, not from the current draft, so renaming a step no longer strips them from running work.
+
+### For administrators
+
+- When a run stops because no exit matched, the worker log also holds the values compared, cut to 40 characters each. People on the task see only the plain sentence.
+
 ## 0.6.0 {#v0-6-0}
 
 *9 December 2026.*
