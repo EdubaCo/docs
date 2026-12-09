@@ -28,6 +28,12 @@ Use your configured outcome values. Put the condition on an exit from a Branch, 
 
 Start typing a step's name or a field's name in the condition box and pick it from the list. The list holds the fields of the steps that run before the Branch. After `=` it offers the values that field can take. Behind each choice is a reference such as `review_1__outcome`: the step's reference name, two underscores, then the field.
 
+## Change a step's reference name
+
+A step gets a reference name when you place it, such as `review_1`. To choose a name you can read back, open the step and edit **Reference name**, then press Enter or leave the field. Every condition that reads the step is updated, and so are its mappings and its translated names, and one Undo puts everything back.
+
+A name may use English letters, digits and `_`, must start with a letter or `_`, and may not contain two underscores in a row, end with `Sla`, or match another step. Two steps cannot differ only by letter case. A few steps the product looks up by name, such as the department triage step, keep their name. A workflow that already has a step named in a way a condition cannot read still publishes, with a warning.
+
 ## Check the condition
 
 Under the box the designer says **Valid**, or what is wrong. A field that the step does not have, or a condition that can never be true or false, stops publishing. A name it does not know, a step that does not run before the Branch, or a value the field cannot take is a warning.
