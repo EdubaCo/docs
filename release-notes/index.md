@@ -23,7 +23,7 @@ What changed in each release, newest first. The user menu shows the version you 
 ### Improved
 
 - **The phone keyboard no longer covers what you type.** The page fits the space above the keyboard, the bottom navigation hides while you type, and Save bars stay above the keyboard.
-- **In Persian, the page scrollbar is on the left edge** of the window, instead of next to the side menu.
+- **On desktop, the Persian page scrollbar is on the left edge** of the window, instead of next to the side menu.
 
 ### Fixed
 
