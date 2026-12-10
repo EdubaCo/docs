@@ -25,6 +25,8 @@ Use **Subscriptions** to select an organization, assign or change its plan, reco
 
 **Connector network** lists the servers on private networks that [connectors](./storage-and-connectors.md#email-connectors) may reach. Connectors never connect to a private, loopback or link-local address, such as a mail server on an office network, unless its host is listed here, one per line (`mail.lan.example.com`, `10.0.0.25`, `host:port` or `*.lan.example.com`). The host must also be in the allowed hosts of the connector's secret. Changes reach every connector within 5 minutes.
 
+**Dependencies** lists the libraries, images and tools the running build uses, with the latest version of each and the security advisories that affect the version in use. **Upgrade now** marks a high or critical advisory that a newer version fixes in a dependency the running app uses; **Recommended** marks any other advisory or a new major version. The page is for information only: upgrades come with a new Eduba release. The comparison with npm, Maven Central and OSV.dev runs once a day only when the worker has `DEPENDENCY_STATUS_ENABLED=true`, and it sends package names and versions only; otherwise the page lists the versions in use.
+
 ## Review submissions
 
 In **Docs feedback**, filter and review reader submissions, then mark them triaged, resolved, or dismissed as appropriate. In **Pack moderation**, inspect marketplace submissions and certify or reject them; a rejection requires a reason visible to the publisher.
