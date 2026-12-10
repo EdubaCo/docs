@@ -10,6 +10,25 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.8.0 {#v0-8-0}
+
+*10 December 2026.*
+
+### New
+
+- **Edit workflows by touch on a tablet.** In the designer, drag with one finger to move around the diagram or to move a step, drag from a step's connect button to another step to join them, and pinch with two fingers to zoom. Dragging a block in from the **Blocks** panel still needs a mouse; on a tablet, tap the block to place it.
+- **Look around a workflow on a phone.** The designer stays view-only on a phone, but you can now move around the diagram, zoom with two fingers and select steps by touch.
+- **A hint for steps off the left edge.** When steps are scrolled out of view to the left, the designer shows "N more steps to the left", like the hint on the right. Tap it to scroll back.
+
+### Improved
+
+- **The phone keyboard no longer covers what you type.** The page fits the space above the keyboard, the bottom navigation hides while you type, and Save bars stay above the keyboard.
+- **In Persian, the page scrollbar is on the left edge** of the window, instead of next to the side menu.
+
+### Fixed
+
+- In Persian, the designer's "more steps to the right" hint showed on the left side of the diagram.
+
 ## 0.7.0 {#v0-7-0}
 
 *9 December 2026.*
