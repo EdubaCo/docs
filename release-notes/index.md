@@ -10,6 +10,19 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.8.1 {#v0-8-1}
+
+*11 December 2026.*
+
+### Fixed
+
+- **Security updates for the libraries Eduba runs on.** The server, the background worker and the web app now use library versions that fix published security problems, among them a way to skip a sign-in check in the web server framework, an SQL injection in the database layer, a crash one connection could cause in live updates, and a slowdown a crafted list of e-mail addresses could cause when mail is sent. Nothing changes in how you use Eduba.
+- **A failed database query no longer leaves personal data in the logs.** The error log and the error report keep the query, but not the values sent with it, such as e-mail addresses.
+
+### For administrators
+
+- **Proxies in front of the API must reach it from a private address.** With `TRUST_PROXY_HOPS` set, the API reads the client address only from proxies that connect from a loopback or private address (the Docker network, the host). A proxy on a public address is no longer trusted, so a client cannot choose its own address. The default setup needs no change; if a proxy reaches the API from a public address, see the self-hosting guide.
+
 ## 0.8.0 {#v0-8-0}
 
 *10 December 2026.*
