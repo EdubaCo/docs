@@ -12,7 +12,7 @@ description: فایلی را به وظیفه بارگذاری کنید و بعد
 
 ## ۱. فایل را به وظیفه بارگذاری کنید
 
-در MCP ابزار `upload_attachment` را با `taskId`، یک `fileName` و فایل در `contentBase64` صدا بزنید (تا ۴ مگابایت). پاسخ `documentId` را دارد.
+در MCP ابزار `upload_attachment` را با `taskId`، یک `fileName` و فایل در `contentBase64` صدا بزنید (تا ۴ MiB). پاسخ `documentId` را دارد.
 
 ```json
 { "documentId": "DOCUMENT_ID", "revisionId": "REVISION_ID", "revisionNumber": 1 }
