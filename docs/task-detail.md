@@ -56,6 +56,25 @@ The body of the screen has four tabs:
   documents display an **AFC** lock indicator.
 - **Comments** — the discussion thread for this task.
 
+## People's names and their cards
+
+Wherever this screen names a colleague (in **Activity**, **Comments**, the file
+history, the **People** card, or the notice that a step is assigned to someone
+else), the name opens a small card about that person. Point at the name for a
+moment, tap it on a phone or tablet, or move to it with the keyboard and press
+**Enter**. To close the card, press **Esc**, tap somewhere else, or move the
+pointer away.
+
+The card shows the person's picture, their name with their form of address
+(for example *Dr.*), an **Admin** tag for workspace admins, their job title,
+and their org unit with its head. Email, phone and location appear only when
+they are visible to colleagues in your workspace.
+
+A person with no uploaded picture gets a pattern drawn from their account, so
+the same person looks the same everywhere. A deleted user appears as *Deleted
+user* and has no card. An automation (machine user) carries an **Automation**
+tag.
+
 ## Your turn — filling in and submitting the step
 
 When the task is waiting on **you**, Overview leads with the *Your turn* action
