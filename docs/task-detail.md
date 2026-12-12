@@ -75,6 +75,18 @@ the same person looks the same everywhere. A deleted user appears as *Deleted
 user* and has no card. An automation (machine user) carries an **Automation**
 tag.
 
+### On other screens
+
+The same names and pictures appear across Eduba: a run's **Timeline**, a
+project's **Tasks** and **History**, **Team work**, the **My team** list on
+**Home**, **Linked work**, a document's **Revision history**, and the activity
+list in the **My Work** preview. They work the same way as here.
+
+Some names sit inside a row that opens something: a **My Work** row, a
+colleague in **My team**, a line of the run **Timeline**. A click or tap there
+opens the row. To see the card, point at the name with a mouse. On a phone or
+tablet, open the task and tap the name there.
+
 ## Your turn — filling in and submitting the step
 
 When the task is waiting on **you**, Overview leads with the *Your turn* action
