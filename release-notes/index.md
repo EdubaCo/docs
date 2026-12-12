@@ -10,6 +10,38 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.9.0 {#v0-9-0}
+
+*12 December 2026.*
+
+### New
+
+- **Group steps into a phase.** In the designer, select the steps of one stage and choose **Group into phase**. They become one named phase that you can click into. Undo puts them back.
+- **See who someone is from a task.** On a task's page, people appear with a small picture. Select a name to open a card with their unit and how to reach them.
+- **Filter the workflows list by status.** The list shows everything except archived workflows; you can switch to drafts, published, archived or all.
+- **A Dependencies page for platform operators.** **Back office → Dependencies** lists every library, image and tool Eduba is built with: the version in use, the latest one, and known security advisories.
+
+### Improved
+
+- **Workflows use newer engine and server software.** The workflow engine, the database and the libraries underneath were all brought up to date. Your work and your settings carry over.
+- **The account menu says where each item goes.** It now reads **Display preferences**, **All notifications** and **Notification settings**, which opens your notification settings directly.
+- **A task opens with its layout already in place** while it loads, with the title when you came from a list.
+- **The workflows list is clearer.** A workflow with no runs says **No active runs**, and a draft of a published workflow shows which version is still live.
+- **A link to a workflow opens it in the designer.** If it cannot be opened, the page says whether it was not found or you do not have access.
+
+### Fixed
+
+- **Reopening a workflow right after editing it** could show an older version, or the start screen. It now shows what you saved.
+- **A deleted account no longer shows as a code** in a run's activity. It reads **Deleted user**.
+
+### For administrators
+
+- **Upgrading needs a database dump and restore.** This release moves from PostgreSQL 16 to 19, and 19 cannot open the old data directory. Take a backup with the version you run now, start the new version with empty database volumes, and restore into it. If you start it on the old volume, it stops with an error and leaves the data as it was.
+- **Valkey replaces Redis.** It reads the data Redis wrote, so copy that volume across when you upgrade.
+- **The workflow engine upgrade is one-way.** Each workspace's engine tables are upgraded the first time they are used. To return to 0.8.1, restore the backup you took before upgrading.
+- **Also updated:** Node.js 26, Java 25 and the monitoring images.
+- **The live version check is off by default.** Set `DEPENDENCY_STATUS_ENABLED=true` to let the worker ask the public package registries and the OSV vulnerability database once a day. Set `DEPENDENCY_STATUS_PROXY_URL` if the server reaches them through a proxy.
+
 ## 0.8.1 {#v0-8-1}
 
 *11 December 2026.*
