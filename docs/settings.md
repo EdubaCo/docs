@@ -11,6 +11,17 @@ description: Personal preferences and workspace administration.
 
 **Settings** contains personal preferences and workspace administration. You see your personal preferences, the [org chart](./roles-org.md), and only the sections you have permission to change; which exist also depends on your plan and workspace configuration. Platform operators use a separate [back office](./app-admin.md).
 
+## Your profile
+
+**Settings → Profile** holds what colleagues see on your card: your picture, form of address, job title, and contact details. The **Profile** entry of the user menu opens the same page, and so does **Edit profile** on your own card. See [the card on a task](./task-detail.md).
+
+- **Picture.** Choose **Upload picture** and pick a JPEG, PNG, or WebP image. Eduba keeps the middle square and shows it as a circle. The change applies at once. **Remove picture** brings back the pattern drawn from your account.
+- **Form of address.** Choose Mr., Ms., Dr., Eng., or none. It appears on your card and on this page, not in lists.
+- **Phone** and **Location.** Type them, then choose **Save profile**.
+- **Who can see what.** For each field, choose **Everyone in the workspace** or **Only you and admins**, or leave the workspace default. A hidden field is left off your card. Workspace admins always see every field.
+
+A field marked **Managed by your admin** cannot be changed here. Your display name and job title are always set by an admin, and your email is the one you sign in with.
+
 ## Personal preferences
 
 - Under **Display**, choose a theme, density, accent color, and font for your view. Under **Language & region**, choose the interface language; its reading direction follows the language.
@@ -40,6 +51,10 @@ Use **Audit logs** and **Security events** to filter and review recorded events 
 2. Enter an email address, choose at least one role, and enter the optional name. You may set an initial password if the member needs immediate sign-in without email.
 3. Submit the form. If an invitation link is displayed, copy it for the intended member. When email is unavailable, share the link directly; it expires at the time shown.
 4. Use the member's actions to resend an invitation, deactivate or reactivate access. Deactivation ends active sessions. Confirm the target carefully before deactivating; permanent erasure of personal data is irreversible.
+
+When you invite a member you may also choose a **Picture** for them. To change a member later, open the member's actions and choose **Edit profile**: set the display name, form of address, job title, phone, and location, then save. **Set picture** and **Remove picture** in that dialog apply at once, so you can take down an unsuitable picture immediately.
+
+Under **Settings → Profile fields**, choose which fields members may change themselves (picture, form of address, phone, location, status). For each field, also choose who sees it by default and whether members may change that. Email and phone start hidden from colleagues; the person and workspace admins always see every field.
 
 For multiple members, **Bulk import** accepts a CSV file or pasted CSV. Preview the rows, fix reported errors, and confirm the import. See [Roles and org chart](./roles-org.md) before choosing permissions.
 
