@@ -17,7 +17,7 @@ description: Personal preferences and workspace administration.
 
 - **Picture.** Choose **Upload picture** and pick a JPEG, PNG, or WebP image. Eduba keeps the middle square and shows it as a circle. The change applies at once. **Remove picture** brings back the pattern drawn from your account.
 - **Form of address.** Choose Mr., Ms., Dr., Eng., or none. It appears on your card and on this page, not in lists.
-- **Status.** Choose **Set status**, pick one emoji and write up to 80 characters, and choose when it clears: after 30 minutes, 1 hour, 4 hours, at the end of today, or never. It is saved at once and appears on your card. **Clear status** removes it. The **Set status** entry of the user menu opens the same dialog. To show colleagues that you are away, set an [Away & delegation](./delegations.md) period: your card then shows until when and who covers.
+- **Status.** Choose **Set status**, add an emoji, a note of up to 80 characters, or both, and choose when it clears: after 30 minutes, 1 hour, 4 hours, at the end of today, or never. It is saved at once and appears on your card. **Clear status** removes it. The **Set status** entry of the user menu opens the same dialog. To show colleagues that you are away, set an [Away & delegation](./delegations.md) period: your card then shows until when and who covers.
 - **Phone** and **Location.** Type them, then choose **Save profile**.
 - **Who can see what.** For each field, choose **Everyone in the workspace** or **Only you and admins**, or leave the workspace default. A hidden field is left off your card. Workspace admins always see every field.
 
