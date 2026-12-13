@@ -70,6 +70,11 @@ The card shows the person's picture, their name with their form of address
 and their org unit with its head. Email, phone and location appear only when
 they are visible to colleagues in your workspace.
 
+If the person has set a status, the card shows its emoji and text. While they
+are away (an active **Away & delegation** period), the card shows **Away
+until** with the date and who covers for them. The reason for the absence is
+never shown.
+
 A person with no uploaded picture gets a pattern drawn from their account, so
 the same person looks the same everywhere. A deleted user appears as *Deleted
 user* and has no card. An automation (machine user) carries an **Automation**
