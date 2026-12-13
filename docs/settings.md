@@ -19,7 +19,7 @@ description: Personal preferences and workspace administration.
 - **Form of address.** Choose Mr., Ms., Dr., Eng., or none. It appears on your card and on this page, not in lists.
 - **Status.** Choose **Set status**, add an emoji, a note of up to 80 characters, or both, and choose when it clears: after 30 minutes, 1 hour, 4 hours, at the end of today, or never. It is saved at once and appears on your card. **Clear status** removes it. The **Set status** entry of the user menu opens the same dialog. To show colleagues that you are away, set an [Away & delegation](./delegations.md) period: your card then shows until when and who covers.
 - **Phone** and **Location.** Type them, then choose **Save profile**.
-- **Who can see what.** For each field, choose **Everyone in the workspace** or **Only you and admins**, or leave the workspace default. A hidden field is left off your card. Workspace admins always see every field.
+- **Who can see what.** For each field, choose **Everyone in the workspace** or **Only you and admins**, or leave the workspace default. A hidden field is left off your card. Workspace admins always see every field, except your **Online status**: choose **Only you** there and nobody else sees whether you are online, admins included.
 
 A field marked **Managed by your admin** cannot be changed here. Your display name and job title are always set by an admin, and your email is the one you sign in with.
 
@@ -55,7 +55,7 @@ Use **Audit logs** and **Security events** to filter and review recorded events 
 
 When you invite a member you may also choose a **Picture** for them. To change a member later, open the member's actions and choose **Edit profile**: set the display name, form of address, job title, phone, and location, then save. **Set picture** and **Remove picture** in that dialog apply at once, so you can take down an unsuitable picture immediately. If the member has a status, **Clear status** removes it; an admin cannot write a status for someone else.
 
-Under **Settings → Profile fields**, choose which fields members may change themselves (picture, form of address, phone, location, status). For each field, also choose who sees it by default and whether members may change that. Email and phone start hidden from colleagues; the person and workspace admins always see every field.
+Under **Settings → Profile fields**, choose which fields members may change themselves (picture, form of address, phone, location, status). For each field, also choose who sees it by default and whether members may change that. Email and phone start hidden from colleagues; the person and workspace admins always see every field, except a hidden online status, which only the person sees. To stop showing who is online for the whole workspace, untick **Show who is online** on the same page.
 
 For multiple members, **Bulk import** accepts a CSV file or pasted CSV. Preview the rows, fix reported errors, and confirm the import. See [Roles and org chart](./roles-org.md) before choosing permissions.
 
