@@ -10,6 +10,34 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.10.0 {#v0-10-0}
+
+*13 December 2026.*
+
+### New
+
+- **Subflows can call other subflows.** Build a workflow from smaller pieces you reuse: a subflow can now use another subflow as one of its steps, up to eight levels deep. The designer warns when the nesting goes past four levels, and refuses a subflow that would end up calling itself.
+- **Use a whole workflow as a step.** In the designer, **Use as a step** publishes a workflow with the inputs and outputs you choose, so other workflows can add it as a single step.
+- **Turn steps into a subflow.** Select a stretch of steps and choose **Extract into subflow**. Eduba works out what those steps need and what they produce, saves them as a new subflow, and puts one step in their place.
+- **Open a subflow from the step that calls it,** and come back to the workflow you were in.
+- **Update the workflows that use a subflow.** After you publish a new version of a subflow, **Update callers** lists every workflow and subflow still on an older version and prepares a draft of each with the new one. It changes nothing if the subflow's inputs or outputs changed in a way its callers cannot follow.
+- **A profile page.** **Settings → Profile** holds your picture, how you like to be addressed, your phone and your location, and for each one who can see it.
+- **Status, and when you are away.** Choose **Set status** in the user menu to show an emoji and a short note, cleared after the time you pick. While you have an active delegation, your card says you are away until when, and who covers for you.
+- **See who is online.** A person's card shows whether they have Eduba open right now. You can hide this for yourself.
+- **Pictures wherever people appear.** My Work, the run timeline, project tasks and history, Team work, linked work and document history show people with their picture, and a name opens their card.
+
+### Improved
+
+- **Long workflows wrap into rows.** **Tidy up** breaks a long workflow into several rows so it fits on the screen, and also arranges the steps inside phases. It now works on a published version and on the run view too; there it only changes what you see and saves nothing.
+- **Subflows can do what workflows do.** Steps in a subflow can run in parallel, follow conditions and have deadlines, and a subflow keeps the layout you drew.
+- **Runs show which subflow each step belongs to.** The run view groups the steps of each subflow call so you can fold them, and My Work and the task page show the path to a step, for example "Project workflow › Feasibility › Approve".
+
+### For administrators
+
+- **Profile fields.** **Settings → Profile fields** sets which fields members may change and who sees each field by default. Turn off **Show who is online** to hide presence for the whole workspace. A member's row menu in **Settings → Members** has **Edit profile**, and you can add a picture when you invite someone.
+- **Silo replaces MinIO for file storage.** The MinIO images were removed from Docker Hub, so the stack now runs `pgsty/silo` and `pgsty/mc`. It reads your existing files in place; the service names, `MINIO_*` settings, ports and volume stay the same. To go back, set `MINIO_IMAGE` to the old image.
+- **The upgrade changes the database.** Each workspace gets a column that records which subflow call a step ran in. To return to 0.9.0, restore the backup you took before upgrading.
+
 ## 0.9.0 {#v0-9-0}
 
 *12 December 2026.*
