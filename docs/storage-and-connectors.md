@@ -37,12 +37,39 @@ its connection status (`Active`, `Pending`, `Validating`, `Error`, or
 To configure a BYO S3-compatible endpoint:
 
 1. Enter the **Endpoint** URL, **Region** (defaults to `us-east-1`), and
-   **Bucket** name.
+   **Bucket** name. The bucket must already exist.
 2. Enter the **Access key** and **Secret key**, and choose whether to use
    path-style URLs (**Force path-style**, common for MinIO and other S3-compatible
    gateways).
-3. Save your changes. Stored credentials are write-only and encrypted at rest;
-   leaving the key fields blank on later edits preserves the existing key pair.
+3. Save your changes. Eduba tests the bucket before it switches to it.
+
+Stored credentials are write-only and encrypted at rest. You may leave the key
+fields blank only when editing your own connection without changing its endpoint.
+
+### Before you save {#before-you-save}
+
+- **Add a CORS rule to the bucket** that allows your workspace's address. If a
+  browser check fails, Eduba shows the exact rule to add. It never changes your
+  bucket's settings.
+- **Use an https endpoint** when your workspace address is https.
+- **A server on a private network** is refused until an app admin lists it, as
+  `host:port`, under
+  [Connector network](./app-admin.md#billing-and-platform-configuration).
+- **Files you already have are not moved** to the new bucket. Ask your platform
+  operator before switching a workspace that already holds documents.
+
+### What Eduba checks when you save {#checks-on-save}
+
+With the keys you gave, the bucket must accept uploading, reading, listing,
+copying, deleting and multipart upload, and must refuse an upload that differs
+from the one Eduba signed. Browsers must be able to upload to it and download
+from it from your workspace's address.
+
+If a check fails, nothing changes: the page names each failed check, and your
+current storage stays in use. Eduba removes its test files afterwards.
+
+A store can also be saved **with a warning**, when partial downloads lose the
+file type and name, or the browser is not allowed to read some response headers.
 
 ## Database connector (Settings → Database connector)
 
