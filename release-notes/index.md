@@ -10,6 +10,33 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.11.0 {#v0-11-0}
+
+*15 December 2026.*
+
+### New
+
+- **Forms.** Build a form once and use it wherever people have to fill something in. **Settings → Forms** lists your forms; the editor lets you drag in text, number, date, choice and checkbox fields, set which are required, show or hide a field depending on another answer, and preview the form before it goes live.
+- **Publish a form in versions.** Publishing makes a numbered version and leaves the draft open for the next one. Before it publishes, Eduba lists the workflows that use the form and stops a change that would break them, such as removing a choice that a condition reads.
+- **Link a form to a step.** In the designer, a task, decision or review step has a **Form** section. Pick a form and either **Latest published** or one fixed version; the person doing the step fills in that form instead of the built-in fields.
+- **Branch on what people answered.** Conditions on gateways can read the answers of a form step, and the designer offers them in the condition builder.
+- **Forms speak your language.** Field labels and choices are written once in English and Persian and shown in each person's own language, and so are the form editor, its buttons and its validation messages.
+
+### Improved
+
+- **Block names and default step names follow the reader's language.** A step you did not rename shows its name and description in the language of the person reading it, in the designer, the run view and e-mails.
+- **Every block and control step has an icon** in the designer, and subflows and workflows show a picture as an icon.
+- **The minimap moves to the left in Persian,** so it no longer covers the search over the blocks.
+- **The run view names people and groups** and gives unnamed elements a readable name.
+- **A spinner shows while a diagram is being drawn.**
+- **Clearer wording and layout** in the subflow editor and in **Use as a step**.
+
+### For administrators
+
+- **Forms need the design permission.** People without it do not see **Settings → Forms** or the **Form** section in the designer. Anyone can fill in a form that is linked to a step they are working on.
+- **Your own S3 storage is checked when you save it.** Eduba tries the connection, tells you what failed, and no longer accepts an address it must not reach. A workspace's own store never uses the platform's storage key.
+- **The upgrade changes the database.** Each workspace gets tables for forms and their versions. To return to 0.10.0, restore the backup you took before upgrading.
+
 ## 0.10.0 {#v0-10-0}
 
 *13 December 2026.*
