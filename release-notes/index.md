@@ -22,6 +22,10 @@ What changed in each release, newest first. The user menu shows the version you 
 - **Branch on what people answered.** Conditions on gateways can read the answers of a form step, and the designer offers them in the condition builder.
 - **Forms speak your language.** Field labels and choices are written once in English and Persian and shown in each person's own language, and so are the form editor, its buttons and its validation messages.
 
+- **Projects that show where they stand.** Each project card shows a progress ring, a deadline bar, start and target dates, and counters for tasks, runs and SLA breaches. Projects can have a target date and be marked Done.
+- **Folders that follow the org chart, and your own tags.** On wide screens the projects list has folders built from the org chart; on phones they open in a Folders sheet. Set a project's owning unit when you create or edit it, and add personal tags to filter by.
+- **Filter and sort the projects list.** Select Active projects, Open tasks, Running runs or SLA breaches to narrow the list. The Filter and Sort menus do the rest, and active filters show as chips you can remove.
+
 ### Improved
 
 - **Block names and default step names follow the reader's language.** A step you did not rename shows its name and description in the language of the person reading it, in the designer, the run view and e-mails.
@@ -31,11 +35,16 @@ What changed in each release, newest first. The user menu shows the version you 
 - **A spinner shows while a diagram is being drawn.**
 - **Clearer wording and layout** in the subflow editor and in **Use as a step**.
 
+- **The project page header is simpler.** One status badge, the dates, and the description behind a chevron. Edit and Pin are icon buttons.
+- **User cards** have a banner, a presence dot and status chips, and open as a bottom sheet on phones.
+- **An empty translation box** shows its grey fallback text.
+
 ### For administrators
+- **Changing a project's target date or owning unit needs the same permission as creating a project.**
 
 - **Forms need the design permission.** People without it do not see **Settings → Forms** or the **Form** section in the designer. Anyone can fill in a form that is linked to a step they are working on.
 - **Your own S3 storage is checked when you save it.** Eduba tries the connection, tells you what failed, and no longer accepts an address it must not reach. A workspace's own store never uses the platform's storage key.
-- **The upgrade changes the database.** Each workspace gets tables for forms and their versions. To return to 0.10.0, restore the backup you took before upgrading.
+- **The upgrade changes the database.** Each workspace gets tables for forms and their versions, and projects get a target date, a folder and personal tags. To return to 0.10.0, restore the backup you took before upgrading.
 
 ## 0.10.0 {#v0-10-0}
 
