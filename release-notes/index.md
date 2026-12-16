@@ -10,6 +10,20 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.11.1 {#v0-11-1}
+
+*16 December 2026.*
+
+### New
+
+- **A task overview on the dashboard, in projects and on teams.** Counts by category, filters and a filtered task list now appear in all three places, so you can see at a glance which tasks are still open.
+- **A real dashboard at the door.** The home screen shows server-counted figures, a deadline donut with trends, and project progress — in Easy and Pro alike.
+
+### Fixed
+
+- **Your workspace logo and favicon come back on their own.** The stored picture links expired about a week after upload, so the logo vanished from the header and the favicon from the browser tab. Eduba now keeps the picture's key and re-signs the link whenever it has run out, so branding no longer expires — workspaces whose logo already disappeared see it again without re-uploading.
+- **Form publish errors point at the fault.** When publishing a form fails the checks, the error now names the element and the setting you need to fix, instead of one generic message.
+
 ## 0.11.0 {#v0-11-0}
 
 *15 December 2026.*
