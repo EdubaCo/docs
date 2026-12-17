@@ -13,6 +13,8 @@ The workflow designer's AI assistant can draft a workflow from a process descrip
 
 ## Configure AI
 
+Your plan decides which AI features the workspace has, whoever provides the AI. **Settings → AI assistant** lists them next to the switch.
+
 An authorized workspace administrator opens **Settings → AI assistant**, enables the assistant, chooses who provides AI, and saves:
 
 - **Eduba AI** needs no setup. It uses [AI credit](#ai-credit). If it cannot be selected, the platform operator has not set it up; see [App admin](./app-admin.md#ai-and-credit).
@@ -26,7 +28,7 @@ With Eduba AI, each request is charged in US dollars according to its length. Th
 
 **Monthly limit per member** applies to each member separately. A member who reaches it cannot use AI until the next month or until an administrator raises the limit. Automation does not count toward it.
 
-When the allowance and the credit are used up, AI stops and administrators get a notification. Workflow steps that ask AI for a decision then go to a person. A request that is already running still finishes, so the balance can end slightly below zero.
+When the allowance and the credit are used up, AI stops and administrators get a notification. Workflow steps that ask AI for a decision then go to a person, as they do when the plan has no AI steps. A request that is already running still finishes, so the balance can end slightly below zero.
 
 ## Draft a workflow
 

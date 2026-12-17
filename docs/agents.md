@@ -27,7 +27,7 @@ An agent cannot sign in, manage tokens, assign roles to members, set passwords, 
 |---|---|---|
 | Best for | Scripts, integrations and jobs that call fixed endpoints | AI assistants that choose their own tools |
 | Address | `/api/v1/...`, described by `GET /api/v1/openapi.json` | `POST /api/v1/mcp` |
-| Plan | All plans | Enterprise plan, and MCP must be switched on for the workspace |
+| Plan | All plans | A plan with agent access (Enterprise by default), and MCP must be switched on for the workspace |
 | Credential | Session or API token | API token only |
 | Safety net | Yours to build | Publishing and reopening a workflow need a second, confirming call |
 

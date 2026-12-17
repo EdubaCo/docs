@@ -34,6 +34,18 @@ The page then shows this month's supplier cost, what workspaces were charged, an
 
 Each plan's monthly AI allowance is set in **Plans**. A blank field uses the tier default: none on Starter, $2 on Professional and $10 on Enterprise. Like a plan's other limits, a change reaches a workspace when the plan is next assigned to it. Workspaces that use their own provider are not measured or limited.
 
+Each plan also lists its **AI features**:
+
+| Feature | Starter | Professional | Enterprise |
+|---|---|---|---|
+| Chat assistant | – | Yes | Yes |
+| Workflow design assistant | – | Yes | Yes |
+| AI steps in workflows | – | – | Yes |
+| Sorting incoming email | – | Yes | Yes |
+| Access for outside agents (MCP) | – | – | Yes |
+
+The table shows the defaults; you can change them for any plan. The features apply to workspaces with their own provider too. A workspace keeps the features it had when its plan was assigned, until a plan is next assigned to it.
+
 ### Network and dependencies
 
 **Connector network** lists the servers on private networks that [connectors](./storage-and-connectors.md#email-connectors) may reach. Connectors never connect to a private, loopback or link-local address, such as a mail server on an office network, unless its host is listed here, one per line (`mail.lan.example.com`, `10.0.0.25`, `host:port` or `*.lan.example.com`). The host must also be in the allowed hosts of the connector's secret. Changes reach every connector within 5 minutes.
