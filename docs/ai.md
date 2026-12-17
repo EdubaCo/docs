@@ -9,11 +9,24 @@ description: Configure AI and use it to draft and explain workflows.
 
 # AI workflow assistant
 
-The workflow designer's AI assistant can draft a workflow from a process description, revise a proposed draft, or explain the current diagram. AI availability depends on the workspace's plan, permissions, and configuration. An administrator must enable it; a model must be configured in the workspace or inherited from the platform.
+The workflow designer's AI assistant can draft a workflow from a process description, revise a proposed draft, or explain the current diagram. AI availability depends on the workspace's plan, permissions, and configuration. An administrator must enable it; AI must come from Eduba or from your own provider.
 
 ## Configure AI
 
-An authorized workspace administrator opens **Settings → AI assistant**, enables the assistant, selects a model or the platform default, supplies the provider settings required for that model, and saves. An Ollama configuration (your own model server) requires its base URL. Saved API keys are not shown again; leave a saved key field blank to keep it. For platform defaults, see [App admin](./app-admin.md).
+An authorized workspace administrator opens **Settings → AI assistant**, enables the assistant, chooses who provides AI, and saves:
+
+- **Eduba AI** needs no setup. It uses [AI credit](#ai-credit). If it cannot be selected, the platform operator has not set it up; see [App admin](./app-admin.md#ai-and-credit).
+- **Your own provider and key** uses a model you select and the settings that model needs. An Ollama configuration (your own model server) requires its base URL. Saved API keys are not shown again; leave a saved key field blank to keep it. You pay the provider directly, and Eduba does not measure or limit this use.
+
+## AI credit {#ai-credit}
+
+With Eduba AI, each request is charged in US dollars according to its length. The plan's monthly allowance is used first. It renews on the 1st of each month (UTC), and what is left does not carry over. After that, purchased credit is used; it does not expire.
+
+**Settings → AI assistant** shows what is left, this month's use by member, and changes to purchased credit. Workflow steps and incoming email are listed as **Automation**.
+
+**Monthly limit per member** applies to each member separately. A member who reaches it cannot use AI until the next month or until an administrator raises the limit. Automation does not count toward it.
+
+When the allowance and the credit are used up, AI stops and administrators get a notification. Workflow steps that ask AI for a decision then go to a person. A request that is already running still finishes, so the balance can end slightly below zero.
 
 ## Draft a workflow
 
@@ -22,4 +35,4 @@ An authorized workspace administrator opens **Settings → AI assistant**, enabl
 3. Review the proposed steps, assignments and reported issues. Use **Modify** to request changes, or **Discard** to remove the suggestion.
 4. Accept the draft when it is suitable. Validate and publish it through the normal workflow controls; accepting does not publish it.
 
-Use **Explain this workflow** to request a plain-language explanation of the current diagram. Check generated content carefully: the assistant can misunderstand the process, and the designer's validation does not replace review of business rules and access. If the assistant is unavailable, check the plan, enablement, provider configuration, and your access with an administrator.
+Use **Explain this workflow** to request a plain-language explanation of the current diagram. Check generated content carefully: the assistant can misunderstand the process, and the designer's validation does not replace review of business rules and access. If the assistant is unavailable, check the plan, enablement, AI credit or provider configuration, and your access with an administrator.
