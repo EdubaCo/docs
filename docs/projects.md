@@ -14,11 +14,17 @@ A project groups related tasks and product runs. Open **Projects** to search and
 ## Create a project
 
 1. Open **Projects** and select **New project**.
-2. Enter a project name. Add a type and customer if useful.
+2. Enter a project name. Add a type and customer if useful. If the customer is new, type its name: it is added to [Customers](./customers.md) with the project.
 3. If available, choose a workflow and revision series. If you cannot start workflow runs, the project is created without a pinned workflow.
 4. Select **Create project**. Open the resulting project to see its details.
 
 Available fields and actions depend on your permissions and workspace configuration. If creation fails, check the entered details and ask a workspace administrator to check your access.
+
+## The customer's logo
+
+When a project's customer has a logo, the project page shows it in place of the project's initials. The projects list does the same; to see initials there instead, turn off **Show the customer's logo instead of the project's initials** in **Preferences → Display**. This choice applies only to you.
+
+To change or clear a project's customer, select **Edit** on the project page.
 
 ## Follow project work
 
