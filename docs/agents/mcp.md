@@ -11,7 +11,7 @@ description: Connect an MCP client to Eduba and use every tool, including the tw
 The MCP server lets an AI assistant work in Eduba through a list of tools instead of raw HTTP calls.
 
 :::info Requirements
-MCP is available on the Enterprise plan only. A workspace administrator switches it on in **Settings → AI assistant**, with the **MCP server for agents** switch. Below Enterprise the switch answers `402 mcp_requires_enterprise`, and a workspace where MCP is off answers `403 mcp_disabled`. MCP takes an API token only: a session cookie gets `401 token_required`.
+The workspace's plan must include agent access; by default only Enterprise does. A workspace administrator switches it on in **Settings → AI assistant**, with the **MCP server for agents** switch. Without agent access the switch answers `402 agent_access_not_in_plan`, and a workspace where MCP is off answers `403 mcp_disabled`. MCP takes an API token only: a session cookie gets `401 token_required`.
 :::
 
 ## Connect a client

@@ -33,8 +33,8 @@ An error body is `{ "error": "message", "code": "stable_code" }`. The message ca
 | `tenant_admin_only` | 403 | Only the workspace administrator may do this |
 | `not_over_token` | 403 | Tokens may never do this: the route is session-only, or an invite asked for a password, `tenant_admin` or a role that manages users |
 | `forbidden` | 403 | The machine user lacks the role or right for this call |
-| `mcp_disabled` | 403 | MCP is not switched on for this workspace, or the plan is not Enterprise |
-| `mcp_requires_enterprise` | 402 | An administrator tried to switch MCP on below the Enterprise plan |
+| `mcp_disabled` | 403 | MCP is not switched on for this workspace, or the plan does not include agent access |
+| `agent_access_not_in_plan` | 402 | An administrator tried to switch MCP on, but the plan does not include agent access |
 | `rate_limited` | 429 | More than 600 requests a minute for this token |
 
 ## Requests
