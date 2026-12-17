@@ -21,9 +21,9 @@ Eduba is a workflow and engineering management platform. We host it ourselves an
 
 ## Free trial
 
-- A new workspace starts with a free 14-day trial. You pay nothing and give no payment details.
+- A new workspace starts with a free trial. You pay nothing and give no payment details.
 - Each company gets one trial.
-- A trial has lower limits than a paid plan: on users, published workflows, workflow runs, storage and AI. You see them in **Settings → Subscription**.
+- A trial has lower limits than a paid plan: on users, published workflows, workflow runs, storage and AI. You see them, and the day the trial ends, in **Settings → Subscription**. They do not get lower during your trial.
 - If you do not choose a plan, the workspace becomes read-only when the trial ends, as described under [When a plan or trial ends](#when-a-plan-or-trial-ends).
 
 ## Plans and payment
