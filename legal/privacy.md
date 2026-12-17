@@ -40,7 +40,7 @@ Your name and work e-mail, and if you give them, your company, team size and mes
 
 ### When your company pays or asks for a refund
 
-- **Payments:** the plan or credit you bought, the amount, the date and the payment reference. You enter your card details on Zarinpal's page. We never receive the full card number. [What Zarinpal returns to us — to be confirmed when online payment is ready]
+- **Payments:** the plan or credit you bought, the amount, the date and the payment reference. You enter your card details on Zarinpal's page. We never receive the full card number. [What we send to Zarinpal and what it returns — to be confirmed when online payment is ready]
 - **Refunds:** who asked, the calculation, and your company's bank account number (IBAN), which is stored encrypted. Only our platform admins can see it.
 
 ### On this documentation site

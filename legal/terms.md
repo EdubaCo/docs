@@ -109,7 +109,7 @@ Eduba's software is licensed under the GNU Affero General Public License 3.0 or 
 
 ## Changes to these terms
 
-When we change these terms, we publish the new version on this page with its version number and date, and tell workspace admins. It applies from your next paid period, unless the law requires it sooner. During a trial it applies 30 days after we publish it.
+When we change these terms, we publish the new version on this page with its version number and date, and tell workspace admins. It applies from your next paid period, unless the law requires it sooner.
 
 ## Contact
 
