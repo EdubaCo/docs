@@ -10,6 +10,26 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.12.0 {#v0-12-0}
+
+*17 December 2026.*
+
+### New
+
+- **Your dashboard updates by itself.** When a colleague gives you a step or finishes one you were waiting for, the dashboard shows it within a few seconds. You no longer need to reload the page.
+- **Time and date on the dashboard.** A new gadget shows the current time and today's date, in the Persian calendar when you use Eduba in Persian. It is part of the default dashboard; if you have arranged your own, add **Time and date** from **Customize**.
+- **Keep more than one dashboard layout.** In **Customize**, arrange your gadgets, give the layout a name and select **Save view**. You can keep up to 10 views and switch between them, and **Reset to default** brings back the original dashboard.
+
+### Improved
+
+- **You see where a gadget will land.** While you drag a gadget, the place it will drop into is highlighted.
+- **The task overview fits the space it has.** It shows a table where there is room and cards where there is not, without scrolling sideways.
+- **Team work includes your own tasks.** If you lead a unit, **Team work** shows you together with everyone below you, including people in sub-units.
+
+### Fixed
+
+- **The task overview filters offer only what applies to you.** **People** appears for unit heads and lists them and the people below them. **Projects** lists the projects you have had a step in.
+
 ## 0.11.1 {#v0-11-1}
 
 *16 December 2026.*
