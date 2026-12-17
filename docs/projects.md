@@ -24,7 +24,7 @@ Available fields and actions depend on your permissions and workspace configurat
 
 When a project's customer has a logo, the project page shows it in place of the project's initials. The projects list does the same; to see initials there instead, turn off **Show the customer's logo instead of the project's initials** in **Preferences → Display**. This choice applies only to you.
 
-To change or clear a project's customer, select **Edit** on the project page.
+To change or clear a project's customer, select the pencil, **Edit project**, on the project page.
 
 ## Follow project work
 
