@@ -21,7 +21,20 @@ Use **Subscriptions** to select an organization, assign or change its plan, reco
 
 **Plans** manages the plan catalog, limits, prices and availability. **Wallets** shows account credit and allows reasoned adjustments. **Invoices** records and tracks manual invoices. Referral and affiliate screens manage rewards, commissions, and items held for review. Check the applicable plan and financial records before making changes.
 
-**AI default** sets the provider configuration used by eligible workspaces without their own model. Each workspace still enables AI in its own settings.
+### AI and credit {#ai-and-credit}
+
+**AI and credit** sets the model and key behind Eduba AI, used by eligible workspaces without their own model. Each workspace still enables AI in its own settings.
+
+1. Choose the model, enter its key and save.
+2. Under **Prices**, enter what the supplier charges per million input and output tokens, and your markup. **Eduba AI stays off until prices are saved.** Changing the model or its endpoint clears the prices, so enter them again.
+
+If the supplier reports the cost of each reply, you can use that cost instead. The prices still apply when a reply has none.
+
+The page then shows this month's supplier cost, what workspaces were charged, and purchased credit they have not used. Open a workspace to see its use by member and its credit history, or to **add or remove credit** with a reason. The workspace sees the change but not the reason.
+
+Each plan's monthly AI allowance is set in **Plans**. A blank field uses the tier default: none on Starter, $2 on Professional and $10 on Enterprise. Like a plan's other limits, a change reaches a workspace when the plan is next assigned to it. Workspaces that use their own provider are not measured or limited.
+
+### Network and dependencies
 
 **Connector network** lists the servers on private networks that [connectors](./storage-and-connectors.md#email-connectors) may reach. Connectors never connect to a private, loopback or link-local address, such as a mail server on an office network, unless its host is listed here, one per line (`mail.lan.example.com`, `10.0.0.25`, `host:port` or `*.lan.example.com`). The host must also be in the allowed hosts of the connector's secret. Changes reach every connector within 5 minutes.
 
