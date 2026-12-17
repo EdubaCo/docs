@@ -10,7 +10,7 @@ description: What personal data Eduba collects, why, where it is kept, for how l
 # Privacy policy
 
 :::warning Draft
-Draft, version 0.1, last updated 2026-12-06. This text is incomplete: the bracketed parts are still to be filled in.
+Draft, version 0.2, last updated 2026-12-17. This text is incomplete: the bracketed parts are still to be filled in, and a lawyer has not checked it yet.
 :::
 
 This policy covers the Eduba service: the workspaces we host for companies, the access-request form, and this documentation site.
@@ -37,6 +37,11 @@ Your name and work e-mail, and if you give them, your company, team size and mes
 - **Push devices (only if you turn on push):** for each device, the address your browser's push service gives it, the encryption keys for it (stored encrypted), the browser and system name, and when it was added and last used.
 - **Audit log:** a record of actions in the workspace (who did what, and when), including successful and failed sign-ins.
 - **Workspace content:** what your company puts in Eduba, such as tasks, workflows and their runs, documents, uploaded files and comments.
+
+### When your company pays or asks for a refund
+
+- **Payments:** the plan or credit you bought, the amount, the date and the payment reference. You enter your card details on Zarinpal's page. We never receive the full card number. [What Zarinpal returns to us — to be confirmed when online payment is ready]
+- **Refunds:** who asked, the calculation, and your company's bank account number (IBAN), which is stored encrypted. Only our platform admins can see it.
 
 ### On this documentation site
 
@@ -84,12 +89,13 @@ If your company connects its own database, file storage or mailbox to its worksp
 
 ## Who else receives data
 
-We do not sell personal data and do not use it for advertising. Only these three services receive personal data from us:
+We do not sell personal data and do not use it for advertising. Only these four services receive personal data from us:
 
 | Who | What for | When |
 |---|---|---|
 | PostHog Inc. (EU region) | Usage analytics | Only if you opt in |
 | Anthropic | AI features | Only when someone in your workspace uses an AI feature, and your workspace uses the default provider |
+| Zarinpal | Taking online payments | Only when someone pays online for your company |
 | Your browser's push service (Google, Mozilla or Apple) | Delivering push notifications to your device, encrypted | Only for a device where you switched push on |
 
 We may also disclose data when the law requires it.
@@ -105,7 +111,8 @@ We may also disclose data when the law requires it.
 
 ## How long we keep data
 
-- **Workspace data** is kept as long as the workspace is active, then deleted on request or at contract end. Before deletion, your company can receive an export of its data. Our security log keeps a record that the workspace was closed.
+- **Workspace data** is kept while your company has a plan or a trial, and for 30 read-only days after it ends. During those days a workspace admin can ask for a full export. Then we delete the data. An admin can also ask us to delete it sooner. Our security log keeps a record that the workspace was closed.
+- **Payments, invoices and refund requests** are kept after the workspace is deleted, for as long as tax law requires: [period — to be completed]. We erase the bank account number 90 days after a refund request is closed.
 - **A deleted user:** when a workspace admin deletes a user, we erase their name, e-mail, password and authenticator secret and end their sessions. The audit log keeps the record of their actions, but it no longer names them. Comments and other text people wrote stay as your company's records.
 - **Access requests** that no one answers expire after 30 days. Ninety days after a request is decided or expires, we erase the name, e-mail and other details in it.
 - **Usage analytics:** up to one year at PostHog.
