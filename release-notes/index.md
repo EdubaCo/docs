@@ -10,6 +10,34 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.13.0 {#v0-13-0}
+
+*18 December 2026.*
+
+### New
+
+- **Customers.** Keep your customers in one place: a list of customers and, for each one, a page with its contacts, documents and logo. When you create or edit a project, pick its customer and the customer's logo shows on the project.
+- **Steps on the task page.** A task now shows its steps one after another, with a stepper and the due date of the step you are on.
+- **Send a step back, or take it back.** Sending a step back needs a reason, which the person who receives it can read. Until the next step is submitted, you can take back a step you submitted.
+- **Plan limits apply.** The number of people, published workflows and runs per month follow your plan. When an action is refused, Eduba tells you which limit stopped it, and the subscription page shows your use next to each limit.
+- **AI features follow your plan.** **Settings → AI** shows your Eduba AI credit, how much has been used and the limit per member. Which AI features you can use depends on your plan.
+- **Persian or Latin digits.** In the Persian interface you can choose whether numbers show in Persian or Latin digits.
+- **Cancel a task whose run is stuck.** If a task cannot move because its run is stuck, you can now cancel it.
+- **Current step in the team task list.** The team's task list shows each task's current step and its due date.
+
+### Improved
+
+- **Less explanatory text on screens.** Screens no longer repeat what a heading or a button already says.
+
+### Fixed
+
+- **Forms and workflows.** A number of faults found while testing forms and workflows are fixed.
+
+### For administrators
+
+- **Read-only workspaces.** When a workspace's plan ends, it becomes read-only: people can still open and read their work, but cannot change it.
+- **Platform admins get e-mail.** Platform admins now receive an e-mail about events that need them, such as new access requests.
+
 ## 0.12.0 {#v0-12-0}
 
 *17 December 2026.*
