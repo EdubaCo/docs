@@ -25,7 +25,7 @@ A field marked **Managed by your admin** cannot be changed here. Your display na
 
 ## Personal preferences
 
-- Under **Display**, choose a theme, density, accent color, and font for your view. Under **Language & region**, choose the interface language; its reading direction follows the language.
+- Under **Display**, choose a theme, density, accent color, and font for your view. In the Persian interface you can also choose Persian or Latin **digits**. Under **Language & region**, choose the interface language; its reading direction follows the language.
 - Under **Notifications**, choose how each event reaches you: in the app, in the app and by email, or muted. See [Notifications](./notifications.md).
 - Under **Away & delegation**, choose a colleague, the roles to delegate, and a start and end time. During that period the delegate receives the permissions granted by those roles. Revoke a delegation early if needed. See [Delegations](./delegations.md).
 
