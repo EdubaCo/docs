@@ -105,9 +105,9 @@ card. It contains the form the workflow's step defines — typically a decision
 (for example *approve*, *approve with minor comments*, or *reject*), a comment
 box, and optional attachments.
 
+- **People** — the task's people are shown as a short line under the header. If you may change them, **Edit** opens a window with the pickers.
 - **Assign-team (staffing) steps** — when a workflow reaches a staffing step,
-  the card asks you to pick the task's **Responsible** person, **Reviewer**,
-  **Due date**, and — for workflows that include a review subflow — optional
+  the card asks you to pick the task's **Due date**, and — for workflows that include a review subflow — optional
   review gate actors (**Supervisor**, **Checker**, **Approver**, chosen as a
   person, a user group, or *Same as reviewer*). Later workflow steps route to
   the people you pick here.
