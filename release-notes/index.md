@@ -10,6 +10,24 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.14.0 {#v0-14-0}
+
+*19 December 2026.*
+
+### New
+
+- **Two-step verification.** In your account's security settings, turn on two-step verification with an authenticator app: from then on you enter a code from the app when you sign in. You also get ten backup codes, each usable once, for when you don't have your phone. You can make a new set of backup codes or turn two-step verification off again.
+- **Sign in with a passkey.** Add a passkey in your account's security settings, then sign in with it on your workspace's own address, without typing a password. You can rename and remove your passkeys there.
+
+### Fixed
+
+- **Sign-in and pages failing under load.** When many people were working at once, signing in or opening a page could fail with an error. Eduba now keeps far fewer database connections open, and if the database is briefly busy it says so instead of failing.
+
+### For administrators
+
+- **Help a member who is locked out.** On the members page, an administrator can send a member a one-time link to set a new password (valid for 24 hours) and can reset a member's two-step verification, with the option to remove their passkeys too. The member is told by e-mail.
+- **When a workspace administrator is locked out.** The platform operator can now set a new password for a workspace's administrator, send them a reset link or reset their two-step verification. The administrator is told by e-mail.
+
 ## 0.13.0 {#v0-13-0}
 
 *18 December 2026.*
