@@ -10,6 +10,32 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.15.0 {#v0-15-0}
+
+*20 December 2026.*
+
+### New
+
+- **Create a task in two steps.** Pick the workflow first, then fill in the task. The workflow picker shows each workflow's diagram and a large preview before you choose it. You can also create a new project right from Create Task, and dates use the Jalali calendar when you work in Persian.
+- **Step description and required input.** A workflow step can carry a short description, and the person who designs the workflow can require a note, a file or a form before the step can be completed.
+- **People on the task page.** The task page shows who is involved in one short line, with an Edit button to change them.
+- **Task overview.** Choose which columns the task overview shows, including who holds each task. Each number appears once and the layout follows the width of your screen. Tasks held through an open workflow are now counted.
+- **A phone-friendly dashboard.** On a phone the dashboard has a greeting card, figure tiles and a bottom bar with four entries and a More menu. Hold a gadget for a moment to pick it up and drag it where you want it. Customizing the dashboard now starts with Add a gadget, and gadgets follow their height.
+- **Click anyone's picture to see their card.** Every member's picture, in My work and in the Reassign dialog too, opens that person's card.
+- **Projects cards show labelled counts.** Long names that don't fit are cut with a dotted underline, and hovering shows the full text.
+
+### Improved
+
+- **Designer in one place.** Workflows, Subflows and Forms now open under Designer. Your old links still work.
+- **Standards inside Documents.** Standards is now a tab of Documents.
+- **Send-backs and take-backs show up at once.** When someone sends a step back or takes it back, a task page you have open updates without a refresh.
+- **Notes can't be deleted.** Decision notes and send-back reasons stay on the task for good.
+- **Form labels in another language.** A form written in a language other than the one you use now shows its labels correctly.
+
+### Fixed
+
+- **Working steadily under load.** Signing in no longer fails when the database has a brief hiccup, background mail checks pick up workspaces added later, and many workspaces upgrading at the same time no longer crowd the database.
+
 ## 0.14.0 {#v0-14-0}
 
 *19 December 2026.*
