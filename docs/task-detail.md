@@ -56,6 +56,22 @@ The body of the screen has four tabs:
   documents display an **AFC** lock indicator.
 - **Comments** — the discussion thread for this task.
 
+## The decision record and the discussion
+
+Two kinds of text sit on a task, and they behave differently.
+
+- **The record.** The note someone sends with a decision, and the reason a step
+  was sent back or taken back, belong to the step they were written on. They are
+  part of the task's history, so nobody can delete them, not even the author or
+  an administrator. When a step went back and was done again, the newest attempt
+  is shown and the earlier ones fold under **Earlier attempts**, each with its
+  own note, files and answers.
+- **The discussion.** Under the steps, **Discussion** is a thread for what people
+  say about the task. Anyone who can open the task can write in it, and can pick
+  a step with **About** so the comment names it. The author or an administrator
+  can remove a comment; the thread then shows *Comment removed by its author* (or
+  *by an administrator*) in its place, without the text.
+
 ## People's names and their cards
 
 Wherever this screen names a colleague (in **Activity**, **Comments**, the file
