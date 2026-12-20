@@ -112,6 +112,8 @@ box, and optional attachments.
   person, a user group, or *Same as reviewer*). Later workflow steps route to
   the people you pick here.
 
+Under the decision, **After you decide** lists where each outcome leads: the next step and who has it, or that the task closes. An outcome the workflow does not settle by itself has no row.
+
 To complete the step:
 
 1. Read the digest of what happened last and check the files you need.
