@@ -34,6 +34,27 @@ If this is your first design, follow [Your first workflow](./workflow-first.md).
 
 For a reusable sequence, see the [Subflow library](./subflow-library.md). To start work from a published definition, see [Creating work](./creating-work.md).
 
+## Stop outdated work before a decision
+
+Add **Check input revisions** before a step that releases work. It checks whether the project inputs handed off to the work are still at their latest revision, and gives a status: `current` or `superseded`. Put a **Branch** after it, and send `superseded` work back to the person who must update it.
+
+In a task's workflow it checks that task. In a project's workflow it checks every task of the project. It only sees inputs that were handed off to a task, and it changes nothing itself: use [Apply customer revision](./projects.md) to bring the work up to date. That restarts the task's workflow, and the status stays `superseded` until then. In a long workflow, send `superseded` work to a decision step instead, so that a responsible person can also accept it with a note.
+
+## Raise a change request while work continues
+
+Publish the change request as its own workflow and add it under **Linked tasks** in the main workflow. People can then start it from a running task at any moment, and the two are linked. The main task is not paused. Where it must wait, add an **Await linked tasks** step.
+
+## See how a workflow performs
+
+In Pro view, open **Performance** from the menu. For one workflow, or one run of it, the page shows:
+
+- the median time of each step, and the median wait for an approval
+- how many times a step ran again because the work came back
+- steps that passed their deadline
+- the open steps and who holds each
+
+You see your own steps and, if you head a unit, those of the people who report to you. A tenant administrator sees everyone's. A run you may open in full is shown in full.
+
 ## Short glossary
 
 The canvas stores a **BPMN** process behind the scenes. A *gateway* is the diagram name for a Branch, Parallel, or Join. A *sequence flow* is a connection between steps. You do not need to edit BPMN XML to build or publish a workflow.
