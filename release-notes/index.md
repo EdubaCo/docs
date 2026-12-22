@@ -10,6 +10,23 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.17.0 {#v0-17-0}
+
+*22 December 2026.*
+
+### New
+
+- **Ask for files in a form.** The form editor has a **File upload** field. Set how many files it takes, which types, and which folder they go to. The person doing the step uploads them as part of the form.
+- **A file knows its step.** A file added through a form's file field is listed under the step it was added in, also when several steps run in parallel.
+- **Remove a wrong file before you submit.** Until you submit the step, you can delete a file you added through its form.
+
+### Fixed
+
+- **Two open steps on one task.** After you submit one, the other no longer shows as already submitted, typed text no longer carries over, and a file added in the second step is filed under that step.
+- **Linked tasks and start forms.** Starting a linked task now checks and saves the answers of the start form, so a step assigned from them no longer opens with nobody.
+- **Who may add files** now also applies when a new revision of a task file is added from the documents area.
+- **Erasing a user** also removes their passkeys, backup codes, password reset links and push devices.
+
 ## 0.16.0 {#v0-16-0}
 
 *22 December 2026.*
