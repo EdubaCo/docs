@@ -10,6 +10,34 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.18.0 {#v0-18-0}
+
+*23 December 2026.*
+
+### New
+
+- **Parallel steps in one list.** When several of your steps run side by side, the task page shows them as one list in the workflow's order: fold them, see "2 of 3 done", and finished ones turn green. Easy view shows the same list.
+- **A history card.** The task's history can be sorted, filtered by person, and **Show in workflow** points out a step in the diagram.
+- **Replies and reactions.** Reply to a comment in a task's discussion with a quote, or react to it.
+- **Require two-step sign-in.** An admin can require it for the whole workspace (**Settings → Security**). Members without it set it up before they can continue.
+- **Move your data.** Workspaces that bring their own server can move the database or files to it, or back to Eduba, from the settings pages. The workspace is paused while the data is copied.
+- **Form hide conditions** have a condition builder and a FEEL editor, and mistakes are pointed out while you edit and when you publish.
+
+### Changed
+
+- **The task page.** The description and files sit above the steps, so the step has the full width (on a phone they follow the steps). A step with its own file field no longer shows a second drop area.
+- **Publishing a workflow** is refused when a step is set to a person, role or group but none is chosen. Already published workflows keep running.
+- **Formulas that cost too much are refused.** A very long or very heavy formula is rejected in the editor and at publish, and stopped if it runs too long.
+- **Your own database must use TLS.** Turning TLS off is no longer offered.
+
+### Fixed
+
+- **Hidden form fields** now behave the same on the page and on the server.
+- **Cancel task** appears in the task's **Actions** menu for everyone who is allowed to cancel a run.
+- **Signing in from another app** returns you to it after you sign in.
+- **Role names** on members are readable in the dark theme.
+- **Your own storage or database settings** are hidden where the plan does not include them, and a change that is refused no longer takes the workspace offline.
+
 ## 0.17.0 {#v0-17-0}
 
 *22 December 2026.*
