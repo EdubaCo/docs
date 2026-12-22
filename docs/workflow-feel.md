@@ -50,6 +50,8 @@ A published version cannot be edited. Its panel is read-only, conditions read as
 
 Under the box the designer says **Valid**, or what is wrong. A field that the step does not have, or a condition that can never be true or false, stops publishing. A name it does not know, a step that does not run before the Branch, or a value the field cannot take is a warning.
 
+A formula that takes too long to run also stops publishing. This only happens with loops over very large ranges, or with several large loops inside each other. If the amount of data makes a formula too slow while work is running, the run stops at that step and an administrator is told.
+
 ## The default path
 
 Tick **Otherwise (default path)** on one exit. Work takes it when no other condition is true, and it needs no condition of its own. If no condition is true and there is no default path, the run stops at the Branch and an administrator is told.
