@@ -24,6 +24,6 @@ Select a human step to choose who will receive it in **My Work**.
 | Rule | A configured assignment rule. |
 | Advanced | A structured assignment for cases the other choices cannot express. |
 
-With **Dynamic** or **Advanced**, the step reads its person from a value such as `review_1__approver`. Publishing refuses a value that nothing sets, or that a later step sets, because the step would open with nobody assigned.
+With **Dynamic** or **Advanced**, the step reads its person from a value such as `review_1__approver`. Publishing refuses a value that nothing sets, or that a later step sets, because the step would open with nobody assigned. It also refuses a step set to a person, role or group while none is chosen.
 
 **Assign team** lets an authorized person set the task's Responsible and Reviewer before later steps use those slots. If a selected slot is empty when a step starts, nobody receives it. For a first workflow, choose the Responsible person when creating the task.
