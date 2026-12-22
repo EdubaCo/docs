@@ -10,6 +10,37 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.16.0 {#v0-16-0}
+
+*22 December 2026.*
+
+### New
+
+- **Subflows that fit each use.** A workflow can now give a subflow a role, a title, a description and a form each time it uses it, so one subflow can serve many departments. Select the subflow in the designer and use **Edit inputs** to change them later.
+- **Two ready subflows in every workspace.** **Do and review** sends work to a reviewer and back until it is approved. **Customer submission** packages the documents, records the customer's answer and sends the work back when the customer asks for changes.
+- **More customer answers.** An external review step can also offer **Approved with comments** and **Revise and resubmit**.
+- **Check input revisions.** A new step tells a workflow whether the work uses the latest revision of the project's inputs, so outdated work can be stopped before a decision.
+- **Workflow performance.** In Pro view, **Performance** shows how long each step takes, how long approvals wait, how often work comes back, what is overdue and who holds it. Managers see their own people's steps.
+- **Who may add files.** A workflow can name the people who may add files to its tasks. An administrator sets the rule for all other workflows in Settings, under **Files on tasks**.
+- **Notice of a new file.** When someone else adds a file to a task, the people who hold its open steps get a notification.
+- **Discussion and decision record.** The task page keeps decisions and their reasons apart from the everyday discussion.
+- **See where each decision leads.** Every outcome on a decision step says which step comes next.
+- **Priority filter in My Work.** Show only the tasks of one priority.
+
+### Improved
+
+- **Safer publishing.** A workflow can't be published when one of its steps would open with nobody assigned because the person comes from a value that nothing sets. A workflow already published keeps running, but may need this fixed before you publish it again.
+- **No needless Claim.** A step that names one person is theirs at once.
+- **A step's history.** Each step on the task page lists its files, handoffs and send-backs with who and when.
+- **Run inspector.** It opens only for people allowed to see it, and lists the run's steps in a table.
+- **First sign-in for administrators.** A new workspace administrator starts with the setup page.
+
+### Fixed
+
+- **Submitting a finished step.** Sending a step that was already finished now says so instead of showing an error.
+- **Stuck steps in repeated subflows.** When the same subflow runs several times at once, each stuck step is now reported on its own.
+- **Many workspaces at once.** One busy workspace no longer slows down the others' workflows.
+
 ## 0.15.0 {#v0-15-0}
 
 *20 December 2026.*
