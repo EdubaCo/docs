@@ -21,9 +21,12 @@ You can open a run from the **Open run inspector** action in
 of the [Workflow designer](./workflow-designer.md).
 
 :::info Access
-Viewing a run is governed by the [policy engine](./policy.md). If you do not
-have access to a run's details, ask the run owner or a workspace administrator
-to check your role and permissions.
+The inspector is for workspace administrators, workflow admins and any role that
+was given the **View run inspector** permission. Everyone else follows a task from
+its [Task detail](./task-detail.md) page: a link to the inspector of a task's run
+takes them there, and the **Open run inspector** action is not shown to them.
+A project's own run has no task page, so its participants still open the
+inspector. Viewing a run is also governed by the [policy engine](./policy.md).
 :::
 
 ## Run header and status
@@ -53,6 +56,10 @@ Select any node to open its **drill-down** panel and inspect its recorded
 event timeline below to that node; choose **Clear selection** to return to the
 full run timeline.
 
+For a run that belongs to a task, a **step table** lists each human step with its
+status, who holds it (a person, or the role while nobody does) and who completed it
+and when.
+
 ## Timeline and context
 
 - **Timeline** — lists recorded run events in chronological order. Expand an
@@ -68,11 +75,12 @@ full run timeline.
 
 ## Taking action from the inspector
 
-If you hold an open wait token on the run, an **Action** panel appears with the
-step's form (such as decision, comment, and optional file attachments).
-Submitting the form records your decision and advances the run, just as it does
-in [Task detail](./task-detail.md). If another participant holds the step, or
-the run is already closed, the inspector is watch-only.
+Steps of a task are worked on [Task detail](./task-detail.md); its inspector has no
+action panel. A project's own run has no task page, so if you hold an open step on
+it, an **Action** panel named after the step appears with the step's form (such as
+decision, comment, and optional file attachments). Submitting the form records your
+decision and advances the run. If another participant has claimed the step, or the
+run is already closed, the inspector is watch-only.
 
 ## Failed steps, unassignable steps, and stalled rounds
 
