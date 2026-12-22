@@ -27,11 +27,13 @@ behave:
   number, or a symbol. These rules apply whenever a member sets or resets a
   password.
 - **Session lifetime** — set how many hours a member session stays valid.
-- **Multi-factor authentication (MFA)** — when workspace member MFA enrollment
-  is enabled on your deployment, you can require members to authenticate with
-  an authenticator app. If member MFA enrollment is not yet enabled on your
-  deployment, the toggle stays disabled so members cannot be locked out.
-  Platform-admin sign-in always requires TOTP MFA; see [App admin](./app-admin.md).
+- **Multi-factor authentication (MFA)** — turn on **Require multi-factor
+  authentication** to make every member sign in with a code from an
+  authenticator app. A member who has not set one up, including you, is asked to
+  do it before they can go on, and gets backup codes at the end. While the
+  requirement is on, members cannot turn off their second step. It can take a few
+  minutes to reach everyone. Platform-admin sign-in always requires TOTP MFA; see
+  [App admin](./app-admin.md).
 
 ## Single sign-on (SSO)
 
