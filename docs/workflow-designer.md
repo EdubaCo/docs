@@ -10,7 +10,7 @@ sourceFiles:
   - packages/workflow-modeler/src/react/AssigneeField.tsx
   - packages/workflow-modeler/src/react/WaitTimerConfig.tsx
   - packages/workflow-modeler/src/react/PropertiesPanel.tsx
-sourceHash: 57406395fb11412546f2fddf8753c33b47a81f4f0677c443aca286f7fda129db
+sourceHash: b7a4409c5c53a1a42ac18ee703a52fa753c9e84f74f1963c9f193c9a0b383a6f
 ---
 
 # Workflow designer
@@ -33,6 +33,10 @@ If this is your first design, follow [Your first workflow](./workflow-first.md).
 **Start** and **End** bound the path. **Decision** asks a person to choose an outcome; **Branch** routes using that outcome. **Parallel** and **Join** split and reunite work. **Assign team** fills a task's Responsible and Reviewer slots. **Notification** sends an alert, **Wait** pauses for a configured duration, and a **Subflow** reuses a published set of steps. AI advisory blocks can prepare information for a person to review.
 
 For a reusable sequence, see the [Subflow library](./subflow-library.md). To start work from a published definition, see [Creating work](./creating-work.md).
+
+## Let people pick several values in a form
+
+In the form designer, **Checklist** prints every option. For a long list, such as people or skills, add **Multi-select (searchable)** instead: the person types to narrow the list, presses Enter to pick, and each pick appears as a chip that can be removed. Write the options yourself, or take them from people, roles, groups or the task's documents. A branch can test the answer with `list contains(field, "value")`.
 
 ## Stop outdated work before a decision
 
