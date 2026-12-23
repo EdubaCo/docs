@@ -10,7 +10,7 @@ sourceFiles:
   - packages/workflow-modeler/src/react/AssigneeField.tsx
   - packages/workflow-modeler/src/react/WaitTimerConfig.tsx
   - packages/workflow-modeler/src/react/PropertiesPanel.tsx
-sourceHash: 57406395fb11412546f2fddf8753c33b47a81f4f0677c443aca286f7fda129db
+sourceHash: b7a4409c5c53a1a42ac18ee703a52fa753c9e84f74f1963c9f193c9a0b383a6f
 ---
 
 # طراح گردش‌کار
