@@ -10,7 +10,7 @@ sourceFiles:
   - packages/workflow-modeler/src/react/AssigneeField.tsx
   - packages/workflow-modeler/src/react/WaitTimerConfig.tsx
   - packages/workflow-modeler/src/react/PropertiesPanel.tsx
-sourceHash: d723b97d900a89393f8be145da3131e995c52c2626c19917a596bd1d3234c18c
+sourceHash: 7f35697263a0670b8c34ad6af89c29ade1b5977f6735fa79d54268410cec2bb3
 ---
 
 # Workflow designer
@@ -37,6 +37,14 @@ For a reusable sequence, see the [Subflow library](./subflow-library.md). To sta
 ## Ask for a file or set a time limit
 
 To make a person attach a file, link a form to the step and add a required file field to it. To limit how long a step may take, set **Time allowed (hours)**.
+
+A late step stays with its own assignee, who gets a reminder. To hand it over instead, use **If late, move to**, which appears once a time is set. Press **Add a person** and pick who gets the step, in order: you can choose a person, a role or a group, as you do for the assignee.
+
+- The step moves to the first person when the time runs out, then to the next one each time the same number of hours passes. The last person keeps it.
+- Each new person gets a notification. If someone had claimed the step, the claim is released.
+- The due time does not change, so the step still shows as late.
+
+This applies to task, decision and review steps, and takes effect in tasks started after you publish.
 
 Older steps may still have **Require a file** or a fixed date under **Due by (SLA)**. Both are marked **Deprecated setting**. Published workflows keep working with them, but you must clear them before you publish a new revision:
 
