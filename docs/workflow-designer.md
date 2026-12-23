@@ -54,6 +54,15 @@ A branch can test how many rows were added, for example `count(request__parts) >
 
 Publish the change request as its own workflow and add it under **Linked tasks** in the main workflow. People can then start it from a running task at any moment, and the two are linked. The main task is not paused. Where it must wait, add an **Await linked tasks** step.
 
+## Ask for a file or set a time limit
+
+To make a person attach a file, link a form to the step and add a required file field to it. To limit how long a step may take, set **Time allowed (hours)**.
+
+Older steps may still have **Require a file** or a fixed date under **Due by (SLA)**. Both are marked **Deprecated setting**. Published workflows keep working with them, but you must clear them before you publish a new revision:
+
+- **Require a file**: if the step has no form and no text, number or yes/no fields of its own, press **Replace with a file field**. The designer creates the form and links it. Otherwise, or if the step asks for the file on some decisions only, follow the note under the setting.
+- **Due by (SLA)**: clear the date and use **Time allowed (hours)** or the task's due date.
+
 ## See how a workflow performs
 
 In Pro view, open **Performance** from the menu. For one workflow, or one run of it, the page shows:
