@@ -10,7 +10,7 @@ sourceFiles:
   - packages/workflow-modeler/src/react/AssigneeField.tsx
   - packages/workflow-modeler/src/react/WaitTimerConfig.tsx
   - packages/workflow-modeler/src/react/PropertiesPanel.tsx
-sourceHash: 57406395fb11412546f2fddf8753c33b47a81f4f0677c443aca286f7fda129db
+sourceHash: d723b97d900a89393f8be145da3131e995c52c2626c19917a596bd1d3234c18c
 ---
 
 # Workflow designer
@@ -33,6 +33,15 @@ If this is your first design, follow [Your first workflow](./workflow-first.md).
 **Start** and **End** bound the path. **Decision** asks a person to choose an outcome; **Branch** routes using that outcome. **Parallel** and **Join** split and reunite work. **Assign team** fills a task's Responsible and Reviewer slots. **Notification** sends an alert, **Wait** pauses for a configured duration, and a **Subflow** reuses a published set of steps. AI advisory blocks can prepare information for a person to review.
 
 For a reusable sequence, see the [Subflow library](./subflow-library.md). To start work from a published definition, see [Creating work](./creating-work.md).
+
+## Ask for a file or set a time limit
+
+To make a person attach a file, link a form to the step and add a required file field to it. To limit how long a step may take, set **Time allowed (hours)**.
+
+Older steps may still have **Require a file** or a fixed date under **Due by (SLA)**. Both are marked **Deprecated setting**. Published workflows keep working with them, but you must clear them before you publish a new revision:
+
+- **Require a file**: if the step has no form, press **Replace with a file field**. The designer creates the form and links it. If the step already has a form, or asks for the file on some decisions only, follow the note under the setting.
+- **Due by (SLA)**: clear the date and use **Time allowed (hours)** or the task's due date.
 
 ## Stop outdated work before a decision
 
