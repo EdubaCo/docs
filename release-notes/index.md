@@ -10,6 +10,21 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.18.1 {#v0-18-1}
+
+*23 December 2026.*
+
+### Changed
+
+- **The task page uses the full width.** Files have their own row above the steps, and a long list no longer leaves a hole beside it.
+- **The task's description** opens from the arrow next to its title, as on a project.
+
+### Fixed
+
+- **Text reads in its own direction.** A Persian title, name or description reads right to left in the English interface, and an English one left to right in the Persian interface.
+- **Shortened text is cut at its end**, not at its start, in either language.
+- **My Work sentences** keep a name that mixes Persian and English in the right order.
+
 ## 0.18.0 {#v0-18-0}
 
 *23 December 2026.*
