@@ -10,7 +10,7 @@ sourceFiles:
   - packages/workflow-modeler/src/react/AssigneeField.tsx
   - packages/workflow-modeler/src/react/WaitTimerConfig.tsx
   - packages/workflow-modeler/src/react/PropertiesPanel.tsx
-sourceHash: d723b97d900a89393f8be145da3131e995c52c2626c19917a596bd1d3234c18c
+sourceHash: b7a4409c5c53a1a42ac18ee703a52fa753c9e84f74f1963c9f193c9a0b383a6f
 ---
 
 # Workflow designer
@@ -34,15 +34,6 @@ If this is your first design, follow [Your first workflow](./workflow-first.md).
 
 For a reusable sequence, see the [Subflow library](./subflow-library.md). To start work from a published definition, see [Creating work](./creating-work.md).
 
-## Ask for a file or set a time limit
-
-To make a person attach a file, link a form to the step and add a required file field to it. To limit how long a step may take, set **Time allowed (hours)**.
-
-Older steps may still have **Require a file** or a fixed date under **Due by (SLA)**. Both are marked **Deprecated setting**. Published workflows keep working with them, but you must clear them before you publish a new revision:
-
-- **Require a file**: if the step has no form, press **Replace with a file field**. The designer creates the form and links it. If the step already has a form, or asks for the file on some decisions only, follow the note under the setting.
-- **Due by (SLA)**: clear the date and use **Time allowed (hours)** or the task's due date.
-
 ## Stop outdated work before a decision
 
 Add **Check input revisions** before a step that releases work. It checks whether the project inputs handed off to the work are still at their latest revision, and gives a status: `current` or `superseded`. Put a **Branch** after it, and send `superseded` work back to the person who must update it.
@@ -52,6 +43,15 @@ In a task's workflow it checks that task. In a project's workflow it checks ever
 ## Raise a change request while work continues
 
 Publish the change request as its own workflow and add it under **Linked tasks** in the main workflow. People can then start it from a running task at any moment, and the two are linked. The main task is not paused. Where it must wait, add an **Await linked tasks** step.
+
+## Ask for a file or set a time limit
+
+To make a person attach a file, link a form to the step and add a required file field to it. To limit how long a step may take, set **Time allowed (hours)**.
+
+Older steps may still have **Require a file** or a fixed date under **Due by (SLA)**. Both are marked **Deprecated setting**. Published workflows keep working with them, but you must clear them before you publish a new revision:
+
+- **Require a file**: if the step has no form and no text, number or yes/no fields of its own, press **Replace with a file field**. The designer creates the form and links it. Otherwise, or if the step asks for the file on some decisions only, follow the note under the setting.
+- **Due by (SLA)**: clear the date and use **Time allowed (hours)** or the task's due date.
 
 ## See how a workflow performs
 
