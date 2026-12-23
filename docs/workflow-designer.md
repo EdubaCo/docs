@@ -10,7 +10,7 @@ sourceFiles:
   - packages/workflow-modeler/src/react/AssigneeField.tsx
   - packages/workflow-modeler/src/react/WaitTimerConfig.tsx
   - packages/workflow-modeler/src/react/PropertiesPanel.tsx
-sourceHash: 57406395fb11412546f2fddf8753c33b47a81f4f0677c443aca286f7fda129db
+sourceHash: b7a4409c5c53a1a42ac18ee703a52fa753c9e84f74f1963c9f193c9a0b383a6f
 ---
 
 # Workflow designer
@@ -38,17 +38,17 @@ For a reusable sequence, see the [Subflow library](./subflow-library.md). To sta
 
 In the form designer, **Checklist** prints every option. For a long list, such as people or skills, add **Multi-select (searchable)** instead: the person types to narrow the list, presses Enter to pick, and each pick appears as a chip that can be removed. Write the options yourself, or take them from people, roles, groups or the task's documents. A branch can test the answer with `list contains(field, "value")`.
 
-## Ask for a list of rows in a form
-
-To collect several items of the same kind, such as the parts of a request, add **Repeating rows** to the form and drop the columns into it. A list takes 1 to 8 columns: text, number, date, checkbox, or a select with options you write yourself. The person presses **Add a row** for each item, up to 50 rows, and a finished step shows the answer as a table. Turn on **Required** to ask for at least one row.
-
-A branch can test how many rows were added, for example `count(request__parts) > 3`. In the condition builder, choose the entry that ends in "(number of rows)". A branch cannot read a single cell.
-
 ## Stop outdated work before a decision
 
 Add **Check input revisions** before a step that releases work. It checks whether the project inputs handed off to the work are still at their latest revision, and gives a status: `current` or `superseded`. Put a **Branch** after it, and send `superseded` work back to the person who must update it.
 
 In a task's workflow it checks that task. In a project's workflow it checks every task of the project. It only sees inputs that were handed off to a task, and it changes nothing itself: use [Apply customer revision](./projects.md) to bring the work up to date. That restarts the task's workflow, and the status stays `superseded` until then. In a long workflow, send `superseded` work to a decision step instead, so that a responsible person can also accept it with a note.
+
+## Ask for a list of rows in a form
+
+To collect several items of the same kind, such as the parts of a request, add **Repeating rows** to the form and drop the columns into it. A list takes 1 to 8 columns: text, number, date, checkbox, or a select with options you write yourself. The person presses **Add a row** for each item, up to 50 rows, and a finished step shows the answer as a table. Turn on **Required** to ask for at least one row.
+
+A branch can test how many rows were added, for example `count(request__parts) > 3`. In the condition builder, choose the entry that ends in "(number of rows)". A branch cannot read a single cell.
 
 ## Raise a change request while work continues
 
