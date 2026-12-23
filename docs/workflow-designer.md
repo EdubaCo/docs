@@ -74,6 +74,16 @@ In Pro view, open **Performance** from the menu. For one workflow, or one run of
 
 You see your own steps and, if you head a unit, those of the people who report to you. A tenant administrator sees everyone's. A run you may open in full is shown in full.
 
+## Move a late step to someone else
+
+A late step stays with its own assignee, who gets a reminder. To hand it over instead, use **If late, move to**, which appears once **Time allowed (hours)** is set. Press **Add a person** and pick who gets the step, in order: you can choose a person, a role or a group, as you do for the assignee.
+
+- The step moves to the first person when the time runs out, then to the next one each time the same number of hours passes. The last person keeps it.
+- Each new person gets a notification. If someone had claimed the step, the claim is released.
+- The due time does not change, so the step still shows as late.
+
+This applies to task, decision and review steps, and takes effect in tasks started after you publish.
+
 ## Short glossary
 
 The canvas stores a **BPMN** process behind the scenes. A *gateway* is the diagram name for a Branch, Parallel, or Join. A *sequence flow* is a connection between steps. You do not need to edit BPMN XML to build or publish a workflow.
