@@ -20,6 +20,8 @@ Two permissions control this area. An administrator grants them in **Settings â†
 
 Anyone who can create projects can pick a customer for a project or type a new name, but does not see the customer's details without one of these permissions. By default only the workflow administrator role has them.
 
+A form can ask for a customer. Whoever holds the step sees the customers' names in that list, and nothing else about them, even without one of these permissions.
+
 ## Add or edit a customer
 
 1. Open **Customers** and select **New customer**.
