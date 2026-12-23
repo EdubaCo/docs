@@ -34,10 +34,11 @@ When you add the subflow to a workflow, choose **Fixed value** or **From a step*
 
 Publishing checks the values: the role must exist, the form must be published, and it must have every field the subflow reads. A fixed text cannot contain `${` or `#{`.
 
-## Two subflows every workspace has
+## Subflows every workspace has
 
 - **Do and review**: one person or role does the work, another reviews it, and returned work goes back to whoever did it until it is approved. It gives back the outcome and the approved document.
 - **Customer submission**: packages the project's documents, records the customer's answer, sends the work back for revision when the customer asks for it, and marks the documents AFC on approval. Use it in a project's workflow.
+- **Review by two** and **Review by three**: two or three people review at the same time, and the subflow waits for all of them. The outcome is approved when every reviewer approved, otherwise returned. Each must be a different person: whoever completed one review cannot complete another.
 
 ## Reuse and update a reference
 
