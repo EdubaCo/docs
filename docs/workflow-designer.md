@@ -38,6 +38,12 @@ For a reusable sequence, see the [Subflow library](./subflow-library.md). To sta
 
 In the form designer, **Checklist** prints every option. For a long list, such as people or skills, add **Multi-select (searchable)** instead: the person types to narrow the list, presses Enter to pick, and each pick appears as a chip that can be removed. Write the options yourself, or take them from people, roles, groups or the task's documents. A branch can test the answer with `list contains(field, "value")`.
 
+## Ask for a list of rows in a form
+
+To collect several items of the same kind, such as the parts of a request, add **Repeating rows** to the form and drop the columns into it. A list takes 1 to 8 columns: text, number, date, checkbox, or a select with options you write yourself. The person presses **Add a row** for each item, up to 50 rows, and a finished step shows the answer as a table. Turn on **Required** to ask for at least one row.
+
+A branch can test how many rows were added, for example `count(request__parts) > 3`. In the condition builder, choose the entry that ends in "(number of rows)". A branch cannot read a single cell.
+
 ## Stop outdated work before a decision
 
 Add **Check input revisions** before a step that releases work. It checks whether the project inputs handed off to the work are still at their latest revision, and gives a status: `current` or `superseded`. Put a **Branch** after it, and send `superseded` work back to the person who must update it.
