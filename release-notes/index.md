@@ -10,6 +10,37 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.19.0 {#v0-19-0}
+
+*24 December 2026.*
+
+### New
+
+- **Repeating rows in forms.** A form can ask for a list of items with its own columns, and a gateway can branch on the number of rows.
+- **More form choices.** A select can offer your customer list, a number field can show a unit or currency, and a long list can be a searchable multi-select.
+- **Review by two and Review by three.** Two ready-made subflows where different people review side by side. The result is approved only when all of them approve.
+- **A late step can move on.** Set **If late, move to** on a step, and each time its time allowed runs out it goes to the next person on the list.
+- **Earlier steps are picked by name** when you set who must not review.
+- **Team work breakdown** by person or project, beside the task list.
+- **Block usage** in the back office shows which tenants, workflows and unfinished runs still use each block.
+
+### Changed
+
+- **One task list on a project.** The Tasks tab shows a single list under the status counts, with status, people and priority filters. Cancelled tasks have their own count.
+- **Task overview** shows one status strip with four counts in place of the chart and cards.
+- **Task page:** steps that follow one another show as a to-do list, and files are in one list with one upload area.
+- **Some older blocks and settings are retired.** **Request Review**, **Approve**, **Require a file**, the fixed SLA date, and text, number and yes/no fields set directly on a step are no longer offered. A draft that still uses one cannot be published until you convert or remove it. Published workflows run as before.
+- **Engineering blocks** appear in the palette only when the engineering pack is active.
+- **A step with a form takes files through the form's file fields**, unless the step still has **Require a file** set.
+
+### Fixed
+
+- **Time allowed typed in the designer now takes effect** on human steps.
+- **Escalation reaches the right person.** The step's own assignee gets it first, and every person on the list is reached in turn.
+- **The person doing a step sees customer names** in a customer select.
+- **The same person cannot pass a two-review check by submitting twice at once.**
+- **A field offers only the option sources it can save.**
+
 ## 0.18.1 {#v0-18-1}
 
 *23 December 2026.*
