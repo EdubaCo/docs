@@ -34,6 +34,10 @@ If this is your first design, follow [Your first workflow](./workflow-first.md).
 
 For a reusable sequence, see the [Subflow library](./subflow-library.md). To start work from a published definition, see [Creating work](./creating-work.md).
 
+## Let people pick several values in a form
+
+In the form designer, **Checklist** prints every option. For a long list, such as people or skills, add **Multi-select (searchable)** instead: the person types to narrow the list, presses Enter to pick, and each pick appears as a chip that can be removed. Write the options yourself, or take them from people, roles, groups or the task's documents. A branch can test the answer with `list contains(field, "value")`.
+
 ## Stop outdated work before a decision
 
 Add **Check input revisions** before a step that releases work. It checks whether the project inputs handed off to the work are still at their latest revision, and gives a status: `current` or `superseded`. Put a **Branch** after it, and send `superseded` work back to the person who must update it.
