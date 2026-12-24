@@ -19,7 +19,7 @@ Use **Subscriptions** to select an organization, assign or change its plan, reco
 
 ## Billing and platform configuration {#billing-and-platform-configuration}
 
-**Plans** manages the plan catalog, limits, prices and availability. **Wallets** shows account credit and allows reasoned adjustments. **Invoices** records and tracks manual invoices. Referral and affiliate screens manage rewards, commissions, and items held for review. Check the applicable plan and financial records before making changes.
+**Plans** manages the plan catalog, limits, prices and availability. **Wallets** shows account credit and allows reasoned adjustments. In **Invoices** you write an invoice from its lines, keep it as a draft or send it by email to the workspace's admins, and mark it paid. A sent invoice gets a number, and its lines and amounts can no longer be changed. Referral and affiliate screens manage rewards, commissions, and items held for review. Check the applicable plan and financial records before making changes.
 
 ### AI and credit {#ai-and-credit}
 
