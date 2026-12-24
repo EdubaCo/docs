@@ -17,12 +17,33 @@ What changed in each release, newest first. The user menu shows the version you 
 ### New
 
 - **Repeating rows in forms.** A form can ask for a list of items with its own columns, and a gateway can branch on the number of rows.
+
+  ![A form with a list of parts, one row per item](/img/release-notes/0.19.0/repeating-rows-en.png)
+
 - **More form choices.** A select can offer your customer list, a number field can show a unit or currency, and a long list can be a searchable multi-select.
+
+  ![A searchable multi-select with one value chosen](/img/release-notes/0.19.0/multi-select-en.png)
+
 - **Review by two and Review by three.** Two ready-made subflows where different people review side by side. The result is approved only when all of them approve.
+
+  ![The subflow library with Review by two and Review by three](/img/release-notes/0.19.0/review-by-en.png)
+
 - **A late step can move on.** Set **If late, move to** on a step, and each time its time allowed runs out it goes to the next person on the list.
+
+  ![The If late, move to list on a step with a time allowed](/img/release-notes/0.19.0/late-step-en.png)
+
 - **Earlier steps are picked by name** when you set who must not review.
+
+  ![Earlier steps ticked by name on a review step](/img/release-notes/0.19.0/earlier-steps-en.png)
+
 - **Team work breakdown** by person or project, beside the task list.
+
+  ![Team work with the breakdown by person beside the task list](/img/release-notes/0.19.0/team-breakdown-en.png)
+
 - **Block usage** in the back office shows which tenants, workflows and unfinished runs still use each block.
+
+  ![The Block usage table in the back office](/img/release-notes/0.19.0/block-usage-en.png)
+
 
 ### Changed
 
