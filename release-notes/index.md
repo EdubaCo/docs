@@ -26,7 +26,7 @@ What changed in each release, newest first. The user menu shows the version you 
 
 ### Changed
 
-- **Invoices** have numbered, editable drafts with lines, and are emailed to the workspace's admins when sent.
+- **Invoices** have lines and can be kept as drafts. They get a number when sent, and are emailed to the workspace's admins.
 - **Task page:** a link to all steps, a card for the people involved, and people assigned from a form field are named.
 - **Designer:** the role picker shows who holds each role.
 - **Team work breakdown** also lists people with no open tasks.
