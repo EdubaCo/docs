@@ -36,6 +36,7 @@ your phone or computer, according to your preferences.
 | **Step has no assignee** | A workflow step cannot be routed to any active user and needs administrator attention. |
 | **Workflow step failed / escalated** | A step fails automatically, or a blocked participant escalates a failed step to administrators. |
 | **Customer revision applied** | A project's customer revision reset supersedes an input used by your task. |
+| **Eduba answered your request** | There is an answer to a question or problem you sent. See [Help and support](./help-and-support.md). |
 
 ## Delivery preferences
 
