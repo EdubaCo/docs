@@ -10,6 +10,41 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.20.0 {#v0-20-0}
+
+*25 December 2026.*
+
+### New
+
+- **Rira, the chat assistant.** Ask how to do something and Rira answers from the guide with a link to the page. It can also propose a change, which happens only after you confirm it. It appears when the plan includes the assistant and AI is set up.
+- **Lessons in the Help panel.** Five lessons you do on the real screens, on practice work that stays out of other people's lists, reports, search and plan limits. Tour and lesson progress now follow your account, not your browser.
+- **Help and support.** Ask a question or report a problem from the app, follow it under **My requests**, and read and reply to the answer. A message written while offline is sent when the connection is back. Shown where your server has feedback switched on.
+- **Send a step back to any earlier step.** You choose which one and see which steps will be done again.
+- **Drawing number on a task.** Enter it when you create the task, and find the task by searching for it.
+- **Mentions in discussions.** Type `@` to mention a person; they are notified of mentions and replies.
+- **Quiet time for push notifications**, by daily period and days off.
+
+### Changed
+
+- **Invoices** have lines and can be kept as drafts. They get a number when sent, and are emailed to the workspace's admins.
+- **Task page:** a link to all steps, a card for the people involved, and people assigned from a form field are named.
+- **Designer:** the role picker shows who holds each role.
+- **Team work breakdown** also lists people with no open tasks.
+- **Faster with many open tasks:** the task list and parallel work no longer slow down as much.
+- **Back office:** redesigned screens, wallet balances per workspace, paying several commissions at once, adding platform admins, and changing many platform settings without a restart.
+
+### Fixed
+
+- **The designer keeps changes the server has not confirmed yet.**
+- **A step never asks for a form it does not show.**
+- **Take back names the step that was reopened.**
+
+### If you run Eduba yourself
+
+- No service connects to Postgres as the superuser. Add the four new database passwords before upgrading.
+- Workspaces are backed up nightly; backups are deleted after 14 days.
+- Alerts for capacity, health and backups can be sent by email.
+
 ## 0.19.0 {#v0-19-0}
 
 *24 December 2026.*
