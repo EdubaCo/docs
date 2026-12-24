@@ -22,7 +22,8 @@ page.
 2. Choose a type: **Problem**, **Question**, **Idea** or **Praise**.
 3. Write your message.
 4. For a problem, you may see a screenshot of the page. Remove it if you do not
-   want to send it.
+   want to send it. **Also attached** shows what else goes with the report, such
+   as your last steps in the app.
 5. Select **Send**.
 
 ## Follow your requests
