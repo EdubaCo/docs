@@ -10,7 +10,7 @@ description: What personal data Eduba collects, why, where it is kept, for how l
 # Privacy policy
 
 :::warning Draft
-Draft, version 0.2, last updated 2026-12-17. This text is incomplete: the bracketed parts are still to be filled in, and a lawyer has not checked it yet.
+Draft, version 0.3, last updated 2026-12-25. This text is incomplete: the bracketed parts are still to be filled in, and a lawyer has not checked it yet.
 :::
 
 This policy covers the Eduba service: the workspaces we host for companies, the access-request form, and this documentation site.
@@ -33,6 +33,8 @@ Your name and work e-mail, and if you give them, your company, team size and mes
 ### When you use a workspace
 
 - **Your account:** your name, your e-mail, your roles and groups, and the settings you choose. Your password is stored only as a one-way hash (argon2id). If you turn on two-step sign-in, its authenticator secret is stored encrypted.
+- **Learning progress:** how far you got in the product tour, and which lessons you passed and when. In the app, only you can see it.
+- **Assistant chats:** what you write to Rira, its answers and the changes it proposes. In the app, only you can see them. You can delete a chat yourself, and each message is deleted 90 days after it was written.
 - **Sign-in sessions:** a random session token with its expiry time.
 - **Last here:** the time you last had Eduba open, updated about once an hour. Only people who manage your workspace's users can see the day. If you hide your online status, or your workspace switches it off, nobody sees it any more, and we delete it the next time you use Eduba.
 - **Push devices (only if you turn on push):** for each device, the address your browser's push service gives it, the encryption keys for it (stored encrypted), the browser and system name, and when it was added and last used.
@@ -56,7 +58,7 @@ Our servers log each request with its time, the address requested and your IP ad
 
 Eduba sets one cookie: `session_id`, which keeps you signed in. Scripts on the page cannot read it. It is removed when you sign out, and it expires after a period your workspace sets. Our own operators' admin console uses a similar session cookie of its own.
 
-We set no advertising or tracking cookies. Some conveniences are kept in your browser's local storage instead: your language and theme, recently used workspaces, recent searches, product tour progress, and your answer to the usage-analytics question.
+We set no advertising or tracking cookies. Some conveniences are kept in your browser's local storage instead: your language and theme, recently used workspaces, recent searches, and your answer to the usage-analytics question.
 
 ## Usage analytics (opt-in)
 
@@ -114,7 +116,7 @@ We may also disclose data when the law requires it.
 
 - **Workspace data** is kept while your company has a plan or a trial, and for 30 read-only days after it ends. During those days a workspace admin can ask for a full export. Then we delete the data. An admin can also ask us to delete it sooner. Our security log keeps a record that the workspace was closed.
 - **Payments, invoices and refund requests** are kept after the workspace is deleted, for as long as tax law requires: [period — to be completed]. We erase the bank account number 90 days after a refund request is closed.
-- **A deleted user:** when a workspace admin deletes a user, we erase their name, e-mail, password and authenticator secret and end their sessions. The audit log keeps the record of their actions, but it no longer names them. Comments and other text people wrote stay as your company's records.
+- **A deleted user:** when a workspace admin deletes a user, we erase their name, e-mail, password and authenticator secret and end their sessions. We also delete their assistant chats. The audit log keeps the record of their actions, but it no longer names them. Comments and other text people wrote stay as your company's records.
 - **Access requests** that no one answers expire after 30 days. Ninety days after a request is decided or expires, we erase the name, e-mail and other details in it.
 - **Usage analytics:** up to one year at PostHog.
 - **Backups and server logs:** [Backup and server-log retention periods — to be completed]. Deleted data leaves our backups when they expire.
