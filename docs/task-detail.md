@@ -143,6 +143,24 @@ its next step. The task may continue through additional steps; a completion bann
 If the task is **not** waiting on you — someone else holds it, or the run has
 already finished — the same card is read-only. You may be able to view or comment according to your access.
 
+## Sending a step back {#send-back}
+
+When the person before you has to fix something, select **Send back** on your
+step, write what needs fixing under **Reason**, and confirm. The reason is
+required. The rest of your form is not checked.
+
+The step returns to the person who did it, in **My Work**, with the usual
+notification of a new assignment. Your reason stays on the step you sent back,
+marked **Sent back**, and nobody can delete it. Their form starts with what they
+sent last time, but they make the decision again and attach any files again.
+When they submit, the task moves on as the workflow sets, normally back to your
+step.
+
+The button is there only when your step is the task's only open step and the
+run reached it straight from a step where a person recorded an answer. It is
+missing, for example, after a parallel split, a subflow or a step that did
+something in another system.
+
 ## Banners and operational notices
 
 Task detail surfaces status notices directly above the form when a task needs
