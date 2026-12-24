@@ -36,6 +36,7 @@ Your name and work e-mail, and if you give them, your company, team size and mes
 - **Learning progress:** how far you got in the product tour, and which lessons you passed and when. In the app, only you can see it.
 - **Assistant chats:** what you write to Rira, its answers and the changes it proposes. In the app, only you can see them. You can delete a chat yourself, and each message is deleted 90 days after it was written.
 - **Sign-in sessions:** a random session token with its expiry time.
+- **Last here:** the time you last had Eduba open, updated about once an hour. Only people who manage your workspace's users can see the day. If you hide your online status, or your workspace switches it off, nobody sees it any more, and we delete it the next time you use Eduba.
 - **Push devices (only if you turn on push):** for each device, the address your browser's push service gives it, the encryption keys for it (stored encrypted), the browser and system name, and when it was added and last used.
 - **Audit log:** a record of actions in the workspace (who did what, and when), including successful and failed sign-ins.
 - **Workspace content:** what your company puts in Eduba, such as tasks, workflows and their runs, documents, uploaded files and comments.

@@ -19,11 +19,17 @@ page.
 
 1. Open the Help panel and select **Report a problem**. You can also select
    **Feedback** in your user menu.
-2. Choose a type: **Problem**, **Question**, **Idea** or **Praise**.
+2. Choose a type: **Problem**, **Question** or **Idea**.
 3. Write your message.
 4. For a problem, you may see a screenshot of the page. Remove it if you do not
-   want to send it.
+   want to send it. **Also attached** shows what else goes with the report, such
+   as your last steps in the app and a short test of your connection to the
+   server.
 5. Select **Send**.
+
+If there is no connection, your message waits in your browser and is sent when
+the connection is back. Up to three messages can wait, for seven days. A message
+that waits longer is deleted, and the app tells you.
 
 ## Follow your requests
 

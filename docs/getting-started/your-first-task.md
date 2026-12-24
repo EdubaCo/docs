@@ -14,6 +14,8 @@ This walkthrough assumes a task has been created and its workflow has reached a 
 
 Open the help panel (the `?` button) and choose a lesson under **Lessons**. You do it on the real screens, on practice work of your own that nobody else sees in their lists. A line at the top of the screen says what to do now, and the next lesson opens once Eduba sees that this one is done.
 
+If your workspace has the AI assistants, **Ask Rira** on that line opens [Rira](../ai.md#rira), and in the lesson about building a workflow **Draft it with AI** starts the designer's assistant, which asks you questions and then drafts it with you. The lessons work the same without them.
+
 You can stop at any time and go on later from the same list, or do a lesson again. The lessons about starting tasks and building workflows are there only if you have permission for them, and the workflow of the last one is a draft that other designers can see. To remove your practice work, open the practice task and choose **Delete practice project**.
 
 ## Find and open your work
