@@ -43,6 +43,8 @@ Use **Explain this workflow** to request a plain-language explanation of the cur
 
 Rira is in the app when the plan includes the chat assistant and AI is set up. Open it with the button beside **Help** in the top bar, type your question or request and press Enter (Shift+Enter starts a new line). Rira works with your own permissions and uses the workspace's AI credit. Check what it tells you.
 
+Ask how to do something in Eduba and Rira looks it up in this guide, in your language or else in English, and puts a link to the page under its answer. It reads only the pages you may open. If it cannot search the guide, it says so.
+
 When Rira wants to change something, it shows a card with the change and its details. Nothing changes until you confirm it; **Discard** drops the proposal. A proposal expires if you do not answer it in time.
 
 **Earlier chats** lists your own chats, where you can open one, continue it or delete it. Nobody else can read them from the app, administrators included. Messages are removed 90 days after they were written. If your workspace runs on its own database, whoever runs that database can read the chats there.
