@@ -45,6 +45,8 @@ Rira is in the app when the plan includes the chat assistant and AI is set up. O
 
 Ask how to do something in Eduba and Rira looks it up in this guide, in your language or else in English, and puts a link to the page under its answer. It reads only the pages you may open. If it cannot search the guide, it says so.
 
+During a [lesson](./getting-started/your-first-task.md) Rira knows which lesson and step you are on. When it cannot help, **Send to support** opens the [feedback form](./help-and-support.md) with your question in it, where the form is switched on; you can change the question before you send it, and nothing else from the chat goes with it.
+
 When Rira wants to change something, it shows a card with the change and its details. Nothing changes until you confirm it; **Discard** drops the proposal. A proposal expires if you do not answer it in time.
 
 **Earlier chats** lists your own chats, where you can open one, continue it or delete it. Nobody else can read them from the app, administrators included. Messages are removed 90 days after they were written. If your workspace runs on its own database, whoever runs that database can read the chats there.
