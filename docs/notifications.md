@@ -79,6 +79,18 @@ workspace does not offer push yet; ask your administrator.
 - A newer push about the same step replaces the earlier one on your device.
 - While you are looking at Eduba, no push is shown; the bell already tells you.
 
+### Quiet time
+
+Under **Quiet time**, choose when push should leave you alone:
+
+- **Nothing between** sets a daily period, such as 19:00 to 07:30. Set both
+  times; the cross clears them.
+- **Days off** are quiet all day. You can choose up to six.
+- **Time zone** is the one these times are read in. It starts as your browser's.
+
+A push that falls in quiet time waits and arrives when the time ends, unless
+you have read the notification by then. The bell and email work as usual.
+
 ### Remove a device or fix a block
 
 Under **Your devices**, select **Remove** next to a device to stop push there.
