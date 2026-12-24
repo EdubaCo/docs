@@ -38,3 +38,11 @@ When the allowance and the credit are used up, AI stops and administrators get a
 4. Accept the draft when it is suitable. Validate and publish it through the normal workflow controls; accepting does not publish it.
 
 Use **Explain this workflow** to request a plain-language explanation of the current diagram. Check generated content carefully: the assistant can misunderstand the process, and the designer's validation does not replace review of business rules and access. If the assistant is unavailable, check the plan, enablement, AI credit or provider configuration, and your access with an administrator.
+
+## Rira, the chat assistant {#rira}
+
+Rira is in the app when the plan includes the chat assistant and AI is set up. Open it with the button beside **Help** in the top bar, type your question or request and press Enter (Shift+Enter starts a new line). Rira works with your own permissions and uses the workspace's AI credit. Check what it tells you.
+
+When Rira wants to change something, it shows a card with the change and its details. Nothing changes until you confirm it; **Discard** drops the proposal. A proposal expires if you do not answer it in time.
+
+**Earlier chats** lists your own chats, where you can open one, continue it or delete it. Nobody else can read them from the app, administrators included. Messages are removed 90 days after they were written. If your workspace runs on its own database, whoever runs that database can read the chats there.
