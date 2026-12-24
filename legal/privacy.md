@@ -33,6 +33,7 @@ Your name and work e-mail, and if you give them, your company, team size and mes
 ### When you use a workspace
 
 - **Your account:** your name, your e-mail, your roles and groups, and the settings you choose. Your password is stored only as a one-way hash (argon2id). If you turn on two-step sign-in, its authenticator secret is stored encrypted.
+- **Learning progress:** how far you got in the product tour, and which lessons you passed and when. In the app, only you can see it.
 - **Sign-in sessions:** a random session token with its expiry time.
 - **Push devices (only if you turn on push):** for each device, the address your browser's push service gives it, the encryption keys for it (stored encrypted), the browser and system name, and when it was added and last used.
 - **Audit log:** a record of actions in the workspace (who did what, and when), including successful and failed sign-ins.
@@ -55,7 +56,7 @@ Our servers log each request with its time, the address requested and your IP ad
 
 Eduba sets one cookie: `session_id`, which keeps you signed in. Scripts on the page cannot read it. It is removed when you sign out, and it expires after a period your workspace sets. Our own operators' admin console uses a similar session cookie of its own.
 
-We set no advertising or tracking cookies. Some conveniences are kept in your browser's local storage instead: your language and theme, recently used workspaces, recent searches, product tour progress, and your answer to the usage-analytics question.
+We set no advertising or tracking cookies. Some conveniences are kept in your browser's local storage instead: your language and theme, recently used workspaces, recent searches, and your answer to the usage-analytics question.
 
 ## Usage analytics (opt-in)
 
