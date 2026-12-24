@@ -10,6 +10,12 @@ description: Find and act on a task assigned to you.
 
 This walkthrough assumes a task has been created and its workflow has reached a step assigned to you. If no work is assigned, ask a colleague or see [Creating work](../creating-work.md).
 
+## Learn on practice work first
+
+Open the help panel (the `?` button) and choose a lesson under **Lessons**. You do it on the real screens, on practice work of your own that nobody else sees in their lists. A line at the top of the screen says what to do now, and the next lesson opens once Eduba sees that this one is done.
+
+You can stop at any time and go on later from the same list, or do a lesson again. The lessons about starting tasks and building workflows are there only if you have permission for them, and the workflow of the last one is a draft that other designers can see. To remove your practice work, open the practice task and choose **Delete practice project**.
+
 ## Find and open your work
 
 1. Sign in and open **My Work**. Find your task in the inbox; use the search and filters if the list is long.
