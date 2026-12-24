@@ -93,9 +93,9 @@ never shown.
 
 The card also says **Online** when the person has had Eduba open in the last
 minute and a half, and **Offline** otherwise. It is checked again every 30
-seconds while the card is open. Nothing is recorded: there is no "last seen"
-time. The line is missing when the person hides their online status or your
-workspace has switched it off.
+seconds while the card is open. The line is missing when the person hides their
+online status or your workspace has switched it off. The card never shows when
+someone was last here.
 
 A person with no uploaded picture gets a pattern drawn from their account, so
 the same person looks the same everywhere. A deleted user appears as *Deleted
