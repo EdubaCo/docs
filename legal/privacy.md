@@ -34,6 +34,7 @@ Your name and work e-mail, and if you give them, your company, team size and mes
 
 - **Your account:** your name, your e-mail, your roles and groups, and the settings you choose. Your password is stored only as a one-way hash (argon2id). If you turn on two-step sign-in, its authenticator secret is stored encrypted.
 - **Learning progress:** how far you got in the product tour, and which lessons you passed and when. In the app, only you can see it.
+- **Assistant chats:** what you write to Rira, its answers and the changes it proposes. In the app, only you can see them. You can delete a chat yourself, and each message is deleted 90 days after it was written.
 - **Sign-in sessions:** a random session token with its expiry time.
 - **Push devices (only if you turn on push):** for each device, the address your browser's push service gives it, the encryption keys for it (stored encrypted), the browser and system name, and when it was added and last used.
 - **Audit log:** a record of actions in the workspace (who did what, and when), including successful and failed sign-ins.
@@ -114,7 +115,7 @@ We may also disclose data when the law requires it.
 
 - **Workspace data** is kept while your company has a plan or a trial, and for 30 read-only days after it ends. During those days a workspace admin can ask for a full export. Then we delete the data. An admin can also ask us to delete it sooner. Our security log keeps a record that the workspace was closed.
 - **Payments, invoices and refund requests** are kept after the workspace is deleted, for as long as tax law requires: [period — to be completed]. We erase the bank account number 90 days after a refund request is closed.
-- **A deleted user:** when a workspace admin deletes a user, we erase their name, e-mail, password and authenticator secret and end their sessions. The audit log keeps the record of their actions, but it no longer names them. Comments and other text people wrote stay as your company's records.
+- **A deleted user:** when a workspace admin deletes a user, we erase their name, e-mail, password and authenticator secret and end their sessions. We also delete their assistant chats. The audit log keeps the record of their actions, but it no longer names them. Comments and other text people wrote stay as your company's records.
 - **Access requests** that no one answers expire after 30 days. Ninety days after a request is decided or expires, we erase the name, e-mail and other details in it.
 - **Usage analytics:** up to one year at PostHog.
 - **Backups and server logs:** [Backup and server-log retention periods — to be completed]. Deleted data leaves our backups when they expire.
