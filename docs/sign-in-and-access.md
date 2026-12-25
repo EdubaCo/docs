@@ -50,6 +50,22 @@ sign-in page:
 Recovery links expire quickly and can only be used once. If a link expires or
 is incomplete, request a fresh one from the sign-in screen.
 
+## Changing your password
+
+While you are signed in, open **Settings → You → Sign-in security** and select
+**Change password**. Enter your current password, then the new one twice. **Sign
+out everywhere else** is ticked: leave it on if someone else may know the old
+password.
+
+If you sign in without a password, for example with a sign-in link, there is no
+password to change. Use **Forgot password?** on the sign-in page to set one.
+
+## Signing out other devices
+
+If you left a computer signed in, or lost a phone, open **Settings → You →
+Sign-in security** and select **Sign out everywhere else**. You stay signed in
+where you are; every other browser and device has to sign in again.
+
 ## Accepting an invitation
 
 When a workspace administrator invites you, you receive an invitation link (by
