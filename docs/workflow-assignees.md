@@ -26,4 +26,6 @@ Select a human step to choose who will receive it in **My Work**.
 
 With **Dynamic** or **Advanced**, the step reads its person from a value such as `review_1__approver`. Publishing refuses a value that nothing sets, or that a later step sets, because the step would open with nobody assigned. It also refuses a step set to a person, role or group while none is chosen.
 
-**Assign team** lets an authorized person set the task's Responsible and Reviewer before later steps use those slots. If a selected slot is empty when a step starts, nobody receives it. For a first workflow, choose the Responsible person when creating the task.
+To let someone pick the people when the work starts, ask for them in a form: the form of **Start**, or the form of an early step. Give each person a drop-down whose options come from **People**, and mark it required. Then set the later steps to **Dynamic** and choose the matching field. The **Internal engineering review** subflow takes its supervisor, checker and approver the same way, in its inputs. A date field can also become the task's due date.
+
+The older **Assign team** step did this job. It is no longer offered, and a workflow that still has it cannot be published again until you select the step and press **Convert to a form step**. That creates the form and points the later steps at its answers. Published workflows and running tasks keep working.

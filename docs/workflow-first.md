@@ -31,4 +31,4 @@ Create a new workflow called **Simple document review**. This example asks one p
 7. Create a task from the published workflow in **My Work** and choose a Responsible person. That person completes the decision. Open the run to check which path followed the result.
 8. Edit and publish another revision, then start a second task. The first task continues on the revision with which it started.
 
-If Responsible is empty, a step assigned to **This task → Task responsible** has nobody to receive it. Choose a person when creating the task or use **Assign team** before the review.
+If Responsible is empty, a step assigned to **This task → Task responsible** has nobody to receive it. Pick the person in a form instead, and let the step follow that field. See [Choosing an assignee](./workflow-assignees.md).
