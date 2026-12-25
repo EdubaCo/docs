@@ -40,11 +40,23 @@ Under **Storage & backups**, an authorized administrator can configure supported
 **Plan & usage** shows subscription limits and usage, and **Referral & credits** lets administrators share their workspace referral code and review earned credits; see [Plan, usage, and referral credits](./subscription-and-referrals.md). Eligible workspaces can configure an AI provider under **AI assistant**; see [AI assistant](./ai.md). Administrators with `manageArticles` can create and publish workspace knowledge articles in **Articles**; see [Workspace knowledge base articles](./workspace-articles.md). For inbound messages that could not be routed, **Email & inbox** provides retry and dismiss actions to authorized operators; see [Inbound email](./inbound-email.md).
 
 
+## Export the workspace {#export-workspace}
+
+A workspace administrator can download a copy of the workspace, also while it is read-only.
+
+1. Open **Settings → General** and, under **Export the workspace**, select **Create an export**. A large workspace can take hours. You can leave the page and come back.
+2. Select **Download files** or **Download database**. Both can be downloaded for 7 days. A new export replaces the one before it.
+
+- **Files** is a ZIP file. Each project has its own folder, and each file name ends with the revision, for example `pump-drawing-rev2.pdf`.
+- **Database** is a PostgreSQL dump for your IT team. They open it with `pg_restore` of the same PostgreSQL version as the platform or a newer one.
+
+Passwords, sign-in sessions, saved secrets and people's chats with the assistant are not included. A database or storage on your own servers is not included either, because you already have it. Keep the downloaded files safe: anyone who has them can read them.
+
 ## Delete the workspace {#delete-workspace}
 
 A workspace administrator can ask to have the whole workspace deleted. **It cannot be undone.**
 
-1. Download the files you want to keep. If you have unused [AI credit](./ai.md#ai-credit), ask for a [refund](./subscription-and-referrals.md#refunds) first, because the credit is lost with the workspace.
+1. [Export the workspace](#export-workspace) if you want to keep a copy. If you have unused [AI credit](./ai.md#ai-credit), ask for a [refund](./subscription-and-referrals.md#refunds) first, because the credit is lost with the workspace.
 2. Open **Settings → General** and select **Delete workspace…**.
 3. Type the workspace name and select **Send request**.
 
