@@ -33,6 +33,20 @@ Use **Subscriptions** to select an organization, assign or change its plan, reco
 
 When you record a payment by hand, enter what was received in Toman, before VAT. The refund is worked out from it. To add AI credit that was paid for outside Eduba, choose **AI credit** under **For**.
 
+### Delete a workspace {#delete-workspace}
+
+**Workspaces to delete**, on the **Refunds** page, lists the workspaces whose administrator asked for it, and those that have been read-only for 30 days. Nothing is deleted until you confirm that one workspace.
+
+1. Open the workspace and check what is lost with it: unused AI credit, wallet credit and the last payments. Settle those first if you need to.
+2. Type its address and select **Delete workspace**. **It cannot be undone.** Its people lose access at once, and the data is deleted a few minutes later.
+3. Follow it under **Confirmed deletions**. If a step fails, it is tried again by itself.
+
+An open refund blocks the deletion until it is paid, rejected or withdrawn. A database or storage that belongs to the customer is left as it is.
+
+### Legal hold {#legal-hold}
+
+If a workspace has to be kept, for example for a court case, open it under **Workspaces** and select **Place a legal hold…** with a reason. While the hold stands, the workspace cannot be deleted and nobody in it can be erased. Its administrators are only told to contact you. Closed reports and assistant chats are still deleted after 90 days. Lifting the hold needs a reason too, and both are kept in the security log.
+
 ### AI and credit {#ai-and-credit}
 
 **AI and credit** sets the model and key behind Eduba AI, used by eligible workspaces without their own model. Each workspace still enables AI in its own settings.

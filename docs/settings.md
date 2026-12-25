@@ -40,6 +40,16 @@ Under **Storage & backups**, an authorized administrator can configure supported
 **Plan & usage** shows subscription limits and usage, and **Referral & credits** lets administrators share their workspace referral code and review earned credits; see [Plan, usage, and referral credits](./subscription-and-referrals.md). Eligible workspaces can configure an AI provider under **AI assistant**; see [AI assistant](./ai.md). Administrators with `manageArticles` can create and publish workspace knowledge articles in **Articles**; see [Workspace knowledge base articles](./workspace-articles.md). For inbound messages that could not be routed, **Email & inbox** provides retry and dismiss actions to authorized operators; see [Inbound email](./inbound-email.md).
 
 
+## Delete the workspace {#delete-workspace}
+
+A workspace administrator can ask to have the whole workspace deleted. **It cannot be undone.**
+
+1. Download the files you want to keep. If you have unused [AI credit](./ai.md#ai-credit), ask for a [refund](./subscription-and-referrals.md#refunds) first, because the credit is lost with the workspace.
+2. Open **Settings → General** and select **Delete workspace…**.
+3. Type the workspace name and select **Send request**.
+
+The platform operator confirms each request. Until then nothing changes, and you can select **Withdraw the request**. After the confirmation everyone loses access, and all projects, documents and people are deleted, together with the reports your people sent to Eduba. An open refund request has to be settled first. If you connected your own database or storage, it is left as it is. Copies in the operator's backups go when those backups expire.
+
 ## Configure security
 
 With permission to manage security settings, open **Settings → Security**. Set the password rules and session lifetime, and decide whether members must use multi-factor authentication. To use single sign-on, select the configured protocol, enter the identity-provider details, and save. A saved client secret is preserved when its field is left blank. Verify sign-in and the administrator password fallback before enforcing SSO for all members; otherwise an incorrect provider configuration can prevent ordinary password sign-in.
