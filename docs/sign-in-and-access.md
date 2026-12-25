@@ -62,6 +62,10 @@ password to change. Use **Forgot password?** on the sign-in page to set one.
 
 ## Signing out other devices
 
+**Signed in on**, on the same page, lists the browsers you are signed in on and
+when each was last used. Only you can see it. A browser you signed in on before
+this list existed shows as an unknown device.
+
 If you left a computer signed in, or lost a phone, open **Settings → You →
 Sign-in security** and select **Sign out everywhere else**. You stay signed in
 where you are; every other browser and device has to sign in again.
