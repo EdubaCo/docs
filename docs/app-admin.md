@@ -43,6 +43,10 @@ When you record a payment by hand, enter what was received in Toman, before VAT.
 
 An open refund blocks the deletion until it is paid, rejected or withdrawn. A database or storage that belongs to the customer is left as it is.
 
+### Exports {#exports}
+
+**Exports**, on the same page, lists the workspaces that asked for a [copy of their data](./settings.md#export-workspace). It is made by itself and you have nothing to approve. If one shows **Failed**, five attempts have failed: the reason is in the server's log, and the workspace can ask again.
+
 ### Legal hold {#legal-hold}
 
 If a workspace has to be kept, for example for a court case, open it under **Workspaces** and select **Place a legal hold…** with a reason. While the hold stands, the workspace cannot be deleted and nobody in it can be erased. Its administrators are only told to contact you. Closed reports and assistant chats are still deleted after 90 days. Lifting the hold needs a reason too, and both are kept in the security log.
