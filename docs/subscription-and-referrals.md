@@ -34,6 +34,36 @@ Open **Settings → Plan & usage** to view:
 Plan assignment and upgrades are managed by platform operators in the
 [back office](./app-admin.md).
 
+## Cancel the plan {#cancel}
+
+Select **Cancel plan** on **Settings → Plan & usage**. The plan keeps working
+until the paid period ends. Then the workspace becomes read-only for 30 days:
+you can read everything but change nothing. Renewing the plan undoes the
+cancellation. Cancelling does not refund anything.
+
+## Refunds {#refunds}
+
+You can ask for two refunds on **Settings → Plan & usage**:
+
+- **Refund the plan** within 7 days of the first payment, monthly or annual.
+  The platform operator can change this period; the page shows the current one.
+  Renewals and plan changes cannot be refunded.
+- **Refund unused credit** at any time, for [AI credit](./ai.md#ai-credit) you
+  bought and have not used. If you can see AI settings, the button is there too.
+
+1. Select the button and check the calculation. A plan refund is the price
+   before VAT, less the days used and the AI allowance used. A credit refund is
+   what you paid for the unused part before VAT, less the top-up fee and any
+   bank fee. A line shows whether VAT is returned.
+2. Enter the Sheba number (IBAN) of the account to pay to. It is not needed when
+   everything goes back to your account credit.
+3. Select **Send request** and follow it under **Your requests**.
+
+Until the platform operator decides, you can withdraw the request, and AI credit
+in it is on hold. When a plan refund is approved, the plan ends and the workspace
+becomes read-only. AI allowance used until then is also taken off. If a request
+is rejected, the reason is shown next to it.
+
 ## Referral and credits (Settings → Referral & credits)
 
 :::info Permission

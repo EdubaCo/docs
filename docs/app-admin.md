@@ -21,6 +21,18 @@ Use **Subscriptions** to select an organization, assign or change its plan, reco
 
 **Plans** manages the plan catalog, limits, prices and availability. **Wallets** shows account credit and allows reasoned adjustments. In **Invoices** you write an invoice from its lines, keep it as a draft or send it by email to the workspace's admins, and mark it paid. A sent invoice gets a number, and its lines and amounts can no longer be changed. Referral and affiliate screens manage rewards, commissions, and items held for review. Check the applicable plan and financial records before making changes.
 
+### Refunds and cancellations {#refunds}
+
+**Refunds** lists the refunds that workspaces asked for, and the plans that were cancelled and are still running. Open a request to see its calculation and the account to pay to.
+
+1. Under **To decide**, approve the request, or reject it with a reason. The workspace sees the reason. **Approving a plan refund ends the plan at once and makes the workspace read-only.** Approving an AI credit refund removes that credit.
+2. Transfer the money at your bank. Eduba does not send it.
+3. Under **To pay**, open the request and record the bank reference.
+
+**Refund terms** sets how many days after the first payment a plan can be refunded, whether VAT is returned, and the bank fee taken off an AI credit refund.
+
+When you record a payment by hand, enter what was received in Toman, before VAT. The refund is worked out from it. To add AI credit that was paid for outside Eduba, choose **AI credit** under **For**.
+
 ### AI and credit {#ai-and-credit}
 
 **AI and credit** sets the model and key behind Eduba AI, used by eligible workspaces without their own model. Each workspace still enables AI in its own settings.
