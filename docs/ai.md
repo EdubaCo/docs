@@ -20,6 +20,10 @@ An authorized workspace administrator opens **Settings → AI assistant**, enabl
 - **Eduba AI** needs no setup. It uses [AI credit](#ai-credit). If it cannot be selected, the platform operator has not set it up; see [App admin](./app-admin.md#ai-and-credit).
 - **Your own provider and key** uses a model you select and the settings that model needs. An Ollama configuration (your own model server) requires its base URL. Saved API keys are not shown again; leave a saved key field blank to keep it. You pay the provider directly, and Eduba does not measure or limit this use.
 
+### Your own endpoint {#own-endpoint}
+
+Some servers reach AI providers through a proxy. There, a custom endpoint needs a platform admin's approval before you can save it. In **Settings → AI**, under **Your own endpoint**, enter its host, say why you need it and choose **Ask for approval**. The endpoint must use HTTPS on port 443. The platform admin approves or rejects the request in the back office, under **AI endpoints**, and can withdraw an approval later.
+
 ## AI credit {#ai-credit}
 
 With Eduba AI, each request is charged in US dollars according to its length. The plan's monthly allowance is used first. It renews on the 1st of each month (UTC), and what is left does not carry over. After that, purchased credit is used; it does not expire.
