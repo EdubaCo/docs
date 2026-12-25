@@ -4,7 +4,7 @@ slug: /search
 title: Global search
 sidebar_label: Global search
 sidebar_position: 3.9
-description: Jump to tasks, projects, documents, and workflow definitions from anywhere using the command palette.
+description: Jump to tasks, projects, customers, documents, and workflow definitions from anywhere using the command palette.
 ---
 
 # Global search
@@ -27,6 +27,7 @@ Results are grouped by entity type:
 | --- | --- |
 | **Tasks** | Tasks by title, description, or context. |
 | **Projects** | Projects by name, customer, or description. |
+| **Customers** | Customers by name, for people who can see [customers](./customers.md). Addresses, phone numbers and contacts are not searched. |
 | **Documents** | Documents by name or path. |
 | **Workflow definitions** | Workflow definitions by name or key. |
 
@@ -42,8 +43,8 @@ Results are grouped by entity type:
 ## Access filtering
 
 Global search respects the [policy engine](./policy.md). You only see tasks,
-projects, documents, and workflow definitions that your permissions allow you
-to view — items you cannot access are never returned in results.
+projects, customers, documents, and workflow definitions that your permissions
+allow you to view — items you cannot access are never returned in results.
 
 ## Related
 
