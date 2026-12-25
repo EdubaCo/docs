@@ -50,7 +50,7 @@ A workspace administrator can download a copy of the workspace, also while it is
 - **Files** is a ZIP file. Each project has its own folder, and each file name ends with the revision, for example `pump-drawing-rev2.pdf`.
 - **Database** is a PostgreSQL dump for your IT team. They open it with `pg_restore` of the same PostgreSQL version as the platform or a newer one.
 
-Passwords, sign-in sessions, saved secrets and people's chats with the assistant are not included. A database or storage on your own servers is not included either, because you already have it. Keep the downloaded files safe: anyone who has them can read them.
+Passwords, sign-in sessions, saved secrets, and people's lesson practice and chats with the assistant are not included. A database or storage on your own servers is not included either, because you already have it. Keep the downloaded files safe: anyone who has them can read them.
 
 ## Delete the workspace {#delete-workspace}
 
