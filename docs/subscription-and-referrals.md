@@ -41,6 +41,9 @@ until the paid period ends. Then the workspace becomes read-only for 30 days:
 you can read everything but change nothing. Renewing the plan undoes the
 cancellation. Cancelling does not refund anything.
 
+After the 30 days the platform operator can delete the workspace. To have it
+deleted sooner, see [Delete the workspace](./settings.md#delete-workspace).
+
 ## Refunds {#refunds}
 
 You can ask for two refunds on **Settings → Plan & usage**:
