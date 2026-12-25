@@ -30,6 +30,8 @@ With Eduba AI, each request is charged in US dollars according to its length. Th
 
 When the allowance and the credit are used up, AI stops and administrators get a notification. Workflow steps that ask AI for a decision then go to a person, as they do when the plan has no AI steps. A request that is already running still finishes, so the balance can end slightly below zero.
 
+You can ask for the unused part of purchased credit back: see [Refunds](./subscription-and-referrals.md#refunds).
+
 ## Draft a workflow
 
 1. Open a workflow draft in the [designer](./workflow-designer.md) and open the AI assistant.
