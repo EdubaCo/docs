@@ -23,3 +23,16 @@ If verification or activation fails, read the displayed error and check the sign
 ## Publish a pack
 
 Where available, select **Publish a pack**, choose published organization-owned subflows, supply a pack ID and version, and select the roles and rules to include. Publish the draft and use the publication history to submit it for listing. Public marketplace listing requires platform review. See [App admin](./app-admin.md) for the platform review process.
+
+### Ready to send?
+
+A pack must pass four checks before you can send it for certification. While you build the pack, **Ready to send?** shows them:
+
+- **Both languages filled in**: subflows, steps, forms and roles can be read in English and Persian.
+- **No names of real people**: no step is assigned to one person, and no text holds a member's full name.
+- **No secrets or addresses**: no text holds a password, a key, or a web, server or e-mail address.
+- **Every step has a role**: each person step is assigned to a role that is in the pack.
+
+A failed check names the subflow and the step. Select **Fix** to open it in a new tab, publish the change, and come back: the checks run again.
+
+A draft keeps the result it had when you built it. If a check failed, fix the cause and build a new version. You can still list a pack as unlisted.
