@@ -32,6 +32,7 @@ For corrections at the end of the year, choose the type **Adjusting** and tick *
 | `Shift` + `Enter` | Goes back one cell. |
 | `↑` `↓` | Moves in the open list of accounts or details. With no list open, goes to the line above or below. |
 | `Enter` or `Tab` in a list | Takes the marked account or detail and goes on. |
+| `Alt` + `↓` | Opens the whole list without typing. |
 | `Esc` | Closes the list without choosing. |
 | `=` in **Debit** or **Credit** | Puts the missing amount in this line, on the side where it is missing. |
 | `Ctrl` + `S` | Saves the draft. |
@@ -77,7 +78,7 @@ Reports show these amounts as **Opening**, not as turnover.
 
 Opening balances belong to your first year only. Balances then carry over to the next year by themselves. That is why Eduba refuses:
 
-- opening balances in a year when an earlier year already has vouchers. The draft then says **Couldn't save**; point at these words to read the reason.
+- opening balances in a year when an earlier year already has vouchers. The draft isn't saved then, and the page says why.
 - any voucher in a year before the one with the opening balances.
 
 If they are in the wrong year, reverse the opening voucher and enter it again.
