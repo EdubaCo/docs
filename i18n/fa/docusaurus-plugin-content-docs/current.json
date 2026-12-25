@@ -10,5 +10,9 @@
   "sidebar.docsSidebar.category.Agents and API": {
     "message": "عامل‌ها و API",
     "description": "The label for category Agents and API in sidebar docsSidebar"
+  },
+  "sidebar.docsSidebar.category.Finance": {
+    "message": "مالی",
+    "description": "The label for category Finance in sidebar docsSidebar"
   }
 }
