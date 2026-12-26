@@ -9,7 +9,7 @@ description: Start finance, decide who may do what, and set up your company, its
 
 # Finance
 
-Finance keeps your company's books: the chart of accounts, vouchers, and reports made from them.
+Finance keeps your company's books: bills, invoices, receipts and payments, the vouchers made from them, the chart of accounts and the reports.
 
 :::note
 Finance is not generally available yet. It is switched on for each workspace separately. If **Finance** isn't in your menu, your workspace doesn't have it, or you don't have the permission to see it.
@@ -21,8 +21,9 @@ You can't run all of your accounting here yet. These parts are missing:
 
 - closing a year
 - the balance sheet, the income statement and other statements
-- bills, invoices, payments and cheques
-- vouchers in another currency than the one of the books
+- cheques, bank statements and expense claims
+- the VAT return, tax withheld on payments, and sending invoices to the tax service
+- documents in another currency than the one of the books
 
 ## Who can do what {#rights}
 
@@ -31,12 +32,14 @@ An administrator grants these permissions in **Settings → Roles**. By default 
 | Permission | What it allows |
 | --- | --- |
 | **View finance** | See vouchers with their files, accounts and reports, and get them in Excel or on paper. |
-| **Draft and submit finance documents** | Enter, change and delete drafts, and add files to vouchers. |
-| **Post finance documents** | Post, correct and reverse vouchers, and import opening balances. |
+| **Draft and submit finance documents** | Enter, change and delete drafts of vouchers, bills, invoices, receipts and payments, add files, and keep suppliers. |
+| **Post finance documents** | Post and take back documents, correct and reverse vouchers, match receipts and payments, check bank details, and import opening balances. |
 | **Make vouchers final, close and reopen periods** | Make vouchers final, and lock and reopen months. |
-| **Manage accounts and finance rules** | Start finance, and change the company, numbering, accounts and details. |
+| **Manage accounts and finance rules** | Start finance, and change the company, numbering, accounts, details, tax codes and rules. |
 
-Everyone who works in finance needs **View finance** as well. To post a draft or correct a voucher, a person needs both **Draft and submit finance documents** and **Post finance documents**.
+When you give a role one of the other permissions, it gets **View finance** too, unless you had set that one already. To post a draft or correct a voucher, a person needs both **Draft and submit finance documents** and **Post finance documents**.
+
+A person can also be limited to some companies and branches, or kept from accounts marked sensitive: **Settings → Limits and duties**, **Who sees only a part**. Approving a voucher needs none of these permissions, see [Approvals and workflows](./finance-approvals.md#approve).
 
 ## Start finance {#start}
 
@@ -71,14 +74,34 @@ A company can't be deleted.
 
 Select **Save** when you are done. If your plan allows several companies, **Add a company** starts another one with books of its own.
 
+## Set up buying and selling {#trade-settings}
+
+An Iranian company starts with all of this filled in. Look it over before the first bill or invoice:
+
+- **Settings → Categories**: what you buy and sell, such as electricity or repairs. On a bill you choose a category instead of an account.
+- **Settings → Posting rules**: which account each category, the VAT and the debts go to. A rule can have exceptions for one party, project or cost centre. **Try a document** shows which rules a bill or an invoice used.
+- **Settings → Payment terms**: when an invoice falls due, in one part or several.
+- **Settings → Bank accounts and cash**: where money comes in and goes out. **Only for some people** limits who may enter payments with an account.
+- **Finance → Tax → Tax codes**: the VAT rates, each with its dates and the official text it comes from.
+
+A new rule or rate counts from its own date on. What was posted before keeps the old one.
+
+:::warning
+An accountant has not confirmed the VAT rates and the rules yet. Have yours check them.
+:::
+
 ## Numbering
 
-A voucher gets its number when it is posted. In **Settings → Numbering**, set what comes **Before the number**, how many digits it has at least, and whether it **Starts again** each year or never. Numbers already given don't change.
+A document gets its number when it is posted. In **Settings → Numbering**, set what comes **Before the number**, how many digits it has at least, and whether it **Starts again** each year or never. Numbers already given don't change.
 
 ## Related
 
 - [Accounts and details](./finance-accounts.md)
+- [Suppliers and bills](./finance-purchases.md)
+- [Invoices and receivables](./finance-sales.md)
+- [Receipts and payments](./finance-payments.md)
 - [Vouchers](./finance-vouchers.md)
 - [Finance reports](./finance-reports.md)
 - [Import from a file](./finance-import.md)
+- [Approvals and workflows](./finance-approvals.md)
 - [Roles and org chart](./roles-org.md)
