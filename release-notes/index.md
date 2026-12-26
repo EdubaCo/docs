@@ -10,6 +10,59 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.21.0 {#v0-21-0}
+
+*26 December 2026.*
+
+### New
+
+- **Theta is the default look.** Everyone who has not chosen a look now sees Theta, sign-in pages included. Everyone's screen changes with this release. To go back to Classic, choose **Look: Classic** under **Settings > You > Display**. A look you have already chosen stays as it is.
+
+  ![The Theta home screen](/img/release-notes/0.21.0/theta-default-en.png)
+- **Fields side by side in forms.** Fields placed in one row sit next to each other, and in a narrow form each field gets its own line. Date fields show their label and the calendar you use.
+
+  ![A form with fields placed side by side in rows](/img/release-notes/0.21.0/fields-side-by-side-en.png)
+- **More in the form editor.** Set a field's width, duplicate a field, set the height of a spacer and draw a frame around a group of fields.
+
+  ![The form editor with a field selected and its width, duplicate and delete controls](/img/release-notes/0.21.0/form-editor-en.png)
+- **Yes or no, Person and Note fields** join the form palette.
+
+  ![The form palette listing Yes or no, Person and Note](/img/release-notes/0.21.0/palette-en.png)
+- **Date rules, a time step and starting values.** Limit a date to a range, ask for a time, and start a field with a value.
+
+  ![A date field with its rules set in the form editor](/img/release-notes/0.21.0/date-rules-en.png)
+- **Lists as tables.** A list of rows can be shown as a table.
+
+  ![A list of rows shown as a table](/img/release-notes/0.21.0/rows-table-en.png)
+- **Calculated numbers.** A form can work out a number from the other numbers in it, or from a column of a list. An empty input or a division by zero gives an empty result, not 0. The server works the result out again, so it always stores the correct one.
+
+  ![A calculation field with its formula and the numbers it may use](/img/release-notes/0.21.0/calculated-en.png)
+- **Your calendar, first day of the week and text size.** Choose them in your personal settings; they are saved to your account and apply in both looks.
+
+  ![Personal settings with calendar, first day of the week and text size](/img/release-notes/0.21.0/calendar-en.png)
+- **Sign-in security.** In **Settings > Sign-in security**, change your password with your current one and sign out of every other device. See where you are signed in and when the password was last changed.
+
+  ![Sign-in security with the list of places where you are signed in](/img/release-notes/0.21.0/sign-in-security-en.png)
+- **A workspace's own AI endpoint.** A workspace can request its own AI endpoint, and it is used once a platform admin approves the request.
+
+  ![AI assistant settings with a workspace endpoint waiting for approval](/img/release-notes/0.21.0/ai-endpoint-en.png)
+
+### Changed
+
+- **Persian text uses Vazirmatn** by default, in both looks.
+- **Packs:** each card lists what is inside, and the builder shows whether a pack is ready to be sent for certification.
+- **Deleting practice** also deletes the workflow history of that practice: its ended runs and their form answers.
+- **Subflows have names and a linked start form**, and the designer warns when debug mode is on.
+- **Step files keep their history.** Files on a step stay with it, with their earlier versions, and each file has a type.
+
+- **Back office: block usage.** Each retired block shows the release that retired it. It is marked **safe to remove** only after a later release has shipped and no published workflow, subflow, unfinished run or pack uses it. Drafts that use a block are listed, but they do not stop its removal.
+- **The Approve block is removed.** It was retired in 0.19.0. A draft that still uses it cannot be published until you replace the step. Finished runs and old drafts still open, and keep the step's name.
+
+### Fixed
+
+- **Anyone who may add files to a task can open it.**
+- **Task overview** lists everyone who holds an open step, so they appear in the People filter and in a project's breakdown.
+
 ## 0.20.0 {#v0-20-0}
 
 *25 December 2026.*
