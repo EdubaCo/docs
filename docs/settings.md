@@ -28,6 +28,15 @@ A field marked **Managed by your admin** cannot be changed here. Your display na
 - Under **Display**, choose the **look** of Eduba: Theta (the standard one) or Classic. It is saved on your account. You can also choose a theme, density, text size, accent color, and font for your view. In the Persian interface you can also choose Persian or Latin **digits**. Under **Language & region**, choose the interface language; its reading direction follows the language. You can also choose the **calendar** (Gregorian or Persian) and the **first day of the week** that dates and date pickers use. Your calendar, first day of the week and text size are saved on your account. Finance pages keep the company's calendar.
 - Under **Notifications**, choose how each event reaches you: in the app, in the app and by email, or muted. See [Notifications](./notifications.md).
 - Under **Away & delegation**, choose a colleague, the roles to delegate, and a start and end time. During that period the delegate receives the permissions granted by those roles. Revoke a delegation early if needed. See [Delegations](./delegations.md).
+- Under **Privacy**, choose whether Eduba may use analytics, and download **a copy of your data**. See below.
+
+### Download your data {#download-your-data}
+
+Open **Settings → Privacy** and choose **Download** under **My data**. Type your password to confirm it is you; Eduba does not ask if you signed in within the last 10 minutes. If you have no password, choose **Sign in again**, and then **Download** once more. You get a ZIP file with a page you can open in any browser, the same data as a JSON file, and your profile picture.
+
+It holds your profile, your settings, your sign-ins and passkey names, your chats with the assistant, and the reports you sent to Eduba with the answers. It leaves out your answers on tasks, your comments, and files, because they belong to the company: ask a workspace admin for them. Passwords and security keys are never in it.
+
+You can download it five times an hour. After five tries of the password, wait five minutes. Keep the file somewhere safe, because anyone who opens it can read it. If you do not see **My data**, your workspace admin has turned it off. To have your account deleted, ask your workspace admin.
 
 ## Workspace administration
 
@@ -39,6 +48,24 @@ Under **Storage & backups**, an authorized administrator can configure supported
 
 **Plan & usage** shows subscription limits and usage, and **Referral & credits** lets administrators share their workspace referral code and review earned credits; see [Plan, usage, and referral credits](./subscription-and-referrals.md). Eligible workspaces can configure an AI provider under **AI assistant**; see [AI assistant](./ai.md). Administrators with `manageArticles` can create and publish workspace knowledge articles in **Articles**; see [Workspace knowledge base articles](./workspace-articles.md). For inbound messages that could not be routed, **Email & inbox** provides retry and dismiss actions to authorized operators; see [Inbound email](./inbound-email.md).
 
+
+## Set the working calendar {#working-calendar}
+
+With a working calendar, the time allowed for a step counts only your working days and hours. Without one, every hour counts, nights and weekends too. The calendar only moves deadlines: anyone can still work on a day off.
+
+1. Open **Settings → Working calendar** and switch on **Deadlines count working time only**.
+2. Choose the time zone, the working days and the hours of each day.
+3. Under **Holidays**, pick a date, give it a name if you like, and press **Add**. Date pickers use your own calendar, Gregorian or Persian.
+4. Press **Save**.
+
+How deadlines are counted:
+
+- **Hours** are working hours. A step with 8 hours that opens two hours before closing time is due six working hours into the next working day.
+- **Whole days** are working days. A step with 1 day that opens on Wednesday at 15:00 is due at 15:00 on the next working day, or at closing time if that day ends earlier.
+- A step that opens at night or on a day off starts counting at the next opening time.
+- A change to the calendar holds for steps that open after it. Deadlines that are already set stay as they are, and so does a deadline with a fixed date.
+
+Hours must start and end on the same day, and a break in the day can't be entered. The colours that warn before a deadline, the times on the **Performance** page and **Arriving this week** use the same calendar.
 
 ## Export the workspace {#export-workspace}
 
@@ -64,7 +91,7 @@ The platform operator confirms each request. Until then nothing changes, and you
 
 ## Configure security
 
-With permission to manage security settings, open **Settings → Security**. Set the password rules and session lifetime, and decide whether members must use multi-factor authentication. To use single sign-on, select the configured protocol, enter the identity-provider details, and save. A saved client secret is preserved when its field is left blank. Verify sign-in and the administrator password fallback before enforcing SSO for all members; otherwise an incorrect provider configuration can prevent ordinary password sign-in.
+With permission to manage security settings, open **Settings → Security**. Set the password rules and session lifetime, and decide whether members must use multi-factor authentication. Under **Personal data**, choose whether people can download their own data; it is on unless you turn it off. To use single sign-on, select the configured protocol, enter the identity-provider details, and save. A saved client secret is preserved when its field is left blank. Verify sign-in and the administrator password fallback before enforcing SSO for all members; otherwise an incorrect provider configuration can prevent ordinary password sign-in.
 
 Use **Audit logs** and **Security events** to filter and review recorded events or export the list as CSV. If a setting cannot be saved, check the highlighted fields and your permissions.
 
