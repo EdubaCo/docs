@@ -16,6 +16,9 @@ What changed in each release, newest first. The user menu shows the version you 
 
 ### New
 
+- **Theta is the default look.** Everyone who has not chosen a look now sees Theta, sign-in pages included. Everyone's screen changes with this release. To go back to Classic, choose **Look: Classic** under **Settings > You > Display**. A look you have already chosen stays as it is.
+
+  ![The Theta home screen](/img/release-notes/0.21.0/theta-default-en.png)
 - **Fields side by side in forms.** Fields placed in one row sit next to each other, and in a narrow form each field gets its own line. Date fields show their label and the calendar you use.
 
   ![A form with fields placed side by side in rows](/img/release-notes/0.21.0/fields-side-by-side-en.png)
@@ -46,7 +49,7 @@ What changed in each release, newest first. The user menu shows the version you 
 
 ### Changed
 
-- **Persian text uses Vazirmatn** by default, in both the classic and the Theta look.
+- **Persian text uses Vazirmatn** by default, in both looks.
 - **Packs:** each card lists what is inside, and the builder shows whether a pack is ready to be sent for certification.
 - **Deleting practice** also deletes the workflow history of that practice: its ended runs and their form answers.
 - **Subflows have names and a linked start form**, and the designer warns when debug mode is on.
