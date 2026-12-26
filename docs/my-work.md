@@ -19,6 +19,12 @@ Use **Quick peek** on a row to preview progress and the latest activity without 
 
 When a step is offered to several people, **Claim** makes it yours alone until you **Release** it; submitting a shared step claims it for you. Only the person who claimed a step can submit it or hand it to another member of its pool. If someone holds a step and does not move it, a workspace administrator can take it back or hand it to anyone, giving a reason. The task's **Activity** tab records each claim, release and handoff.
 
+## See what is coming to your team
+
+If you head a unit, **Team work** shows **Arriving this week**: how many steps will reach you or your team on each of the next five working days of the [working calendar](./settings.md#working-calendar). A step counts when the one before it is open and has a deadline in the next seven days, and is counted on that day. If that earlier step is late, it counts today.
+
+Only steps that are sure to come are counted. A step after a decision, a timer or a called workflow is left out, and so is one whose assignee is not known yet, so more work may arrive than the numbers say.
+
 ## Arrange cover
 
 Under **Settings → Away & delegation**, you can delegate your own roles to a colleague for a selected period. The delegate receives the permissions granted by those roles during that period. Administrators need `manageDelegations` to manage delegations for other members. See [Delegations](./delegations.md) and [Settings](./settings.md).
