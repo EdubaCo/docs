@@ -4,18 +4,18 @@ slug: /finance-approvals
 title: Approvals and workflows
 sidebar_label: Approvals and workflows
 sidebar_position: 24
-description: Decide who approves which vouchers, send and approve them, start workflows from finance, and enter vouchers from a workflow.
+description: Decide who approves which vouchers, bills and payments, send and approve them, start workflows from finance, and enter vouchers from a workflow.
 ---
 
 # Approvals and workflows
 
-A voucher can go through a workflow before it is posted. You decide which vouchers need that, up to which amount, and who approves them. A workflow can also enter a voucher itself, and something that happens in finance can start a workflow.
+A voucher, a bill, an invoice or a payment can go through a workflow before it is posted. This page says *voucher* for all of them. You decide which need that, up to which amount, and who approves them. A workflow can also enter a voucher itself, and something that happens in finance can start a workflow.
 
 ## Set up approval {#set-up}
 
 ### 1. Get a workflow
 
-The pack **Finance workflows** has a ready-made one, **Voucher approval**: the finance manager approves, and above their limit the finance director does too. [Install the pack](./packs.md#import-and-activate) and choose who holds its two roles.
+The pack **Finance workflows** has three ready-made ones, **Voucher approval**, **Bill approval** and **Payment approval**, with the same steps: the finance manager approves, and above their limit the finance director does too. [Install the pack](./packs.md#import-and-activate) and choose who holds its two roles.
 
 To draw your own, see [Your own approval workflow](#own-workflow).
 
@@ -30,13 +30,13 @@ The same page warns you when one person can both enter vouchers and make them fi
 ### 3. Add a route {#routes}
 
 1. Open **Settings → Approval routes** and select **New route**.
-2. Enter the amounts it is for. **Over** is not part of the route, **Up to** is. Leave **Up to** empty for any higher amount.
+2. Choose the kind of document, and enter the amounts it is for. **Over** is not part of the route, **Up to** is. Leave **Up to** empty for any higher amount.
 3. If it is for one project or one cost centre only, choose it. Such a route goes before one for all.
 4. Choose the workflow and select **Add**.
 
 Two routes for the same place can't have the same amounts. **Try it** shows which way a voucher would go, and **Without a route** lists the amounts that need no approval.
 
-**Without a route** also has the switch **A second person must post these**. With it, nobody posts a voucher they entered themselves.
+**Without a route** also has the switch **A second person must post these**. With it, nobody posts a voucher they entered themselves. Payments have [a switch of their own](./finance-payments.md#second-person), which is on from the start.
 
 ## Send a voucher for approval {#send}
 
@@ -67,11 +67,14 @@ After the last approval the workflow posts the voucher. If the books refuse it, 
 In **Settings → Automatic starts**, choose what has to happen and the workflow to start:
 
 - a voucher is posted, reversed or sent back
+- a bill, a receipt or a payment is posted, or an invoice is issued
+- an invoice is overdue: checked every night, once for each due date
+- a supplier's bank details are entered or changed
 - a period is locked
 - vouchers are made final
 - the nightly check finds a difference
 
-With **Add a condition** it starts only for some of them, for example for vouchers over an amount. **Try it** counts how often it would have started for the latest events. A task starts about a minute after the event.
+With **Add a condition** it starts only for some of them, for example over an amount. **Try it** counts how often it would have started for the latest events. A task starts about a minute after the event.
 
 The workflow has to be published. It can't be one that posts or gives back a voucher, and its start form can't ask for a person.
 
@@ -100,6 +103,8 @@ A workflow can be chosen for a route when it is published, has a review or decis
 ## Related
 
 - [Vouchers](./finance-vouchers.md)
+- [Suppliers and bills](./finance-purchases.md)
+- [Receipts and payments](./finance-payments.md)
 - [Who can do what](./finance.md#rights)
 - [Workflow designer](./workflow-designer.md)
 - [Packs](./packs.md)
