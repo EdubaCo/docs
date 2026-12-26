@@ -143,6 +143,25 @@ its next step. The task may continue through additional steps; a completion bann
 If the task is **not** waiting on you — someone else holds it, or the run has
 already finished — the same card is read-only. You may be able to view or comment according to your access.
 
+## Saving a draft {#draft}
+
+Select **Save draft** to finish the step later. The draft keeps the fields, the
+note and the answers of a linked form, even when some are missing.
+Open the step on your phone or another computer and you go on from there. Under
+the button you see when it was saved.
+
+- Only you can read your draft, and only while the step is yours to answer.
+- A file you add to the step is a file of the task straight away, also without a
+  draft. A signature is not saved.
+- If you saved the draft on another device in the meantime, Eduba shows what
+  differs. **Use the saved one** takes the other version; **Keep what is here**
+  saves yours over it.
+- The draft is deleted when anybody submits the step, when it is sent back or
+  handed over to somebody else, and when the task is cancelled.
+
+Drafts saved before this were kept in one browser only. If your browser has one,
+the step offers it: **Use it** saves it to your account, **Discard** deletes it.
+
 ## Signing a step {#sign}
 
 Some steps ask for your signature. Draw it in the box under your name, with a
