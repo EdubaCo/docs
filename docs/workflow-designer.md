@@ -50,6 +50,19 @@ To collect several items of the same kind, such as the parts of a request, add *
 
 A branch can test how many rows were added, for example `count(request__parts) > 3`. In the condition builder, choose the entry that ends in "(number of rows)". A branch cannot read a single cell.
 
+## Split a long form into pages {#form-pages}
+
+Press **Add page** under the form. What the form has becomes page 1, and page 2 is empty. Give each page a title, in both languages if you use both, and drag fields from one page to another. The row of titles above the form takes you to a page.
+
+Select a page to change it on the right:
+
+- **Condition**: with **Show if**, the page appears only when an earlier answer asks for it. The answers on a hidden page are not sent.
+- **Order**: **Move up** and **Move down**.
+
+**Delete** removes a page with its fields. When only one page is left, its fields go back to the form. **Undo** takes back either.
+
+A form can have 2 to 20 pages. You can publish it once every page has a title and at least one field or text. **Preview** shows the pages one at a time, as people see them. [A form with several pages](./task-detail.md#form-pages) says how it is filled in.
+
 ## Raise a change request while work continues {#change-request}
 
 Publish the change request as its own workflow and add it under **Linked tasks** in the main workflow. People can then start it from a running task at any moment, and the two are linked. The main task is not paused unless the person who starts the change request chooses [**Pause this task until the new one is done**](./task-detail.md#pause-for-change-request). Where it must always wait, add an **Await linked tasks** step.
