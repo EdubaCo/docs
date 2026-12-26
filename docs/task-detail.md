@@ -147,7 +147,8 @@ already finished — the same card is read-only. You may be able to view or comm
 
 Some steps ask for your signature. Draw it in the box under your name, with a
 finger, a pen or the mouse, and select **Clear** to start again. If you cannot
-draw, tick **Sign without drawing**; the record then says so. You sign each time:
+draw, tick **Sign without drawing**; the record then says so. If the step does not
+offer it, hand the step over to somebody else. You sign each time:
 Eduba does not keep your signature for the next step, and a draft leaves it out.
 
 - The signature stays with the step, beside your name and the time. Nobody can
