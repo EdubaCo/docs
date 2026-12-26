@@ -56,11 +56,6 @@ What changed in each release, newest first. The user menu shows the version you 
 - **Export or delete the workspace.** A workspace admin can export the workspace: a ZIP of all files and a database dump, to download for seven days. Passwords, sign-in sessions, saved secrets, and people's lesson practice and assistant chats are not included. A deletion request waits until Eduba confirms it, and a legal hold can stop it.
 
   ![General settings with the export and delete sections](/img/release-notes/0.21.0/delete-en.png)
-- **A help text behind a "?"** on a form field shows its explanation when someone asks for it. *Not yet in a release; drop it if its pull request does not merge.*
-- **Read-only form fields, filled in by the server.** The value comes from the server and cannot be typed. *Not yet in a release; drop it if its pull request does not merge.*
-- **Show a field only when a condition holds, and require it only then.** *Not yet in a release; drop it if its pull request does not merge.*
-- **Compare two fields, with your own error message.** *Not yet in a release; drop it if its pull request does not merge.*
-- **National ID, company ID, postal code and Sheba fields** for forms in Iran. *Not yet in a release; drop it if its pull request does not merge.*
 
 ### Changed
 
