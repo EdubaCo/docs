@@ -84,6 +84,32 @@ A late step stays with its own assignee, who gets a reminder. To hand it over in
 
 This applies to task, decision and review steps, and takes effect in tasks started after you publish.
 
+## Export and import workflows as a file {#export-and-import}
+
+You can take workflows to another workspace, or keep a copy, as a file. You need **designWorkflow** to export and to import.
+
+### Export
+
+1. In the workflow list, select **Export** in a workflow's menu, or above the list to pick several.
+2. Tick the workflows that belong in the file. What they use comes along: the subflows they call, their forms, and their roles. **Comes along** lists it.
+3. Check **Left out**. A file never names a person, a group, a project, a document or a customer, so a step that points to one loses that setting. **Look at these before you share it** lists texts with a member's name or an address in them; those stay as they are.
+4. Select **Download**.
+
+The file holds the published version of each workflow, or the draft if it was never published. If you see **These stop the export**, a step holds something that a file cannot carry, such as a password or a formula. Change that step, publish, and export again.
+
+If you may manage people, **With their permissions** adds what each role is allowed to do. It is off unless you export from the Roles page.
+
+### Import
+
+1. In the workflow list, select **Import** and choose the file. If the marketplace opens first, choose to upload a file.
+2. Each item is one row. Choose what happens to it: create it, keep both, use the one you already have, or leave it out. An import never changes or deletes anything that is already in your workspace.
+3. For each role, choose one of your own roles, or create it. Only somebody who may manage people can create roles. A new role starts without permissions: tick the ones to give.
+4. Select **Import**. Everything arrives as a draft. Publish the items in the order that the result shows.
+
+A step that lost its assignee in the export needs a new one before you can publish the workflow.
+
+A file is not a pack. It is not signed, so the preview shows **Not certified**, and it gets no updates. Import only files from people you trust, and look at the workflows before you publish them. For packs, see [Pack management](./packs.md).
+
 ## Short glossary
 
 The canvas stores a **BPMN** process behind the scenes. A *gateway* is the diagram name for a Branch, Parallel, or Join. A *sequence flow* is a connection between steps. You do not need to edit BPMN XML to build or publish a workflow.
