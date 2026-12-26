@@ -10,7 +10,7 @@ sourceFiles:
   - packages/workflow-modeler/src/react/AssigneeField.tsx
   - packages/workflow-modeler/src/react/WaitTimerConfig.tsx
   - packages/workflow-modeler/src/react/PropertiesPanel.tsx
-sourceHash: 3ddb65c6a37a51b87be0559e133a93d8826345bbb9d03423875d4277bf93b600
+sourceHash: 7230d36714aa2926afd8e9a1204e3be7f523eb0e176a48ddac71aa30dc3312e3
 ---
 
 # Workflow designer
@@ -33,7 +33,7 @@ If this is your first design, follow [Your first workflow](./workflow-first.md).
 On a wide screen, the **Blocks** panel stands open beside the canvas. Press the pin to close it to a strip of icons; the designer remembers your choice on this device.
 
 - **Find the right block**: point at the **i** beside a block, or tap it. It says what the block does and how it differs from similar ones.
-- **Name a step**: place a step and type its name. Enter saves it, and Escape keeps the name it came with. Double-click a step to rename it later.
+- **Name a step**: place a step and type its name. Enter saves it, and Escape keeps the name it came with. Double-click a step to rename it later. Its names in English and Persian are in the step's panel, under **Advanced**.
 - **Choose who does it**: press the person or role shown on the step.
 - **Add and connect**: select a step to see its tools. You can add the next step, connect it to another step, or delete it. **More** adds a branch, parallel paths, a wait, an end or a note, and changes a **Branch** into a **Parallel** or back.
 
