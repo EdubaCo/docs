@@ -125,7 +125,7 @@ We may also disclose data when the law requires it.
 
 You can ask to see, correct, export or delete your personal data, or object to how it is used.
 
-- **Workspace data:** ask your workspace admin first. Your company decides about that data, and we help it answer your request.
+- **Workspace data:** you can download a copy of your own profile, settings, sign-ins, assistant chats and reports to Eduba yourself in **Settings → Privacy**, unless your workspace has turned this off. For the rest, ask your workspace admin first. Your company decides about that data, and we help it answer your request.
 - **Access requests, analytics and anything else:** write to [support@eduba.ir](mailto:support@eduba.ir). We answer as soon as we can.
 
 You can also withdraw your analytics consent at any time in **Settings → Privacy**.

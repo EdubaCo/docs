@@ -36,7 +36,7 @@ The header summarizes the run at a glance:
 | Field | Meaning |
 | --- | --- |
 | **Workflow & version** | The definition name, immutable revision number, and copyable definition reference the run started on. |
-| **Status** | Whether the run is **Running**, **Completed**, **Failed**, **Cancelled**, or **Suspended**. |
+| **Status** | Whether the run is **Running**, **Completed**, **Failed**, **Cancelled**, or **Paused**. |
 | **Timing & steps** | When the run started, its duration, and how many steps have finished. |
 | **Round progress** | On project-scoped runs with rounds, how many enrolled tasks in the current round have completed. |
 
@@ -64,7 +64,8 @@ and when.
 
 - **Timeline** — lists recorded run events in chronological order. Expand an
   event to read its payload, and select **Load more** if additional pages of
-  events are available.
+  events are available. A step that asked for a [signature](./task-detail.md#sign) shows
+  it here, if you may read the task's answers.
 - **Context & linked documents** — shows the task or project the run belongs to
   and lists every linked document with its latest finalized revision.
 - **Referenced standards** — when you hold the `attachStandard` capability, you
@@ -81,6 +82,10 @@ it, an **Action** panel named after the step appears with the step's form (such 
 decision, comment, and optional file attachments). Submitting the form records your
 decision and advances the run. If another participant has claimed the step, or the
 run is already closed, the inspector is watch-only.
+
+If you may [pause the work](./task-detail.md#pause), the inspector also has **Pause**
+and **Resume**. While a run is paused it shows who paused it, when and why, and its
+steps take no action.
 
 ## Failed steps, unassignable steps, and stalled rounds
 
