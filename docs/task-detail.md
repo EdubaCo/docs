@@ -148,6 +148,23 @@ its next step. The task may continue through additional steps; a completion bann
 If the task is **not** waiting on you — someone else holds it, or the run has
 already finished — the same card is read-only. You may be able to view or comment according to your access.
 
+## Signing a step {#sign}
+
+Some steps ask for your signature. Draw it in the box under your name, with a
+finger, a pen or the mouse, and select **Clear** to start again. If you cannot
+draw, tick **Sign without drawing**; the record then says so. If the step does not
+offer it, hand the step over to somebody else. You sign each time:
+Eduba does not keep your signature for the next step, and a draft leaves it out.
+
+- The signature stays with the step, beside your name and the time. Nobody can
+  change it.
+- Everyone who can read the answers on the task sees it in the step's record. It
+  is also in the [record of the run](./run-inspector.md), on screen and printed.
+- It is kept when your account is deleted. The name beside it then reads
+  *Deleted user*.
+- It is a mark drawn by hand, not a certified electronic signature. What shows who
+  answered is the sign-in.
+
 ## Sending a step back {#send-back}
 
 When the person before you has to fix something, select **Send back** on your
@@ -166,11 +183,55 @@ run reached it straight from a step where a person recorded an answer. It is
 missing, for example, after a parallel split, a subflow or a step that did
 something in another system.
 
+## Pausing the work {#pause}
+
+Pause a task when the work should wait, for example until a customer answers.
+Open the task's actions menu, choose **Pause…**, write the **Reason** and press
+**Pause**.
+
+While it is paused:
+
+- Open steps stay with their holders, but nobody can submit, claim, send back,
+  take back, hand over or remind. Reading, comments and saving a draft still
+  work.
+- Deadlines, reminders and automatic steps wait, and
+  [performance figures](./workflow-designer.md#performance) leave the time out.
+- Everyone who opens the task sees who paused it, when and why. The people
+  holding its open steps get a notification.
+
+To go on, press **Resume** in the notice. Each open step then has the time it
+had left: with a [working calendar](./settings.md#working-calendar), the working
+time that was left. You can also cancel a paused task.
+
+These people can pause and resume a task:
+
+- the person who created it
+- the owner of its project
+- members of the project's team whose role has **Pause and resume work**
+- the head of a unit above the task's creator, responsible or reviewer
+- workflow admins and workspace administrators
+
+Holding a step is not enough. A role that denies **Pause and resume work** takes
+it away in every case.
+
+### Pause for a change request {#pause-for-change-request}
+
+A change request started as a [linked task](./workflow-designer.md#change-request)
+does not pause the main task on its own. If you may pause the task, the dialog
+that starts the linked task has **Pause this task until the new one is done**.
+Choose it, and the main task goes on by itself when the linked task is completed
+or cancelled. If several linked tasks hold it, it goes on after the last one. If
+someone also paused it by hand, it stays paused until someone resumes it.
+
+Resuming by hand ends the pause even if a linked task is still open.
+
 ## Banners and operational notices
 
 Task detail surfaces status notices directly above the form when a task needs
 special attention:
 
+- **Paused** — shows who paused the work, when and why, and which linked task it
+  waits for. See [Pausing the work](#pause).
 - **Input superseded** — appears after a [customer revision reset](./projects.md)
   replaces a project input this task used, showing the old and new revision
   numbers, who applied the reset, and the recorded reason.
