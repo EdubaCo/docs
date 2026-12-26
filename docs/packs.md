@@ -31,6 +31,10 @@ A pack that was built before packs contained their subflows cannot be installed 
 
 If verification or activation fails, read the displayed error and check the signature, role mappings, conflicts, and your permissions. Pack-applied rules may be shown as locked in the [permission matrix](./policy.md).
 
+## Take content to another workspace without a pack
+
+To move workflows, subflows, forms and roles by hand, use a file instead. **Export file** in the pack builder saves the ticked subflows and roles, and whoever receives the file imports it as drafts. See [Export and import workflows as a file](./workflow-designer.md#export-and-import).
+
 ## Publish a pack
 
 Where available, select **Publish a pack**, choose published organization-owned subflows, supply a pack ID and version, and select the roles and rules to include. The pack also takes along every subflow that the chosen ones call, and the forms they use. Publish the draft and use the publication history to submit it for listing. Public marketplace listing requires platform review. See [App admin](./app-admin.md) for the platform review process.

@@ -46,6 +46,10 @@ actually stores, and every write is re-authorized and audited server-side.
   `policy.ruleAdded`/`policy.ruleRemoved` events for that role, so you can see
   who granted or revoked what and when.
 
+### Export and import roles
+
+If you may manage people, **Export** saves your own roles to a file, with their permissions unless you turn that off. **Import** reads such a file. A role that already exists is never changed, and a new role gets only the permissions that you tick. See [Export and import workflows as a file](./workflow-designer.md#export-and-import).
+
 ## Assigning roles to people
 
 A member can hold any number of roles. The role picker used throughout
