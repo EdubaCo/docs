@@ -16,7 +16,7 @@ description: Enter vouchers by keyboard, post, correct and reverse them, enter o
 1. Select **New voucher**.
 2. Check the **Date** and the **Type**. Most vouchers are **General**.
 3. In each line, type the code or part of the name of the account. Then fill in the detail it asks for, a description, and an amount on one side.
-4. When **Difference** is zero, select **Post**.
+4. When **Difference** is zero, select **Post**. If vouchers like this one need approval, you see [**Send for approval**](./finance-approvals.md#send) instead.
 
 The draft saves itself while you type, and you can finish it later. If something is wrong when you post, the lines concerned are marked and say why.
 
@@ -49,6 +49,7 @@ Copy the rows and paste them into a line. The columns have to be in this order: 
 | State | What it means | What you can still do |
 | --- | --- | --- |
 | **Draft** | It has no number and is in no report. | Change or delete it. |
+| **Waiting** | It was [sent for approval](./finance-approvals.md#send). It has no number and is in no report. | **Take back**. |
 | **Posted** | It has a number and counts in the reports. | **Correct** or **Reverse** it. |
 | **Final** | It also has a final number, in the order of the dates. | **Reverse** it. |
 | **Reversed** | Another voucher has undone it. Both stay in the books. | Nothing. |
@@ -60,6 +61,8 @@ Copy the rows and paste them into a line. The columns have to be in this order: 
 3. Enter the reason.
 
 The voucher keeps its number. The earlier version stays under **History** with its lines, the reason, and who corrected it. The new date has to be in the same fiscal year. The type and the branch can't be corrected: reverse the voucher and enter it again.
+
+Where vouchers need approval, there is no **Correct**. See [Correct a voucher that was approved](./finance-approvals.md#correct).
 
 ## Reverse a voucher {#reverse}
 
@@ -94,7 +97,7 @@ You can add files at any time, also when the voucher is final. You can delete a 
 You need **Make vouchers final, close and reopen periods**.
 
 1. In **Vouchers**, select **Finalize and lock**.
-2. In **Up to and including**, choose the day. You see how many vouchers become final, and which drafts are in the way. Post or delete those first.
+2. In **Up to and including**, choose the day. You see how many vouchers become final, and which drafts are in the way. Post or delete those first, and wait for the vouchers that are being approved.
 3. Select **Make final** and confirm.
 
 :::warning
@@ -109,6 +112,7 @@ A lock doesn't make vouchers final, and reopening a month doesn't open days that
 
 ## Related
 
+- [Approvals and workflows](./finance-approvals.md)
 - [Accounts and details](./finance-accounts.md)
 - [Finance reports](./finance-reports.md)
 - [Who can do what](./finance.md#rights)

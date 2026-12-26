@@ -36,7 +36,9 @@ An administrator grants these permissions in **Settings → Roles**. By default 
 | **Make vouchers final, close and reopen periods** | Make vouchers final, and lock and reopen months. |
 | **Manage accounts and finance rules** | Start finance, and change the company, numbering, accounts and details. |
 
-Everyone who works in finance needs **View finance** as well. To post a draft or correct a voucher, a person needs both **Draft and submit finance documents** and **Post finance documents**.
+When you give a role one of the other permissions, it gets **View finance** too, unless you had set that one already. To post a draft or correct a voucher, a person needs both **Draft and submit finance documents** and **Post finance documents**.
+
+A person can also be limited to some companies and branches, or kept from accounts marked sensitive: **Settings → Limits and duties**, **Who sees only a part**. Approving a voucher needs none of these permissions, see [Approvals and workflows](./finance-approvals.md#approve).
 
 ## Start finance {#start}
 
