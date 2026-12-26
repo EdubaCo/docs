@@ -188,8 +188,10 @@ connected, so that your steps are on the device.
 - **What works:** up to 30 of your open steps, with their form, the earlier
   answers, your draft, a signature, and photos you add. Drawings and other files
   need a connection.
+- **On a weak signal:** when nothing loads, Eduba opens what is on the device after
+  a few seconds and shows **Offline** at the top.
 - **What you see:** the step says **Waiting to be sent**, and so does the bar at
-  the top. Select **View** to read your answer, change it or withdraw it. To change
+  the top. It no longer counts as your turn. Select **View** to read your answer, change it or withdraw it. To change
   a signed answer, you sign again.
 - **When it is sent:** by itself, as soon as Eduba is open and connected. On an
   iPhone nothing is sent while Eduba is closed, so open it again when you have a
