@@ -143,6 +143,25 @@ its next step. The task may continue through additional steps; a completion bann
 If the task is **not** waiting on you — someone else holds it, or the run has
 already finished — the same card is read-only. You may be able to view or comment according to your access.
 
+## Saving a draft {#draft}
+
+Select **Save draft** to finish the step later. The draft keeps the fields, the
+note and the answers of a linked form, even when some are missing.
+Open the step on your phone or another computer and you go on from there. Under
+the button you see when it was saved.
+
+- Only you can read your draft, and only while the step is yours to answer.
+- A file you add to the step is a file of the task straight away, also without a
+  draft. A signature is not saved.
+- If you saved the draft on another device in the meantime, Eduba shows what
+  differs. **Use the saved one** takes the other version; **Keep what is here**
+  saves yours over it.
+- The draft is deleted when anybody submits the step, when it is sent back or
+  handed over to somebody else, and when the task is cancelled.
+
+Drafts saved before this were kept in one browser only. If your browser has one,
+the step offers it: **Use it** saves it to your account, **Discard** deletes it.
+
 ## Signing a step {#sign}
 
 Some steps ask for your signature. Draw it in the box under your name, with a
@@ -159,6 +178,38 @@ Eduba does not keep your signature for the next step, and a draft leaves it out.
   *Deleted user*.
 - It is a mark drawn by hand, not a certified electronic signature. What shows who
   answered is the sign-in.
+
+## Working without a connection {#offline}
+
+On a phone or a tablet, or where Eduba is installed as an app, you can open your
+own steps and answer them without a connection. Open Eduba once while you are
+connected, so that your steps are on the device.
+
+- **What works:** up to 30 of your open steps, with their form, the earlier
+  answers, your draft, a signature, and photos you add. Drawings and other files
+  need a connection.
+- **On a weak signal:** when nothing loads, Eduba opens what is on the device after
+  a few seconds and shows **Offline** at the top.
+- **What you see:** the step says **Waiting to be sent**, and so does the bar at
+  the top. It no longer counts as your turn. Select **View** to read your answer, change it or withdraw it. To change
+  a signed answer, you sign again.
+- **When it is sent:** by itself, as soon as Eduba is open and connected. On an
+  iPhone nothing is sent while Eduba is closed, so open it again when you have a
+  signal. On other phones, do the same to be sure.
+- **When it is not sent:** the step was done, went to somebody else or was paused,
+  you saved a newer draft elsewhere, or its form or choices changed. You then see
+  your answer and what is there now, and decide. A new comment or file does not
+  stop your answer; Eduba tells you about it after sending.
+- **The time:** the record shows when you answered, by your phone's clock, and when
+  the answer arrived. If the phone's clock was wrong, it shows only the arrival.
+  Deadlines go by the arrival, so an answer given in time without a signal can
+  still show as late.
+- **How long it stays:** answers that were not sent within 7 days are deleted from
+  the device, and so is everything else Eduba kept there. Signing out deletes it at
+  once, and asks first if an answer was not sent.
+
+Anyone who can unlock your phone can read what is kept on it, so keep it locked. An
+administrator can [turn offline answers off](./security.md).
 
 ## Sending a step back {#send-back}
 
