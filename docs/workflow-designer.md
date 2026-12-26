@@ -10,7 +10,7 @@ sourceFiles:
   - packages/workflow-modeler/src/react/AssigneeField.tsx
   - packages/workflow-modeler/src/react/WaitTimerConfig.tsx
   - packages/workflow-modeler/src/react/PropertiesPanel.tsx
-sourceHash: b7a4409c5c53a1a42ac18ee703a52fa753c9e84f74f1963c9f193c9a0b383a6f
+sourceHash: 3ddb65c6a37a51b87be0559e133a93d8826345bbb9d03423875d4277bf93b600
 ---
 
 # Workflow designer
@@ -27,6 +27,17 @@ If this is your first design, follow [Your first workflow](./workflow-first.md).
 4. Where the path depends on a decision, add a **Branch**. Name its exits, enter conditions, and set a default exit. See [Conditions with FEEL](./workflow-feel.md).
 5. **Validate** and resolve the reported errors. Check that every path reaches an End and that each human step has an assignee.
 6. **Publish**. Create a task from the published workflow in **My Work** and follow its steps. A running task keeps the revision with which it started when you later publish another revision.
+
+## Work on the canvas
+
+On a wide screen, the **Blocks** panel stands open beside the canvas. Press the pin to close it to a strip of icons; the designer remembers your choice on this device.
+
+- **Find the right block**: point at the **i** beside a block, or tap it. It says what the block does and how it differs from similar ones.
+- **Name a step**: place a step and type its name. Enter saves it, and Escape keeps the name it came with. Double-click a step to rename it later.
+- **Choose who does it**: press the person or role shown on the step.
+- **Add and connect**: select a step to see its tools. You can add the next step, connect it to another step, or delete it. **More** adds a branch, parallel paths, a wait, an end or a note, and changes a **Branch** into a **Parallel** or back.
+
+**Undo** takes back one change at a time. A published version cannot be changed. On a phone you can view the workflow, but not edit it.
 
 ## Blocks you will use first
 
@@ -49,6 +60,19 @@ In a task's workflow it checks that task. In a project's workflow it checks ever
 To collect several items of the same kind, such as the parts of a request, add **Repeating rows** to the form and drop the columns into it. A list takes 1 to 8 columns: text, number, date, checkbox, or a select with options you write yourself. The person presses **Add a row** for each item, up to 50 rows, and a finished step shows the answer as a table. Turn on **Required** to ask for at least one row.
 
 A branch can test how many rows were added, for example `count(request__parts) > 3`. In the condition builder, choose the entry that ends in "(number of rows)". A branch cannot read a single cell.
+
+## Split a long form into pages {#form-pages}
+
+Press **Add page** under the form. What the form has becomes page 1, and page 2 is empty. Give each page a title, in both languages if you use both, and drag fields from one page to another. The row of titles above the form takes you to a page.
+
+Select a page to change it on the right:
+
+- **Condition**: with **Show if**, the page appears only when an earlier answer asks for it. The answers on a hidden page are not sent.
+- **Order**: **Move up** and **Move down**.
+
+**Delete** removes a page with its fields. When only one page is left, its fields go back to the form. **Undo** takes back either.
+
+A form can have 2 to 20 pages. You can publish it once every page has a title and at least one field or text. **Preview** shows the pages one at a time, as people see them. [A form with several pages](./task-detail.md#form-pages) says how it is filled in.
 
 ## Raise a change request while work continues {#change-request}
 
