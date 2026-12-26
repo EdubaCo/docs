@@ -31,6 +31,22 @@ What changed in each release, newest first. The user menu shows the version you 
 - **National ID, company ID, postal code and Sheba number fields.** Each is checked when it is entered, and Persian digits are accepted.
 
   ![The field formats in the form editor](/img/release-notes/0.22.0/formats-en.png)
+- **A working calendar.** Set your working days, hours and holidays, and time allowed for a step is counted on them. Without a calendar, deadlines stay as they are.
+
+  ![The working calendar settings](/img/release-notes/0.22.0/calendar-en.png)
+- **Pause a run.** Pause the work and go on later with the time that was left.
+
+  ![The menu that pauses a run](/img/release-notes/0.22.0/pause-en.png)
+- **Drawn signature.** A step can ask the person to sign.
+
+  ![Asking for a signature on a step in the designer](/img/release-notes/0.22.0/signature-en.png)
+- **Arriving this week.** Team work shows unit heads how many steps will reach their team on each of the next five working days.
+
+  ![Team work](/img/release-notes/0.22.0/arriving-en.png)
+- **Download your data.** Each person can download a copy of their own profile, settings, sign-ins, assistant chats and reports to Eduba.
+
+  ![Privacy settings](/img/release-notes/0.22.0/mydata-en.png)
+- **Packs bring their own subflows**, so another workspace can install them.
 
 ### Changed
 
