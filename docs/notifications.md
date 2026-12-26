@@ -32,6 +32,7 @@ your phone or computer, according to your preferences.
 | **SLA warning** | A step you hold is approaching its SLA deadline. |
 | **Review requested** | A step requests your review or decision. |
 | **Workflow completed / failed** | A workflow run you participate in finishes or fails. |
+| **Work was paused / goes on** | Someone paused or resumed work in which you hold an open step, or it went on after a linked task ended. See [Pausing the work](./task-detail.md#pause). |
 | **Standard new version** | A newer version is detected for a procedure or standard you watch or reference. |
 | **Step has no assignee** | A workflow step cannot be routed to any active user and needs administrator attention. |
 | **Workflow step failed / escalated** | A step fails automatically, or a blocked participant escalates a failed step to administrators. |

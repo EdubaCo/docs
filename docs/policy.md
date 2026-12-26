@@ -78,6 +78,11 @@ while their step is open, independent of any role they hold. These exist so a
 structural fact ("this is *your* task, right now") can authorize an action
 without widening a role grant that would apply everywhere.
 
+**Pause and resume work** (`pauseRun`) is one of these. Allowing it lets a role pause
+tasks only in projects whose team the person is on. Denying it also stops people who
+could pause a task for another reason, such as its creator. See
+[Pausing the work](./task-detail.md#pause).
+
 ## The audit trail
 
 Every policy evaluation for a sensitive action is recorded as an immutable
