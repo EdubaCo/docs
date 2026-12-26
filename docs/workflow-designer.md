@@ -36,6 +36,7 @@ On a wide screen, the **Blocks** panel stands open beside the canvas. Press the 
 - **Name a step**: place a step and type its name. Enter saves it, and Escape keeps the name it came with. Double-click a step to rename it later. Its names in English and Persian are in the step's panel, under **Advanced**.
 - **Choose who does it**: press the person or role shown on the step.
 - **Add and connect**: select a step to see its tools. You can add the next step, connect it to another step, or delete it. **More** adds a branch, parallel paths, a wait, an end or a note, and changes a **Branch** into a **Parallel** or back.
+- **Weigh a step**: progress counts a step by the hours it is allowed. If its real share is different, type it under **Advanced** in **Progress weight (hours)**. It applies to tasks started from the version you publish next.
 
 **Undo** takes back one change at a time. A published version cannot be changed. On a phone you can view the workflow, but not edit it.
 

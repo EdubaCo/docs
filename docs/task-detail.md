@@ -56,6 +56,11 @@ The body of the screen has four tabs:
   documents display an **AFC** lock indicator.
 - **Comments** — the discussion thread for this task.
 
+If you may edit the task, the task's details also hold its **Progress weight
+(hours)** and **Planned start**. The weight sets how much the task counts in the
+project's progress; without one, the time allowed for its steps counts. The plan
+starts on the planned start, or when the work started if you set none.
+
 ## The decision record and the discussion
 
 Two kinds of text sit on a task, and they behave differently.
