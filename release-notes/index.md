@@ -16,6 +16,17 @@ What changed in each release, newest first. The user menu shows the version you 
 
 ### New
 
+- **Apps.** A new menu entry with forms for routine requests, such as leave or a business trip. Each request gets a number, and its sender sees who has it and since when.
+
+  ![The Apps page](/img/release-notes/0.22.0/apps-en.png)
+- **Leave and Business trip come ready made.** An administrator adds one, then chooses who may use it and who approves.
+- **Make your own app** in three steps, from a form, with no approval, one or two approvals, or a workflow you already have.
+
+  ![Making a new app](/img/release-notes/0.22.0/new-app-en.png)
+- **Following requests.** My Work shows the app of a request and can filter and group by it. The owner of an app sees all its requests in a table and can download it as CSV. A request cannot carry a file yet.
+
+  ![A request and where it is](/img/release-notes/0.22.0/request-en.png)
+- **Nobody decides on their own request.** If no one else can, an administrator names somebody.
 - **Help text on a field.** A form author can explain a field. People open the explanation with the "?" beside its label.
 
   ![A field with its help text in the form editor](/img/release-notes/0.22.0/help-text-en.png)
