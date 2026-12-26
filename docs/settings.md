@@ -25,7 +25,7 @@ A field marked **Managed by your admin** cannot be changed here. Your display na
 
 ## Personal preferences
 
-- Under **Display**, choose a theme, density, text size, accent color, and font for your view. In the Persian interface you can also choose Persian or Latin **digits**. Under **Language & region**, choose the interface language; its reading direction follows the language. You can also choose the **calendar** (Gregorian or Persian) and the **first day of the week** that dates and date pickers use. Your calendar, first day of the week and text size are saved on your account. Finance pages keep the company's calendar.
+- Under **Display**, choose the **look** of Eduba: Theta (the standard one) or Classic. It is saved on your account. You can also choose a theme, density, text size, accent color, and font for your view. In the Persian interface you can also choose Persian or Latin **digits**. Under **Language & region**, choose the interface language; its reading direction follows the language. You can also choose the **calendar** (Gregorian or Persian) and the **first day of the week** that dates and date pickers use. Your calendar, first day of the week and text size are saved on your account. Finance pages keep the company's calendar.
 - Under **Notifications**, choose how each event reaches you: in the app, in the app and by email, or muted. See [Notifications](./notifications.md).
 - Under **Away & delegation**, choose a colleague, the roles to delegate, and a start and end time. During that period the delegate receives the permissions granted by those roles. Revoke a delegation early if needed. See [Delegations](./delegations.md).
 
