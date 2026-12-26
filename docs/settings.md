@@ -32,11 +32,11 @@ A field marked **Managed by your admin** cannot be changed here. Your display na
 
 ### Download your data {#download-your-data}
 
-Open **Settings → Privacy** and choose **Download** under **My data**. You get a ZIP file with a page you can open in any browser, the same data as a JSON file, and your profile picture.
+Open **Settings → Privacy** and choose **Download** under **My data**. Type your password to confirm it is you; Eduba does not ask if you signed in within the last 10 minutes. If you have no password, choose **Sign in again**, and then **Download** once more. You get a ZIP file with a page you can open in any browser, the same data as a JSON file, and your profile picture.
 
 It holds your profile, your settings, your sign-ins and passkey names, your chats with the assistant, and the reports you sent to Eduba with the answers. It leaves out your answers on tasks, your comments, and files, because they belong to the company: ask a workspace admin for them. Passwords and security keys are never in it.
 
-You can download it five times an hour. Keep the file somewhere safe, because anyone who opens it can read it. If you do not see **My data**, your workspace admin has turned it off. To have your account deleted, ask your workspace admin.
+You can download it five times an hour. After five tries of the password, wait five minutes. Keep the file somewhere safe, because anyone who opens it can read it. If you do not see **My data**, your workspace admin has turned it off. To have your account deleted, ask your workspace admin.
 
 ## Workspace administration
 
