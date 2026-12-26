@@ -146,7 +146,7 @@ already finished — the same card is read-only. You may be able to view or comm
 ## Saving a draft {#draft}
 
 Select **Save draft** to finish the step later. The draft keeps the fields, the
-decision, the note and the answers of a linked form, even when some are missing.
+note and the answers of a linked form, even when some are missing.
 Open the step on your phone or another computer and you go on from there. Under
 the button you see when it was saved.
 
