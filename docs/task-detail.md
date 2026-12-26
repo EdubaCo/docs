@@ -179,6 +179,36 @@ Eduba does not keep your signature for the next step, and a draft leaves it out.
 - It is a mark drawn by hand, not a certified electronic signature. What shows who
   answered is the sign-in.
 
+## Working without a connection {#offline}
+
+On a phone or a tablet, or where Eduba is installed as an app, you can open your
+own steps and answer them without a connection. Open Eduba once while you are
+connected, so that your steps are on the device.
+
+- **What works:** up to 30 of your open steps, with their form, the earlier
+  answers, your draft, a signature, and photos you add. Drawings and other files
+  need a connection.
+- **What you see:** the step says **Waiting to be sent**, and so does the bar at
+  the top. Select **View** to read your answer, change it or withdraw it. To change
+  a signed answer, you sign again.
+- **When it is sent:** by itself, as soon as Eduba is open and connected. On an
+  iPhone nothing is sent while Eduba is closed, so open it again when you have a
+  signal. On other phones, do the same to be sure.
+- **When it is not sent:** the step was done, went to somebody else or was paused,
+  you saved a newer draft elsewhere, or its form or choices changed. You then see
+  your answer and what is there now, and decide. A new comment or file does not
+  stop your answer; Eduba tells you about it after sending.
+- **The time:** the record shows when you answered, by your phone's clock, and when
+  the answer arrived. If the phone's clock was wrong, it shows only the arrival.
+  Deadlines go by the arrival, so an answer given in time without a signal can
+  still show as late.
+- **How long it stays:** answers that were not sent within 7 days are deleted from
+  the device, and so is everything else Eduba kept there. Signing out deletes it at
+  once, and asks first if an answer was not sent.
+
+Anyone who can unlock your phone can read what is kept on it, so keep it locked. An
+administrator can [turn offline answers off](./security.md).
+
 ## Sending a step back {#send-back}
 
 When the person before you has to fix something, select **Send back** on your
