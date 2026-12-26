@@ -71,6 +71,14 @@ Older steps may still have **Require a file** or a fixed date under **Due by (SL
 - **Require a file**: if the step has no form and no text, number or yes/no fields of its own, press **Replace with a file field**. The designer creates the form and links it. Otherwise, or if the step asks for the file on some decisions only, follow the note under the setting.
 - **Due by (SLA)**: clear the date and use **Time allowed (hours)** or the task's due date.
 
+## Test a workflow {#tests}
+
+In **Try it**, go through the workflow once, step by step. Then type a name and press **Save as a test**. The test keeps the answers you gave and the steps that followed.
+
+After you change the workflow, press **Run tests**. A test that goes another way names the step where it happened, and says so when a step, a field or an answer is no longer there. The tests run again when you publish. A failed test is a warning: you can still publish.
+
+Tests start no task and send nothing. They are saved in the workflow, so a copy or a pack made from it has them too. Use made-up answers, not the data of a real customer.
+
 ## See how a workflow performs {#performance}
 
 In Pro view, open **Performance** from the menu. For one workflow, or one run of it, the page shows:
