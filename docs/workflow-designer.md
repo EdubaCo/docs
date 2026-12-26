@@ -50,6 +50,18 @@ To collect several items of the same kind, such as the parts of a request, add *
 
 A branch can test how many rows were added, for example `count(request__parts) > 3`. In the condition builder, choose the entry that ends in "(number of rows)". A branch cannot read a single cell.
 
+## Use the same fields in several forms
+
+When several forms ask for the same fields, such as a supplier's details, keep them once as a **reusable group**.
+
+To make one, open **Forms**, choose **Reusable groups**, and press **New group**. You can also start from a form: select a group in it and press **Save as reusable group**. If the group cannot be reused as it is, the message names the field and the reason. For example, a field of the group cannot depend on a field outside it.
+
+To use one, open a form and choose the **Reusable groups** tab beside **Fields**. Drag the group into the form, or press it. Only published groups are listed.
+
+Inside the form, the group's fields are locked. You can change the group's title, place, width, condition, and the keys of its fields. If you use a group twice in one form, the keys of the second copy get a number, such as `phone_2`.
+
+To change the fields themselves, open the group, edit it, and publish it. This does not change the forms that already have it: each form keeps the version it was given. To give one form fields of its own, select the group and press **Unlink from the reusable group**.
+
 ## Raise a change request while work continues
 
 Publish the change request as its own workflow and add it under **Linked tasks** in the main workflow. People can then start it from a running task at any moment, and the two are linked. The main task is not paused. Where it must wait, add an **Await linked tasks** step.
