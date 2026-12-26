@@ -10,7 +10,7 @@ sourceFiles:
   - packages/workflow-modeler/src/react/AssigneeField.tsx
   - packages/workflow-modeler/src/react/WaitTimerConfig.tsx
   - packages/workflow-modeler/src/react/PropertiesPanel.tsx
-sourceHash: b7a4409c5c53a1a42ac18ee703a52fa753c9e84f74f1963c9f193c9a0b383a6f
+sourceHash: 3ddb65c6a37a51b87be0559e133a93d8826345bbb9d03423875d4277bf93b600
 ---
 
 # Workflow designer
@@ -27,6 +27,17 @@ If this is your first design, follow [Your first workflow](./workflow-first.md).
 4. Where the path depends on a decision, add a **Branch**. Name its exits, enter conditions, and set a default exit. See [Conditions with FEEL](./workflow-feel.md).
 5. **Validate** and resolve the reported errors. Check that every path reaches an End and that each human step has an assignee.
 6. **Publish**. Create a task from the published workflow in **My Work** and follow its steps. A running task keeps the revision with which it started when you later publish another revision.
+
+## Work on the canvas
+
+On a wide screen, the **Blocks** panel stands open beside the canvas. Press the pin to close it to a strip of icons; the designer remembers your choice on this device.
+
+- **Find the right block**: point at the **i** beside a block, or tap it. It says what the block does and how it differs from similar ones.
+- **Name a step**: place a step and type its name. Enter saves it, and Escape keeps the name it came with. Double-click a step to rename it later.
+- **Choose who does it**: press the person or role shown on the step.
+- **Add and connect**: select a step to see its tools. You can add the next step, connect it to another step, or delete it. **More** adds a branch, parallel paths, a wait, an end or a note, and changes a **Branch** into a **Parallel** or back.
+
+**Undo** takes back one change at a time. A published version cannot be changed. On a phone you can view the workflow, but not edit it.
 
 ## Blocks you will use first
 
