@@ -10,7 +10,7 @@ description: What personal data Eduba collects, why, where it is kept, for how l
 # Privacy policy
 
 :::warning Draft
-Draft, version 0.3, last updated 2026-12-26. This text is incomplete: the bracketed parts are still to be filled in, and a lawyer has not checked it yet.
+Draft, version 0.3, last updated 2026-12-25. This text is incomplete: the bracketed parts are still to be filled in, and a lawyer has not checked it yet.
 :::
 
 This policy covers the Eduba service: the workspaces we host for companies, the access-request form, and this documentation site.
