@@ -67,6 +67,8 @@ In **Settings → Automatic starts**, choose what has to happen and the workflow
 - a voucher is posted, reversed or sent back
 - a bill, a receipt or a payment is posted, or an invoice is issued
 - an invoice is overdue: checked every night, once for each due date
+- a cheque bounces, or falls due the next day: received cheques and your own are separate events
+- a payment run is released
 - a supplier's bank details are entered or changed
 - a period is locked
 - vouchers are made final
