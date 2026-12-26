@@ -60,7 +60,11 @@ To use one, open a form and choose the **Reusable groups** tab beside **Fields**
 
 Inside the form, the group's fields are locked. You can change the group's title, place, width, condition, and the keys of its fields. If you use a group twice in one form, the keys of the second copy get a number, such as `phone_2`.
 
-To change the fields themselves, open the group, edit it, and publish it. This does not change the forms that already have it: each form keeps the version it was given. To give one form fields of its own, select the group and press **Unlink from the reusable group**.
+To change the fields themselves, open the group, edit it, and publish it. This does not change the forms that already have it: each form keeps the version it was given. The publish window lists those forms.
+
+When a newer version is out, the group says so inside each form. Open the form, select the group, check what would be added, changed and removed, and press **Update**. The form keeps the keys its fields have. Then publish the form. An archived group offers no updates, and the forms keep its fields.
+
+To give one form fields of its own, select the group and press **Unlink from the reusable group**.
 
 ## Raise a change request while work continues
 
