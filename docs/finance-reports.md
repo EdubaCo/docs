@@ -43,7 +43,7 @@ Choose whether amounts are shown in full, in toman, in thousands or in millions.
 
 ## Excel {#excel}
 
-Select **Excel** on **Vouchers**, **Chart of accounts**, **Trial balance**, **Account review** or the page of an account. The file has all the rows of what you see, with the filters you chose.
+Select **Excel** on **Vouchers**, **Chart of accounts**, **Trial balance**, **Account review**, the page of an account, **Receivables**, **Payables** or a statement of account. The file has all the rows of what you see, with the filters you chose.
 
 - Amounts are in the currency of the books and in full, whatever unit the screen shows.
 - If your books follow the Persian calendar, each date is there in Persian and in Gregorian.
@@ -59,4 +59,5 @@ A printed voucher shows its amounts in full and has room for three signatures: *
 ## Related
 
 - [Vouchers](./finance-vouchers.md)
+- [Who owes you what](./finance-sales.md#receivables)
 - [Accounts and details](./finance-accounts.md)
