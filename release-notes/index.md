@@ -16,6 +16,9 @@ What changed in each release, newest first. The user menu shows the version you 
 
 ### New
 
+- **Theta is the default look.** Everyone who has not chosen a look now sees Theta, sign-in pages included. Everyone's screen changes with this release. To go back to Classic, choose **Look: Classic** under **Settings > You > Display**. A look you have already chosen stays as it is.
+
+  ![The Theta home screen](/img/release-notes/0.21.0/theta-default-en.png)
 - **Fields side by side in forms.** Fields placed in one row sit next to each other, and in a narrow form each field gets its own line. Date fields show their label and the calendar you use.
 
   ![A form with fields placed side by side in rows](/img/release-notes/0.21.0/fields-side-by-side-en.png)
@@ -44,9 +47,19 @@ What changed in each release, newest first. The user menu shows the version you 
 
   ![AI assistant settings with a workspace endpoint waiting for approval](/img/release-notes/0.21.0/ai-endpoint-en.png)
 
+- **Customers: addresses, merging, import and search.** A customer can have addresses. Two records of the same customer can be merged into one. Customers can be added from a file, and the global search finds them.
+
+  ![The customer list](/img/release-notes/0.21.0/customers-en.png)
+- **Cancel a plan, or ask for a refund.** A workspace admin can cancel the plan; it runs to the end of the paid period. A refund can be asked for within the window Eduba sets, and for unused AI credit. The back office decides, and you can withdraw a request while it waits.
+
+  ![Plan and usage, with the cancellation and refund requests](/img/release-notes/0.21.0/refunds-en.png)
+- **Export or delete the workspace.** A workspace admin can export the workspace: a ZIP of all files and a database dump, to download for seven days. Passwords, sign-in sessions, saved secrets, and people's lesson practice and assistant chats are not included. A deletion request waits until Eduba confirms it, and a legal hold can stop it.
+
+  ![General settings with the export and delete sections](/img/release-notes/0.21.0/delete-en.png)
+
 ### Changed
 
-- **Persian text uses Vazirmatn** by default, in both the classic and the Theta look.
+- **Persian text uses Vazirmatn** by default, in both looks.
 - **Packs:** each card lists what is inside, and the builder shows whether a pack is ready to be sent for certification.
 - **Deleting practice** also deletes the workflow history of that practice: its ended runs and their form answers.
 - **Subflows have names and a linked start form**, and the designer warns when debug mode is on.
@@ -55,10 +68,32 @@ What changed in each release, newest first. The user menu shows the version you 
 - **Back office: block usage.** Each retired block shows the release that retired it. It is marked **safe to remove** only after a later release has shipped and no published workflow, subflow, unfinished run or pack uses it. Drafts that use a block are listed, but they do not stop its removal.
 - **The Approve block is removed.** It was retired in 0.19.0. A draft that still uses it cannot be published until you replace the step. Finished runs and old drafts still open, and keep the step's name.
 
+- **Forms replace the task's people slots.** Review gates, who may open the task, and the due date are set in the form.
+- **Assign team is retired.** To change how a step gets its people, use **Convert**, which makes it a form step.
+- **Manufacturing workflows name their people in a start form.**
+- **Packs carry their forms,** so an imported pack brings its forms with it.
+- **Notification e-mails follow the language** each member reads Eduba in.
+- **Confirm before submitting.** Submit and decision buttons take a second click.
+- **Theta task page:** parallel steps are done one at a time, and **Submit all** asks for a confirmation before it finishes them together.
+- **Theta home:** your-turn tasks are a swipeable stack; the skip button reads on the yellow card; each card keeps its height and fits the file preview.
+- **Theta designer:** change, move and add steps in the Steps view, and **Try it** fills in the form and counts the days.
+- **Theta help menu** reaches lessons, articles and feedback, and the rail has no white plate behind the workspace logo.
+
 ### Fixed
 
 - **Anyone who may add files to a task can open it.**
 - **Task overview** lists everyone who holds an open step, so they appear in the People filter and in a project's breakdown.
+- **A mention in a discussion no longer crashes the task page.**
+- **Saving the security settings no longer fails** with a server error.
+- **The send-back history shows** on the task.
+
+### If you run Eduba yourself
+
+- The server has memory limits for each service, its logs rotate, and it has room for 100 workspaces. Use the env template for your server size.
+- The production deploy runbook has templates for each server size.
+- Point-in-time recovery can run on a second server.
+- You are told by email when the whole server is down.
+- An idle workspace holds no engine connection, and all engines share one parsed SQL configuration, which lowers memory use.
 
 ## 0.20.0 {#v0-20-0}
 

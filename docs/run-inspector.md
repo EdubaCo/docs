@@ -64,7 +64,8 @@ and when.
 
 - **Timeline** — lists recorded run events in chronological order. Expand an
   event to read its payload, and select **Load more** if additional pages of
-  events are available.
+  events are available. A step that asked for a [signature](./task-detail.md#sign) shows
+  it here, if you may read the task's answers.
 - **Context & linked documents** — shows the task or project the run belongs to
   and lists every linked document with its latest finalized revision.
 - **Referenced standards** — when you hold the `attachStandard` capability, you

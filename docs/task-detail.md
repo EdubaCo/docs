@@ -143,6 +143,23 @@ its next step. The task may continue through additional steps; a completion bann
 If the task is **not** waiting on you — someone else holds it, or the run has
 already finished — the same card is read-only. You may be able to view or comment according to your access.
 
+## Signing a step {#sign}
+
+Some steps ask for your signature. Draw it in the box under your name, with a
+finger, a pen or the mouse, and select **Clear** to start again. If you cannot
+draw, tick **Sign without drawing**; the record then says so. If the step does not
+offer it, hand the step over to somebody else. You sign each time:
+Eduba does not keep your signature for the next step, and a draft leaves it out.
+
+- The signature stays with the step, beside your name and the time. Nobody can
+  change it.
+- Everyone who can read the answers on the task sees it in the step's record. It
+  is also in the [record of the run](./run-inspector.md), on screen and printed.
+- It is kept when your account is deleted. The name beside it then reads
+  *Deleted user*.
+- It is a mark drawn by hand, not a certified electronic signature. What shows who
+  answered is the sign-in.
+
 ## Sending a step back {#send-back}
 
 When the person before you has to fix something, select **Send back** on your
