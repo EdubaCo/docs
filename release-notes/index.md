@@ -52,6 +52,9 @@ What changed in each release, newest first. The user menu shows the version you 
 - **Subflows have names and a linked start form**, and the designer warns when debug mode is on.
 - **Step files keep their history.** Files on a step stay with it, with their earlier versions, and each file has a type.
 
+- **Back office: block usage.** Each retired block shows the release that retired it. It is marked **safe to remove** only after a later release has shipped and no published workflow, subflow, unfinished run or pack uses it. Drafts that use a block are listed, but they do not stop its removal.
+- **The Approve block is removed.** It was retired in 0.19.0. A draft that still uses it cannot be published until you replace the step. Finished runs and old drafts still open, and keep the step's name.
+
 ### Fixed
 
 - **Anyone who may add files to a task can open it.**
