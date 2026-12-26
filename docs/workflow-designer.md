@@ -10,7 +10,7 @@ sourceFiles:
   - packages/workflow-modeler/src/react/AssigneeField.tsx
   - packages/workflow-modeler/src/react/WaitTimerConfig.tsx
   - packages/workflow-modeler/src/react/PropertiesPanel.tsx
-sourceHash: 7230d36714aa2926afd8e9a1204e3be7f523eb0e176a48ddac71aa30dc3312e3
+sourceHash: 26388cede9de8eeb89321ab0d88f5e8a2610ac26fabbaa5d4b71126f9ba5c18a
 ---
 
 # Workflow designer
@@ -43,6 +43,8 @@ On a wide screen, the **Blocks** panel stands open beside the canvas. Press the 
 ## Blocks you will use first
 
 **Start** and **End** bound the path. **Decision** asks a person to choose an outcome; **Branch** routes using that outcome. **Parallel** and **Join** split and reunite work. **Assign team** fills a task's Responsible and Reviewer slots. **Notification** sends an alert, **Wait** pauses for a configured duration, and a **Subflow** reuses a published set of steps. AI advisory blocks can prepare information for a person to review.
+
+You can draw the path before a subflow exists. In the blocks panel, under **Subflows**, add an **Empty subflow**, then name and connect it like any step. Select it when you are ready, and use **Choose a subflow** or **Create a new one**. A new one opens as a draft, and becomes usable once you publish it. The step keeps its name, place and connections, and one **Undo** takes the link back. You can save a draft with an empty subflow in it, but you cannot publish it.
 
 For a reusable sequence, see the [Subflow library](./subflow-library.md). To start work from a published definition, see [Creating work](./creating-work.md).
 
