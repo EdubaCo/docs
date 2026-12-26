@@ -54,6 +54,14 @@ A branch can test how many rows were added, for example `count(request__parts) >
 
 Publish the change request as its own workflow and add it under **Linked tasks** in the main workflow. People can then start it from a running task at any moment, and the two are linked. The main task is not paused. Where it must wait, add an **Await linked tasks** step.
 
+## Ask for a signature
+
+Turn on **Ask for a signature** on a step that a person completes, for example a release or a hold point. The person draws a signature each time before the step can be finished, on a phone or a computer. On a step with decisions, **Only for these decisions** limits it to some of them, for example only to *approve*. A step that asks for one cannot be approved from a list.
+
+**Allow signing without drawing** is on. Turn it off only where a drawing is truly needed, because a person who cannot draw then has to hand the step over to somebody else.
+
+It is a mark drawn by hand, beside the name of the signed-in person and the time. It is not a certified electronic signature. If a contract or a regulation asks for one, use a signing service for that document. [Signing a step](./task-detail.md#sign) says who sees it.
+
 ## Ask for a file or set a time limit
 
 To make a person attach a file, link a form to the step and add a required file field to it. To limit how long a step may take, set **Time allowed (hours)**. If your workspace has a [working calendar](./settings.md#working-calendar), only working time counts, and each 24 hours are one working day. **Try it** shows when the deadline of each step would fall if the workflow started now.
