@@ -148,6 +148,24 @@ its next step. The task may continue through additional steps; a completion bann
 If the task is **not** waiting on you — someone else holds it, or the run has
 already finished — the same card is read-only. You may be able to view or comment according to your access.
 
+### A form with several pages {#form-pages}
+
+A long form can be split into pages. Their titles are in a row above the form;
+on a phone you see **Page 2 of 4** and a **Pages** button that opens the list.
+
+- **Next** checks the page you are on. If something is missing or wrong, the
+  page stays open and shows what to correct.
+- **Back** goes to the page before, and so does your browser's or phone's own
+  Back. Nothing you entered is lost.
+- Choose a title to open any page, also when you do not know an answer yet. A
+  page you left with something missing carries a warning sign.
+- The decision is on the last page, together with the note, files and signature
+  the step asks for. If a page still has a problem when you send, that page
+  opens.
+
+A page can depend on an earlier answer. When it is not needed, it is not in the
+list.
+
 ## Signing a step {#sign}
 
 Some steps ask for your signature. Draw it in the box under your name, with a
