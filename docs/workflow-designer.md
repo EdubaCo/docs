@@ -10,7 +10,7 @@ sourceFiles:
   - packages/workflow-modeler/src/react/AssigneeField.tsx
   - packages/workflow-modeler/src/react/WaitTimerConfig.tsx
   - packages/workflow-modeler/src/react/PropertiesPanel.tsx
-sourceHash: b7a4409c5c53a1a42ac18ee703a52fa753c9e84f74f1963c9f193c9a0b383a6f
+sourceHash: 26388cede9de8eeb89321ab0d88f5e8a2610ac26fabbaa5d4b71126f9ba5c18a
 ---
 
 # Workflow designer
@@ -28,9 +28,23 @@ If this is your first design, follow [Your first workflow](./workflow-first.md).
 5. **Validate** and resolve the reported errors. Check that every path reaches an End and that each human step has an assignee.
 6. **Publish**. Create a task from the published workflow in **My Work** and follow its steps. A running task keeps the revision with which it started when you later publish another revision.
 
+## Work on the canvas
+
+On a wide screen, the **Blocks** panel stands open beside the canvas. Press the pin to close it to a strip of icons; the designer remembers your choice on this device.
+
+- **Find the right block**: point at the **i** beside a block, or tap it. It says what the block does and how it differs from similar ones.
+- **Name a step**: place a step and type its name. Enter saves it, and Escape keeps the name it came with. Double-click a step to rename it later. Its names in English and Persian are in the step's panel, under **Advanced**.
+- **Choose who does it**: press the person or role shown on the step.
+- **Add and connect**: select a step to see its tools. You can add the next step, connect it to another step, or delete it. **More** adds a branch, parallel paths, a wait, an end or a note, and changes a **Branch** into a **Parallel** or back.
+- **Weigh a step**: progress counts a step by the hours it is allowed. If its real share is different, type it under **Advanced** in **Progress weight (hours)**. It applies to tasks started from the version you publish next.
+
+**Undo** takes back one change at a time. A published version cannot be changed. On a phone you can view the workflow, but not edit it.
+
 ## Blocks you will use first
 
 **Start** and **End** bound the path. **Decision** asks a person to choose an outcome; **Branch** routes using that outcome. **Parallel** and **Join** split and reunite work. **Assign team** fills a task's Responsible and Reviewer slots. **Notification** sends an alert, **Wait** pauses for a configured duration, and a **Subflow** reuses a published set of steps. AI advisory blocks can prepare information for a person to review.
+
+You can draw the path before a subflow exists. In the blocks panel, under **Subflows**, add an **Empty subflow**, then name and connect it like any step. Select it when you are ready, and use **Choose a subflow** or **Create a new one**. A new one opens as a draft, and becomes usable once you publish it. The step keeps its name, place and connections, and one **Undo** takes the link back. You can save a draft with an empty subflow in it, but you cannot publish it.
 
 For a reusable sequence, see the [Subflow library](./subflow-library.md). To start work from a published definition, see [Creating work](./creating-work.md).
 

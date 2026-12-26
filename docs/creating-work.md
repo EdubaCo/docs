@@ -15,9 +15,10 @@ Creating a task starts its governing workflow run. You need the `createTask` and
 
 1. In **My Work**, select **New task**. You can also start from a project's task tab; in that case the project is already selected.
 2. Choose a published workflow and continue. Each workflow shows its diagram and number of steps; the eye button opens a large preview with a **Use this workflow** button.
-3. Enter the task name and select its project. Add the due date (a calendar in the language of the screen, Jalali for Persian), priority, description, and other available details as needed. If the project you need does not exist yet, choose **+ New project…** in the project list to create it without leaving the form. You can choose project documents to hand off as task-scoped copies.
+3. Enter the task name and select its project. If the project you need does not exist yet, choose **+ New project…** in the project list to create it without leaving the form.
 4. If the workflow has a start form, fill it in: it is where the workflow asks who does each step.
-5. Select **Create task**. The task and its workflow run are created; open it to follow its steps and activity.
+5. Open **Advanced** if you need more: the due date (a calendar in the language of the screen, Jalali for Persian), priority, owning unit, drawing number and description. You can also choose project documents to hand off as task-scoped copies.
+6. Select **Create task**. The task and its workflow run are created; open it to follow its steps and activity.
 
 Assignment is checked against the workspace's access rules, and the workflow determines where each step goes. If the workflow is no longer published, select another or ask an administrator to publish it. If creation or assignment is denied, ask an administrator to check your permissions and the workflow configuration.
 
