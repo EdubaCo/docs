@@ -21,7 +21,7 @@ When a step is offered to several people, **Claim** makes it yours alone until y
 
 ## See what is coming to your team
 
-If you head a unit, **Team work** shows **Arriving this week**: how many steps will reach you or your team on each of the next five working days. A step counts when the one before it is open and has a deadline in the next seven days, and is counted on that day. If that earlier step is late, it counts today.
+If you head a unit, **Team work** shows **Arriving this week**: how many steps will reach you or your team on each of the next five working days of the [working calendar](./settings.md#working-calendar). A step counts when the one before it is open and has a deadline in the next seven days, and is counted on that day. If that earlier step is late, it counts today.
 
 Only steps that are sure to come are counted. A step after a decision, a timer or a called workflow is left out, and so is one whose assignee is not known yet, so more work may arrive than the numbers say.
 

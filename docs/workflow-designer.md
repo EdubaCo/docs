@@ -56,7 +56,7 @@ Publish the change request as its own workflow and add it under **Linked tasks**
 
 ## Ask for a file or set a time limit
 
-To make a person attach a file, link a form to the step and add a required file field to it. To limit how long a step may take, set **Time allowed (hours)**.
+To make a person attach a file, link a form to the step and add a required file field to it. To limit how long a step may take, set **Time allowed (hours)**. If your workspace has a [working calendar](./settings.md#working-calendar), only working time counts, and each 24 hours are one working day. **Try it** shows when the deadline of each step would fall if the workflow started now.
 
 Older steps may still have **Require a file** or a fixed date under **Due by (SLA)**. Both are marked **Deprecated setting**. Published workflows keep working with them, but you must clear them before you publish a new revision:
 
@@ -71,6 +71,8 @@ In Pro view, open **Performance** from the menu. For one workflow, or one run of
 - how many times a step ran again because the work came back
 - steps that passed their deadline
 - the open steps and who holds each
+
+With a [working calendar](./settings.md#working-calendar), these times count working time only, and a day is one working day. How long an open step has been open is always the full time.
 
 You see your own steps and, if you head a unit, those of the people who report to you. A tenant administrator sees everyone's. A run you may open in full is shown in full.
 

@@ -49,6 +49,24 @@ Under **Storage & backups**, an authorized administrator can configure supported
 **Plan & usage** shows subscription limits and usage, and **Referral & credits** lets administrators share their workspace referral code and review earned credits; see [Plan, usage, and referral credits](./subscription-and-referrals.md). Eligible workspaces can configure an AI provider under **AI assistant**; see [AI assistant](./ai.md). Administrators with `manageArticles` can create and publish workspace knowledge articles in **Articles**; see [Workspace knowledge base articles](./workspace-articles.md). For inbound messages that could not be routed, **Email & inbox** provides retry and dismiss actions to authorized operators; see [Inbound email](./inbound-email.md).
 
 
+## Set the working calendar {#working-calendar}
+
+With a working calendar, the time allowed for a step counts only your working days and hours. Without one, every hour counts, nights and weekends too. The calendar only moves deadlines: anyone can still work on a day off.
+
+1. Open **Settings → Working calendar** and switch on **Deadlines count working time only**.
+2. Choose the time zone, the working days and the hours of each day.
+3. Under **Holidays**, pick a date, give it a name if you like, and press **Add**. Date pickers use your own calendar, Gregorian or Persian.
+4. Press **Save**.
+
+How deadlines are counted:
+
+- **Hours** are working hours. A step with 8 hours that opens two hours before closing time is due six working hours into the next working day.
+- **Whole days** are working days. A step with 1 day that opens on Wednesday at 15:00 is due at 15:00 on the next working day, or at closing time if that day ends earlier.
+- A step that opens at night or on a day off starts counting at the next opening time.
+- A change to the calendar holds for steps that open after it. Deadlines that are already set stay as they are, and so does a deadline with a fixed date.
+
+Hours must start and end on the same day, and a break in the day can't be entered. The colours that warn before a deadline, the times on the **Performance** page and **Arriving this week** use the same calendar.
+
 ## Export the workspace {#export-workspace}
 
 A workspace administrator can download a copy of the workspace, also while it is read-only.
