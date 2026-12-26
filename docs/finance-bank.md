@@ -9,7 +9,33 @@ description: See how much money there is, move it between your accounts, and pro
 
 # Bank and cash
 
-@@CASH@@
+**Finance → Treasury → Cash and banks** shows every bank account and cash box with its balance, the cheques in hand and in collection, and what falls due next. **Against the bank** says how each account stands: whether it agrees, and how many lines of the bank are still open.
+
+Select an account to see its movements. If you work in some branches only, you see the accounts but not what is in them, because an account belongs to the whole company.
+
+## Move money between your accounts {#transfer}
+
+You need **Post finance documents**.
+
+1. In **Cash and banks**, select **Transfer**.
+2. Choose the two accounts, the amount and the day it leaves.
+3. If it arrives on a later day, enter that day too. Until then the money is in transit, and two vouchers are posted.
+4. Post it.
+
+A transfer can be taken back with a reason. As with payments, Eduba only records it: you make the transfer at your bank.
+
+## Set off what both sides owe {#set-off}
+
+If a party is both your customer and your supplier, you can settle one debt with the other instead of paying both.
+
+1. Open the supplier, or the party in **Receivables** or **Payables**, and select **Set-off**.
+2. Eduba fills in what can be set off, oldest first. Change the amounts if you agreed on something else. Both sides have to come to the same.
+3. Under **Agreed in**, enter the letter or the contract.
+4. Post it. One voucher is made, and what was set off is settled on both sides.
+
+Disputed bills, and parties whose payments are on hold, can't be set off. To undo it, open its voucher and select **Undo the set-off**.
+
+If a second person has to post vouchers in your company, or vouchers need an approval, enter a transfer or a set-off as a [voucher](./finance-vouchers.md) instead.
 
 ## Import a bank statement {#statement}
 
