@@ -50,9 +50,9 @@ To collect several items of the same kind, such as the parts of a request, add *
 
 A branch can test how many rows were added, for example `count(request__parts) > 3`. In the condition builder, choose the entry that ends in "(number of rows)". A branch cannot read a single cell.
 
-## Raise a change request while work continues
+## Raise a change request while work continues {#change-request}
 
-Publish the change request as its own workflow and add it under **Linked tasks** in the main workflow. People can then start it from a running task at any moment, and the two are linked. The main task is not paused. Where it must wait, add an **Await linked tasks** step.
+Publish the change request as its own workflow and add it under **Linked tasks** in the main workflow. People can then start it from a running task at any moment, and the two are linked. The main task is not paused unless the person who starts the change request chooses [**Pause this task until the new one is done**](./task-detail.md#pause-for-change-request). Where it must always wait, add an **Await linked tasks** step.
 
 ## Ask for a file or set a time limit
 
@@ -63,7 +63,7 @@ Older steps may still have **Require a file** or a fixed date under **Due by (SL
 - **Require a file**: if the step has no form and no text, number or yes/no fields of its own, press **Replace with a file field**. The designer creates the form and links it. Otherwise, or if the step asks for the file on some decisions only, follow the note under the setting.
 - **Due by (SLA)**: clear the date and use **Time allowed (hours)** or the task's due date.
 
-## See how a workflow performs
+## See how a workflow performs {#performance}
 
 In Pro view, open **Performance** from the menu. For one workflow, or one run of it, the page shows:
 
