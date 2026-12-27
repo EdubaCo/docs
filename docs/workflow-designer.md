@@ -10,7 +10,7 @@ sourceFiles:
   - packages/workflow-modeler/src/react/AssigneeField.tsx
   - packages/workflow-modeler/src/react/WaitTimerConfig.tsx
   - packages/workflow-modeler/src/react/PropertiesPanel.tsx
-sourceHash: 26388cede9de8eeb89321ab0d88f5e8a2610ac26fabbaa5d4b71126f9ba5c18a
+sourceHash: 0a6998c5c982be00dede3244ac38e9abe2e169bab765cdfde0e216fbb7078988
 ---
 
 # Workflow designer
@@ -58,11 +58,42 @@ Add **Check input revisions** before a step that releases work. It checks whethe
 
 In a task's workflow it checks that task. In a project's workflow it checks every task of the project. It only sees inputs that were handed off to a task, and it changes nothing itself: use [Apply customer revision](./projects.md) to bring the work up to date. That restarts the task's workflow, and the status stays `superseded` until then. In a long workflow, send `superseded` work to a decision step instead, so that a responsible person can also accept it with a note.
 
-## Ask for a list of rows in a form
+## Ask for a list of rows in a form {#form-rows}
 
 To collect several items of the same kind, such as the parts of a request, add **Repeating rows** to the form and drop the columns into it. A list takes 1 to 8 columns: text, number, date, checkbox, or a select with options you write yourself. The person presses **Add a row** for each item, up to 50 rows, and a finished step shows the answer as a table. Turn on **Required** to ask for at least one row.
 
 A branch can test how many rows were added, for example `count(request__parts) > 3`. In the condition builder, choose the entry that ends in "(number of rows)". A branch cannot read a single cell.
+
+## Repeat a step for each row or person {#repeat}
+
+When the number of parts or people changes from order to order, draw the step once and repeat it. Select a **Task**, **Decision** or **Review** step, or a subflow, and choose under **Repeat**:
+
+- **For each row of a list**: one copy for each row that was filled in. The list comes from a form earlier in the workflow, see [Ask for a list of rows in a form](#form-rows). **Name of each copy** chooses the column that is shown after the step name, as in "Inspect the part: Housing". Whoever holds a copy sees its row above the form.
+- **For each person**: one copy for each person you add. For a role or a group, everyone in it at that moment gets a copy, and only they can do it.
+
+All copies open at once, and work goes on when the last one is done. There can be 50 at most: with more, none opens and the step becomes a task that says why. An empty list is passed over. A row or a person added later gets no copy.
+
+To ask everyone for approval, choose **Outcome** under **Approval** and tick what counts as approved. A **Branch** after the step can then ask **All approved**. Turn on **Stop at the first rejection** to close the open copies as soon as someone rejects. The people who held them are told.
+
+A repeated subflow needs to know which row or person it is for. Press **Edit inputs** and set an input to **From the row**. A repeated step cannot have another repeated step in it, and work cannot be sent back into one.
+
+## Use the same fields in several forms
+
+When several forms ask for the same fields, such as a supplier's details, keep them once as a **reusable group**.
+
+To make one, open **Forms**, choose **Reusable groups**, and press **New group**. You can also start from a form: select a group in it and press **Save as reusable group**. If the group cannot be reused as it is, the message names the field and the reason. For example, a field of the group cannot depend on a field outside it.
+
+To use one, open a form and choose the **Reusable groups** tab beside **Fields**. Drag the group into the form, or press it. Only published groups are listed.
+
+Inside the form, the group's fields are locked. You can change the group's title, place, width, condition, and the keys of its fields. If you use a group twice in one form, the keys of the second copy get a number, such as `phone_2`.
+
+To change the fields themselves, open the group, edit it, and publish it. This does not change the forms that already have it: each form keeps the version it was given. The publish window lists those forms.
+
+When a newer version is out, the group says so inside each form. Open the form, select the group, check what would be added, changed and removed, and press **Update**. The form keeps the keys its fields have. Then publish the form. An archived group offers no updates, and the forms keep its fields.
+
+To give one form fields of its own, select the group and press **Unlink from the reusable group**.
+
+A page of a form can hold a reusable group, but a reusable group has no pages of its own.
 
 ## Split a long form into pages {#form-pages}
 
@@ -97,6 +128,14 @@ Older steps may still have **Require a file** or a fixed date under **Due by (SL
 
 - **Require a file**: if the step has no form and no text, number or yes/no fields of its own, press **Replace with a file field**. The designer creates the form and links it. Otherwise, or if the step asks for the file on some decisions only, follow the note under the setting.
 - **Due by (SLA)**: clear the date and use **Time allowed (hours)** or the task's due date.
+
+## Test a workflow {#tests}
+
+In **Try it**, go through the workflow once, step by step. Then type a name and press **Save as a test**. The test keeps the answers you gave and the steps that followed.
+
+After you change the workflow, press **Run tests**. A test that goes another way names the step where it happened, and says so when a step, a field or an answer is no longer there. The tests run again when you publish. A failed test is a warning: you can still publish.
+
+Tests start no task and send nothing. They are saved in the workflow, so a copy or a pack made from it has them too. Use made-up answers, not the data of a real customer.
 
 ## See how a workflow performs {#performance}
 
