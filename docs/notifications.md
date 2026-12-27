@@ -30,6 +30,7 @@ your phone or computer, according to your preferences.
 | --- | --- |
 | **Task assigned** | A task or workflow step is assigned to you or one of your roles or groups. |
 | **Task due soon / Task is late** | A step you hold is close to its deadline, or has passed it. You get each once per deadline, and neither while the work is paused. |
+| **The due date of your task changed** | Someone changed the due date of a task in which you hold an open step. |
 | **Review requested** | A step requests your review or decision. |
 | **Workflow completed / failed** | A workflow run you participate in finishes or fails. |
 | **Work was paused / goes on** | Someone paused or resumed work in which you hold an open step, or it went on after a linked task ended. See [Pausing the work](./task-detail.md#pause). |

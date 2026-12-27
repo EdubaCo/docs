@@ -61,6 +61,11 @@ If you may edit the task, the task's details also hold its **Progress weight
 project's progress; without one, the time allowed for its steps counts. The plan
 starts on the planned start, or when the work started if you set none.
 
+The details also show the **Task due date**. If you may edit the task, select
+**Change**, pick the new date and give a reason. The people who hold its open
+steps are told, and the change stays in the task's history. You cannot change the
+date of a finished or cancelled task.
+
 ## The decision record and the discussion
 
 Two kinds of text sit on a task, and they behave differently.
