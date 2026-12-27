@@ -60,6 +60,8 @@ Eduba sets one cookie: `session_id`, which keeps you signed in. Scripts on the p
 
 We set no advertising or tracking cookies. Some conveniences are kept in your browser's local storage instead: your language and theme, recently used workspaces, recent searches, and your answer to the usage-analytics question.
 
+On a phone or tablet, or where Eduba is installed, your browser also keeps your open steps, your unsent answers and the photos you add to them, for up to 7 days or until you sign out, so that you can work without a connection. Your workspace can turn this off.
+
 ## Usage analytics (opt-in)
 
 On Eduba's own service we ask signed-in users whether we may collect usage analytics. Nothing is collected until you say yes. If your browser sends Do Not Track or Global Privacy Control, we treat that as a no and do not ask.
