@@ -10,7 +10,7 @@ sourceFiles:
   - packages/workflow-modeler/src/react/AssigneeField.tsx
   - packages/workflow-modeler/src/react/WaitTimerConfig.tsx
   - packages/workflow-modeler/src/react/PropertiesPanel.tsx
-sourceHash: 26388cede9de8eeb89321ab0d88f5e8a2610ac26fabbaa5d4b71126f9ba5c18a
+sourceHash: 0a6998c5c982be00dede3244ac38e9abe2e169bab765cdfde0e216fbb7078988
 ---
 
 # Workflow designer
@@ -76,6 +76,24 @@ All copies open at once, and work goes on when the last one is done. There can b
 To ask everyone for approval, choose **Outcome** under **Approval** and tick what counts as approved. A **Branch** after the step can then ask **All approved**. Turn on **Stop at the first rejection** to close the open copies as soon as someone rejects. The people who held them are told.
 
 A repeated subflow needs to know which row or person it is for. Press **Edit inputs** and set an input to **From the row**. A repeated step cannot have another repeated step in it, and work cannot be sent back into one.
+
+## Use the same fields in several forms
+
+When several forms ask for the same fields, such as a supplier's details, keep them once as a **reusable group**.
+
+To make one, open **Forms**, choose **Reusable groups**, and press **New group**. You can also start from a form: select a group in it and press **Save as reusable group**. If the group cannot be reused as it is, the message names the field and the reason. For example, a field of the group cannot depend on a field outside it.
+
+To use one, open a form and choose the **Reusable groups** tab beside **Fields**. Drag the group into the form, or press it. Only published groups are listed.
+
+Inside the form, the group's fields are locked. You can change the group's title, place, width, condition, and the keys of its fields. If you use a group twice in one form, the keys of the second copy get a number, such as `phone_2`.
+
+To change the fields themselves, open the group, edit it, and publish it. This does not change the forms that already have it: each form keeps the version it was given. The publish window lists those forms.
+
+When a newer version is out, the group says so inside each form. Open the form, select the group, check what would be added, changed and removed, and press **Update**. The form keeps the keys its fields have. Then publish the form. An archived group offers no updates, and the forms keep its fields.
+
+To give one form fields of its own, select the group and press **Unlink from the reusable group**.
+
+A page of a form can hold a reusable group, but a reusable group has no pages of its own.
 
 ## Split a long form into pages {#form-pages}
 
