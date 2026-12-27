@@ -34,6 +34,11 @@ behave:
   requirement is on, members cannot turn off their second step. It can take a few
   minutes to reach everyone. Platform-admin sign-in always requires TOTP MFA; see
   [App admin](./app-admin.md).
+- **Personal data** — **People can download their own** lets each person
+  download a copy of their own profile, settings, sign-ins, assistant chats, and
+  reports to Eduba. It is on by default. Task answers, comments, and files are
+  never in it. Each download is recorded in both logs below. See
+  [Download your data](./settings.md#download-your-data).
 
 ## Single sign-on (SSO)
 

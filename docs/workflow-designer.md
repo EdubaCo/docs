@@ -10,7 +10,7 @@ sourceFiles:
   - packages/workflow-modeler/src/react/AssigneeField.tsx
   - packages/workflow-modeler/src/react/WaitTimerConfig.tsx
   - packages/workflow-modeler/src/react/PropertiesPanel.tsx
-sourceHash: b7a4409c5c53a1a42ac18ee703a52fa753c9e84f74f1963c9f193c9a0b383a6f
+sourceHash: 26388cede9de8eeb89321ab0d88f5e8a2610ac26fabbaa5d4b71126f9ba5c18a
 ---
 
 # Workflow designer
@@ -28,9 +28,23 @@ If this is your first design, follow [Your first workflow](./workflow-first.md).
 5. **Validate** and resolve the reported errors. Check that every path reaches an End and that each human step has an assignee.
 6. **Publish**. Create a task from the published workflow in **My Work** and follow its steps. A running task keeps the revision with which it started when you later publish another revision.
 
+## Work on the canvas
+
+On a wide screen, the **Blocks** panel stands open beside the canvas. Press the pin to close it to a strip of icons; the designer remembers your choice on this device.
+
+- **Find the right block**: point at the **i** beside a block, or tap it. It says what the block does and how it differs from similar ones.
+- **Name a step**: place a step and type its name. Enter saves it, and Escape keeps the name it came with. Double-click a step to rename it later. Its names in English and Persian are in the step's panel, under **Advanced**.
+- **Choose who does it**: press the person or role shown on the step.
+- **Add and connect**: select a step to see its tools. You can add the next step, connect it to another step, or delete it. **More** adds a branch, parallel paths, a wait, an end or a note, and changes a **Branch** into a **Parallel** or back.
+- **Weigh a step**: progress counts a step by the hours it is allowed. If its real share is different, type it under **Advanced** in **Progress weight (hours)**. It applies to tasks started from the version you publish next.
+
+**Undo** takes back one change at a time. A published version cannot be changed. On a phone you can view the workflow, but not edit it.
+
 ## Blocks you will use first
 
 **Start** and **End** bound the path. **Decision** asks a person to choose an outcome; **Branch** routes using that outcome. **Parallel** and **Join** split and reunite work. **Assign team** fills a task's Responsible and Reviewer slots. **Notification** sends an alert, **Wait** pauses for a configured duration, and a **Subflow** reuses a published set of steps. AI advisory blocks can prepare information for a person to review.
+
+You can draw the path before a subflow exists. In the blocks panel, under **Subflows**, add an **Empty subflow**, then name and connect it like any step. Select it when you are ready, and use **Choose a subflow** or **Create a new one**. A new one opens as a draft, and becomes usable once you publish it. The step keeps its name, place and connections, and one **Undo** takes the link back. You can save a draft with an empty subflow in it, but you cannot publish it.
 
 For a reusable sequence, see the [Subflow library](./subflow-library.md). To start work from a published definition, see [Creating work](./creating-work.md).
 
@@ -66,20 +80,43 @@ When a newer version is out, the group says so inside each form. Open the form, 
 
 To give one form fields of its own, select the group and press **Unlink from the reusable group**.
 
-## Raise a change request while work continues
+A page of a form can hold a reusable group, but a reusable group has no pages of its own.
 
-Publish the change request as its own workflow and add it under **Linked tasks** in the main workflow. People can then start it from a running task at any moment, and the two are linked. The main task is not paused. Where it must wait, add an **Await linked tasks** step.
+## Split a long form into pages {#form-pages}
+
+Press **Add page** under the form. What the form has becomes page 1, and page 2 is empty. Give each page a title, in both languages if you use both, and drag fields from one page to another. The row of titles above the form takes you to a page.
+
+Select a page to change it on the right:
+
+- **Condition**: with **Show if**, the page appears only when an earlier answer asks for it. The answers on a hidden page are not sent.
+- **Order**: **Move up** and **Move down**.
+
+**Delete** removes a page with its fields. When only one page is left, its fields go back to the form. **Undo** takes back either.
+
+A form can have 2 to 20 pages. You can publish it once every page has a title and at least one field or text. **Preview** shows the pages one at a time, as people see them. [A form with several pages](./task-detail.md#form-pages) says how it is filled in.
+
+## Raise a change request while work continues {#change-request}
+
+Publish the change request as its own workflow and add it under **Linked tasks** in the main workflow. People can then start it from a running task at any moment, and the two are linked. The main task is not paused unless the person who starts the change request chooses [**Pause this task until the new one is done**](./task-detail.md#pause-for-change-request). Where it must always wait, add an **Await linked tasks** step.
+
+## Ask for a signature
+
+Turn on **Ask for a signature** on a step that a person completes, for example a release or a hold point. The person draws a signature each time before the step can be finished, on a phone or a computer. On a step with decisions, **Only for these decisions** limits it to some of them, for example only to *approve*. A step that asks for one cannot be approved from a list.
+
+**Allow signing without drawing** is on. Turn it off only where a drawing is truly needed, because a person who cannot draw then has to hand the step over to somebody else.
+
+It is a mark drawn by hand, beside the name of the signed-in person and the time. It is not a certified electronic signature. If a contract or a regulation asks for one, use a signing service for that document. [Signing a step](./task-detail.md#sign) says who sees it.
 
 ## Ask for a file or set a time limit
 
-To make a person attach a file, link a form to the step and add a required file field to it. To limit how long a step may take, set **Time allowed (hours)**.
+To make a person attach a file, link a form to the step and add a required file field to it. To limit how long a step may take, set **Time allowed (hours)**. If your workspace has a [working calendar](./settings.md#working-calendar), only working time counts, and each 24 hours are one working day. **Try it** shows when the deadline of each step would fall if the workflow started now.
 
 Older steps may still have **Require a file** or a fixed date under **Due by (SLA)**. Both are marked **Deprecated setting**. Published workflows keep working with them, but you must clear them before you publish a new revision:
 
 - **Require a file**: if the step has no form and no text, number or yes/no fields of its own, press **Replace with a file field**. The designer creates the form and links it. Otherwise, or if the step asks for the file on some decisions only, follow the note under the setting.
 - **Due by (SLA)**: clear the date and use **Time allowed (hours)** or the task's due date.
 
-## See how a workflow performs
+## See how a workflow performs {#performance}
 
 In Pro view, open **Performance** from the menu. For one workflow, or one run of it, the page shows:
 
@@ -87,6 +124,8 @@ In Pro view, open **Performance** from the menu. For one workflow, or one run of
 - how many times a step ran again because the work came back
 - steps that passed their deadline
 - the open steps and who holds each
+
+With a [working calendar](./settings.md#working-calendar), these times count working time only, and a day is one working day. How long an open step has been open is always the full time.
 
 You see your own steps and, if you head a unit, those of the people who report to you. A tenant administrator sees everyone's. A run you may open in full is shown in full.
 
@@ -99,6 +138,32 @@ A late step stays with its own assignee, who gets a reminder. To hand it over in
 - The due time does not change, so the step still shows as late.
 
 This applies to task, decision and review steps, and takes effect in tasks started after you publish.
+
+## Export and import workflows as a file {#export-and-import}
+
+You can take workflows to another workspace, or keep a copy, as a file. You need **designWorkflow** to export and to import.
+
+### Export
+
+1. In the workflow list, select **Export** in a workflow's menu, or above the list to pick several.
+2. Tick the workflows that belong in the file. What they use comes along: the subflows they call, their forms, and their roles. **Comes along** lists it.
+3. Check **Left out**. A file never names a person, a group, a project, a document or a customer, so a step that points to one loses that setting. **Look at these before you share it** lists texts with a member's name or an address in them; those stay as they are.
+4. Select **Download**.
+
+The file holds the published version of each workflow, or the draft if it was never published. If you see **These stop the export**, a step holds something that a file cannot carry, such as a password or a formula. Change that step, publish, and export again.
+
+If you may manage people, **With their permissions** adds what each role is allowed to do. It is off unless you export from the Roles page.
+
+### Import
+
+1. In the workflow list, select **Import** and choose the file. If the marketplace opens first, choose to upload a file.
+2. Each item is one row. Choose what happens to it: create it, keep both, use the one you already have, or leave it out. An import never changes or deletes anything that is already in your workspace.
+3. For each role, choose one of your own roles, or create it. Only somebody who may manage people can create roles. A new role starts without permissions: tick the ones to give.
+4. Select **Import**. Everything arrives as a draft. Publish the items in the order that the result shows.
+
+A step that lost its assignee in the export needs a new one before you can publish the workflow.
+
+A file is not a pack. It is not signed, so the preview shows **Not certified**, and it gets no updates. Import only files from people you trust, and look at the workflows before you publish them. For packs, see [Pack management](./packs.md).
 
 ## Short glossary
 
