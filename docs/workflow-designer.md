@@ -10,7 +10,7 @@ sourceFiles:
   - packages/workflow-modeler/src/react/AssigneeField.tsx
   - packages/workflow-modeler/src/react/WaitTimerConfig.tsx
   - packages/workflow-modeler/src/react/PropertiesPanel.tsx
-sourceHash: 26388cede9de8eeb89321ab0d88f5e8a2610ac26fabbaa5d4b71126f9ba5c18a
+sourceHash: 0a6998c5c982be00dede3244ac38e9abe2e169bab765cdfde0e216fbb7078988
 ---
 
 # Workflow designer
