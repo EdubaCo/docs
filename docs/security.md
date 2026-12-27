@@ -39,6 +39,14 @@ behave:
   reports to Eduba. It is on by default. Task answers, comments, and files are
   never in it. Each download is recorded in both logs below. See
   [Download your data](./settings.md#download-your-data).
+- **Phones** — **People can answer steps offline** lets a phone, a tablet or an
+  installed Eduba keep a person's open steps for up to 7 days, so that they can
+  answer without a connection. Drawings and other files are never kept, but photos
+  a person adds are, until they are sent. What is kept is not encrypted by Eduba.
+  It is on by default. When you turn it off, devices delete the kept steps the next
+  time they connect, and answers still waiting are not sent. Signing a person out
+  from here cannot reach a phone that is offline. See
+  [Working without a connection](./task-detail.md#offline).
 
 ## Single sign-on (SSO)
 
