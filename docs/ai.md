@@ -76,7 +76,7 @@ The step **Read a document** finds values in a PDF that somebody uploads in a fo
 4. After it, add a decision on **answered**. Send the work to a person when the file could not be read.
 5. Let a person check the values before the workflow uses them.
 
-Each value must stand in the document. Eduba looks up the line that AI took it from, and leaves the value empty when the line is not there or shows something else. Persian dates and digits are understood.
+Each value must stand in the document. Eduba looks up the line that AI took it from, and leaves the value empty when the line is not there or shows something else. For **Yes or no** and **One of a list** it can only check that the line is there, so look at those with more care. Persian dates and digits are understood.
 
 **What it cannot read:** a scan or a photo, a file with a password, a file over 20 MB or 50 pages, and the list of items in an order. When a form asks for a file that AI will read, the field says so and names the address its text goes to.
 
