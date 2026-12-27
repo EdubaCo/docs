@@ -20,6 +20,14 @@ An authorized workspace administrator opens **Settings → AI assistant**, enabl
 - **Eduba AI** needs no setup. It uses [AI credit](#ai-credit). If it cannot be selected, the platform operator has not set it up; see [App admin](./app-admin.md#ai-and-credit).
 - **Your own provider and key** uses a model you select and the settings that model needs. An Ollama configuration (your own model server) requires its base URL. Saved API keys are not shown again; leave a saved key field blank to keep it. You pay the provider directly, and Eduba does not measure or limit this use.
 
+### Where your text goes {#where-text-goes}
+
+A hosted model runs outside Eduba, so the text it works on leaves the server. Eduba names the address in each place that can send something: on an AI step in the designer, in the publish dialog with the list of those steps, and on a mailbox that AI sorts. The address follows the workspace's current model, so it changes when an administrator changes the model.
+
+The first time AI is used in a workspace, a notice names the address. It is shown until somebody chooses **Understood**, and again after the model moves to another address. A model on your own private network shows no address and no notice.
+
+To make sure that Eduba AI never serves the workspace, choose **Your own provider and key** and switch on **Never use Eduba AI**. If your model is then removed, AI stops.
+
 ### Your own endpoint {#own-endpoint}
 
 Some servers reach AI providers through a proxy. There, a custom endpoint needs a platform admin's approval before you can save it. In **Settings → AI**, under **Your own endpoint**, enter its host, say why you need it and choose **Ask for approval**. The endpoint must use HTTPS on port 443. The platform admin approves or rejects the request in the back office, under **AI endpoints**, and can withdraw an approval later.
