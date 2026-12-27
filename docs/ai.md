@@ -66,6 +66,20 @@ AI does not choose the way. To use an answer in a decision, show it to a person 
 
 The run's record shows how many tokens the step used, and what it cost with Eduba AI.
 
+## Read a purchase order or another PDF {#read-document}
+
+The step **Read a document** finds values in a PDF that somebody uploads in a form, such as the number, the date and the total of a purchase order.
+
+1. Give an earlier step a form with a file field. Limit it to one PDF.
+2. Add **Read a document** after it and choose that field under **File to read**.
+3. Press **Fields of a purchase order**, or add your own fields. Each has a name and a type.
+4. After it, add a decision on **answered**. Send the work to a person when the file could not be read.
+5. Let a person check the values before the workflow uses them.
+
+Each value must stand in the document. Eduba looks up the line that AI took it from, and leaves the value empty when the line is not there or shows something else. Persian dates and digits are understood.
+
+**What it cannot read:** a scan or a photo, a file with a password, a file over 20 MB or 50 pages, and the list of items in an order. When a form asks for a file that AI will read, the field says so and names the address its text goes to.
+
 ## Rira, the chat assistant {#rira}
 
 Rira is in the app when the plan includes the chat assistant and AI is set up. Open it with the button beside **Help** in the top bar, type your question or request and press Enter (Shift+Enter starts a new line). Rira works with your own permissions and uses the workspace's AI credit. Check what it tells you.
