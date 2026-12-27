@@ -10,7 +10,7 @@ description: Track real-time in-app alerts, review the notification feed, and ch
 # Notifications
 
 Eduba notifies you as work moves through your workspace — when a step lands in
-your inbox, an SLA deadline approaches, a run fails, a referenced standard
+your inbox, a deadline is near or has passed, a run fails, a referenced standard
 updates, or a customer revision resets a task. Notifications appear in real time
 in the top-bar bell and can also reach you by email or as push notifications on
 your phone or computer, according to your preferences.
@@ -29,7 +29,7 @@ your phone or computer, according to your preferences.
 | Event | When you receive it |
 | --- | --- |
 | **Task assigned** | A task or workflow step is assigned to you or one of your roles or groups. |
-| **SLA warning** | A step you hold is approaching its SLA deadline. |
+| **Task due soon / Task is late** | A step you hold is close to its deadline, or has passed it. You get each once per deadline, and neither while the work is paused. |
 | **Review requested** | A step requests your review or decision. |
 | **Workflow completed / failed** | A workflow run you participate in finishes or fails. |
 | **Work was paused / goes on** | Someone paused or resumed work in which you hold an open step, or it went on after a linked task ended. See [Pausing the work](./task-detail.md#pause). |
