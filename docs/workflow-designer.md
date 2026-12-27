@@ -58,11 +58,24 @@ Add **Check input revisions** before a step that releases work. It checks whethe
 
 In a task's workflow it checks that task. In a project's workflow it checks every task of the project. It only sees inputs that were handed off to a task, and it changes nothing itself: use [Apply customer revision](./projects.md) to bring the work up to date. That restarts the task's workflow, and the status stays `superseded` until then. In a long workflow, send `superseded` work to a decision step instead, so that a responsible person can also accept it with a note.
 
-## Ask for a list of rows in a form
+## Ask for a list of rows in a form {#form-rows}
 
 To collect several items of the same kind, such as the parts of a request, add **Repeating rows** to the form and drop the columns into it. A list takes 1 to 8 columns: text, number, date, checkbox, or a select with options you write yourself. The person presses **Add a row** for each item, up to 50 rows, and a finished step shows the answer as a table. Turn on **Required** to ask for at least one row.
 
 A branch can test how many rows were added, for example `count(request__parts) > 3`. In the condition builder, choose the entry that ends in "(number of rows)". A branch cannot read a single cell.
+
+## Repeat a step for each row or person {#repeat}
+
+When the number of parts or people changes from order to order, draw the step once and repeat it. Select a **Task**, **Decision** or **Review** step, or a subflow, and choose under **Repeat**:
+
+- **For each row of a list**: one copy for each row that was filled in. The list comes from a form earlier in the workflow, see [Ask for a list of rows in a form](#form-rows). **Name of each copy** chooses the column that is shown after the step name, as in "Inspect the part: Housing". Whoever holds a copy sees its row above the form.
+- **For each person**: one copy for each person you add. For a role or a group, everyone in it at that moment gets a copy, and only they can do it.
+
+All copies open at once, and work goes on when the last one is done. There can be 50 at most: with more, none opens and the step becomes a task that says why. An empty list is passed over. A row or a person added later gets no copy.
+
+To ask everyone for approval, choose **Outcome** under **Approval** and tick what counts as approved. A **Branch** after the step can then ask **All approved**. Turn on **Stop at the first rejection** to close the open copies as soon as someone rejects. The people who held them are told.
+
+A repeated subflow needs to know which row or person it is for. Press **Edit inputs** and set an input to **From the row**. A repeated step cannot have another repeated step in it, and work cannot be sent back into one.
 
 ## Split a long form into pages {#form-pages}
 
