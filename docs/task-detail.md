@@ -211,6 +211,9 @@ connected, so that your steps are on the device.
 - **What works:** up to 30 of your open steps, with their form, the earlier
   answers, your draft, a signature, and photos you add. Drawings and other files
   need a connection.
+- **Decisions on a task with files:** a step where you choose a result, such as
+  approve or reject, needs a connection when its task has files, so that you can
+  open them first. It is not on the device.
 - **On a weak signal:** when nothing loads, Eduba opens what is on the device after
   a few seconds and shows **Offline** at the top.
 - **What you see:** the step says **Waiting to be sent**, and so does the bar at
