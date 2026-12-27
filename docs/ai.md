@@ -53,6 +53,19 @@ You can ask for the unused part of purchased credit back: see [Refunds](./subscr
 
 Use **Explain this workflow** to request a plain-language explanation of the current diagram. Check generated content carefully: the assistant can misunderstand the process, and the designer's validation does not replace review of business rules and access. If the assistant is unavailable, check the plan, enablement, AI credit or provider configuration, and your access with an administrator.
 
+## Let AI answer in a workflow {#ai-answer}
+
+The step **AI answer** reads values from earlier steps and gives answers of the types you choose. For example, it finds the supplier and the total in the text of an order.
+
+1. Add the step after the step whose form collects the text.
+2. Write what AI should do, and choose the values it reads. It sees no others.
+3. List the answers. Each one is a text, a number, yes or no, a date, or one option of a list.
+4. Add a decision after the step on **answered**. When AI is off, out of credit, cannot be reached or gives an answer of the wrong type, the workflow takes the other way, where a person does the work.
+
+AI does not choose the way. To use an answer in a decision, show it to a person first: in the next form, let a text field start with an earlier answer and enter the answer's name in the workflow, such as `sort__supplier`. The decision then reads what the person confirmed.
+
+The run's record shows how many tokens the step used, and what it cost with Eduba AI.
+
 ## Rira, the chat assistant {#rira}
 
 Rira is in the app when the plan includes the chat assistant and AI is set up. Open it with the button beside **Help** in the top bar, type your question or request and press Enter (Shift+Enter starts a new line). Rira works with your own permissions and uses the workspace's AI credit. Check what it tells you.
