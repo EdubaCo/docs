@@ -20,6 +20,14 @@ An authorized workspace administrator opens **Settings → AI assistant**, enabl
 - **Eduba AI** needs no setup. It uses [AI credit](#ai-credit). If it cannot be selected, the platform operator has not set it up; see [App admin](./app-admin.md#ai-and-credit).
 - **Your own provider and key** uses a model you select and the settings that model needs. An Ollama configuration (your own model server) requires its base URL. Saved API keys are not shown again; leave a saved key field blank to keep it. You pay the provider directly, and Eduba does not measure or limit this use.
 
+### Where your text goes {#where-text-goes}
+
+A hosted model runs outside Eduba, so the text it works on leaves the server. Eduba names the address in each place that can send something: on an AI step in the designer, in the publish dialog with the list of those steps, and on a mailbox that AI sorts. The address follows the workspace's current model, so it changes when an administrator changes the model.
+
+The first time AI is used in a workspace, a notice names the address. It is shown until somebody chooses **Understood**, and again after the model moves to another address. A model on your own private network shows no address and no notice.
+
+To make sure that Eduba AI never serves the workspace, choose **Your own provider and key** and switch on **Never use Eduba AI**. If your model is then removed, AI stops.
+
 ### Your own endpoint {#own-endpoint}
 
 Some servers reach AI providers through a proxy. There, a custom endpoint needs a platform admin's approval before you can save it. In **Settings → AI**, under **Your own endpoint**, enter its host, say why you need it and choose **Ask for approval**. The endpoint must use HTTPS on port 443. The platform admin approves or rejects the request in the back office, under **AI endpoints**, and can withdraw an approval later.
@@ -44,6 +52,19 @@ You can ask for the unused part of purchased credit back: see [Refunds](./subscr
 4. Accept the draft when it is suitable. Validate and publish it through the normal workflow controls; accepting does not publish it.
 
 Use **Explain this workflow** to request a plain-language explanation of the current diagram. Check generated content carefully: the assistant can misunderstand the process, and the designer's validation does not replace review of business rules and access. If the assistant is unavailable, check the plan, enablement, AI credit or provider configuration, and your access with an administrator.
+
+## Let AI answer in a workflow {#ai-answer}
+
+The step **AI answer** reads values from earlier steps and gives answers of the types you choose. For example, it finds the supplier and the total in the text of an order.
+
+1. Add the step after the step whose form collects the text.
+2. Write what AI should do, and choose the values it reads. It sees no others.
+3. List the answers. Each one is a text, a number, yes or no, a date, or one option of a list.
+4. Add a decision after the step on **answered**. When AI is off, out of credit, cannot be reached or gives an answer of the wrong type, the workflow takes the other way, where a person does the work.
+
+AI does not choose the way. To use an answer in a decision, show it to a person first: in the next form, let a text field start with an earlier answer and enter the answer's name in the workflow, such as `sort__supplier`. The decision then reads what the person confirmed.
+
+The run's record shows how many tokens the step used, and what it cost with Eduba AI.
 
 ## Rira, the chat assistant {#rira}
 
