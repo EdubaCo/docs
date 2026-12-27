@@ -60,7 +60,7 @@ In a task's workflow it checks that task. In a project's workflow it checks ever
 
 ## Ask for a list of rows in a form {#form-rows}
 
-To collect several items of the same kind, such as the parts of a request, add **Repeating rows** to the form and drop the columns into it. A list takes 1 to 8 columns: text, number, date, checkbox, or a select with options you write yourself. The person presses **Add a row** for each item, up to 50 rows, and a finished step shows the answer as a table. Turn on **Required** to ask for at least one row.
+To collect several items of the same kind, such as the parts of a request, add **Repeating rows** to the form and drop the columns into it. A list takes 1 to 8 columns: text, number, date, checkbox, a select with options you write yourself, or a person. The person presses **Add a row** for each item, up to 50 rows, and a finished step shows the answer as a table. Turn on **Required** to ask for at least one row.
 
 A branch can test how many rows were added, for example `count(request__parts) > 3`. In the condition builder, choose the entry that ends in "(number of rows)". A branch cannot read a single cell.
 
@@ -72,6 +72,8 @@ When the number of parts or people changes from order to order, draw the step on
 - **For each person**: one copy for each person you add. For a role or a group, everyone in it at that moment gets a copy, and only they can do it.
 
 All copies open at once, and work goes on when the last one is done. There can be 50 at most: with more, none opens and the step becomes a task that says why. An empty list is passed over. A row or a person added later gets no copy.
+
+To give each row to somebody else, add a **Person** column to the list. Then choose that column as the step's assignee, under **From a field**. A row with no person opens a step that nobody holds: the task says so, and someone who manages people can name somebody.
 
 To ask everyone for approval, choose **Outcome** under **Approval** and tick what counts as approved. A **Branch** after the step can then ask **All approved**. Turn on **Stop at the first rejection** to close the open copies as soon as someone rejects. The people who held them are told.
 
