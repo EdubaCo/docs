@@ -19,7 +19,7 @@ What you paid from petty cash isn't a claim. It belongs in the [petty cash fund]
 2. For each expense, choose the kind and enter the day and the amount. For a hotel, also enter the number of nights.
 3. Add the receipt. Some kinds can't be sent without one.
 4. If an amount is over the limit of its kind, say why it cost more.
-5. Select **Send**.
+5. Select **Send for approval**.
 
 You can change a claim as long as it isn't sent. After that you can still take it back until somebody has decided on it.
 
