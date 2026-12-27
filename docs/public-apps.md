@@ -95,4 +95,4 @@ Codes and messages come from Eduba's address with the name of your company. To s
 ## Delete what you no longer need
 
 - **Delete answers** on **Share** deletes the answers and their files some months after a request ended. The number and the result stay.
-- **Erase** under **Visitors** deletes one person: the name, the address, the answers and the files they sent. This cannot be undone. You need the `manageUsers` permission.
+- **Erase** under **Visitors** deletes one person: the name, the address, the answers and the files they sent. This cannot be undone. You need the `manageUsers` permission. Answers that a workflow copied into linked tasks are deleted too. A task that is still open goes on without them, so a decision that depends on such an answer may need a person.
