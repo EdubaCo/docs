@@ -17,6 +17,7 @@ Select a human step to choose who will receive it in **My Work**.
 | Choice | Who receives the step |
 | --- | --- |
 | This task | The person currently named Responsible or Reviewer on the task. Fill that slot before the step opens. |
+| From the task | The person who created the task, that person's manager, or the project manager. The manager is the head of the creator's unit in the [org chart](./roles-org.md); if the creator heads the unit, or it has no head, the head of the unit above. A step that is already open stays with the same manager when the org chart changes. |
 | Role | Current holders of the role throughout the workspace. A role is not restricted to the project's team. |
 | User | One selected person. |
 | Group | Members of the selected group. |

@@ -10,6 +10,68 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.22.0 {#v0-22-0}
+
+*26 December 2026.*
+
+### New
+
+- **Apps.** A new menu entry with forms for routine requests, such as leave or a business trip. Each request gets a number, and its sender sees who has it and since when.
+
+  ![The Apps page](/img/release-notes/0.22.0/apps-en.png)
+- **Leave and Business trip come ready made.** An administrator adds one, then chooses who may use it and who approves.
+- **Make your own app** in three steps, from a form, with no approval, one or two approvals, or a workflow you already have.
+
+  ![Making a new app](/img/release-notes/0.22.0/new-app-en.png)
+- **Following requests.** My Work shows the app of a request and can filter and group by it. The owner of an app sees all its requests in a table and can download it as CSV. A request cannot carry a file yet.
+
+  ![A request and where it is](/img/release-notes/0.22.0/request-en.png)
+- **Nobody decides on their own request.** If no one else can, an administrator names somebody.
+- **Help text on a field.** A form author can explain a field. People open the explanation with the "?" beside its label.
+
+  ![A field with its help text in the form editor](/img/release-notes/0.22.0/help-text-en.png)
+- **Read-only fields.** A field with a starting value or a prefill can be read-only. The server fills in the value itself.
+
+  ![A read-only field in the form editor](/img/release-notes/0.22.0/read-only-en.png)
+- **Show a field, or require it, only when it applies.** Choose **Show if** or **Required only when** and set the condition.
+
+  ![The form editor with a condition on a field](/img/release-notes/0.22.0/show-when-en.png)
+- **Compare two fields, and write your own error message.** A number or a date can be checked against another one, such as an end date after a start date.
+
+  ![A field compared with another field in the form editor](/img/release-notes/0.22.0/compare-en.png)
+- **National ID, company ID, postal code and Sheba number fields.** Each is checked when it is entered, and Persian digits are accepted.
+
+  ![The field formats in the form editor](/img/release-notes/0.22.0/formats-en.png)
+- **A working calendar.** Set your working days, hours and holidays, and time allowed for a step is counted on them. Without a calendar, deadlines stay as they are.
+
+  ![The working calendar settings](/img/release-notes/0.22.0/calendar-en.png)
+- **Pause a run.** Pause the work and go on later with the time that was left.
+
+  ![The menu that pauses a run](/img/release-notes/0.22.0/pause-en.png)
+- **Drawn signature.** A step can ask the person to sign.
+
+  ![Asking for a signature on a step in the designer](/img/release-notes/0.22.0/signature-en.png)
+- **Arriving this week.** Team work shows unit heads how many steps will reach their team on each of the next five working days.
+
+  ![Team work](/img/release-notes/0.22.0/arriving-en.png)
+- **Download your data.** Each person can download a copy of their own profile, settings, sign-ins, assistant chats and reports to Eduba.
+
+  ![Privacy settings](/img/release-notes/0.22.0/mydata-en.png)
+- **Packs bring their own subflows**, so another workspace can install them.
+
+### Changed
+
+- **Home uses the full width** of a wide screen.
+- **A task without files** shows its record and details in the main area instead of an empty space.
+- **Greetings follow the time of day**, around the clock.
+- **Logos in the side rail** no longer sit on a white tile.
+- The help menu entry is now **Articles**.
+
+### Fixed
+
+- A field that starts with "An earlier answer" stayed empty on a live task. It is now filled in.
+- A busy or slow workspace no longer delays the automatic steps, inbox and run history of other workspaces.
+
 ## 0.21.0 {#v0-21-0}
 
 *26 December 2026.*
