@@ -15,7 +15,7 @@ A subflow is a reusable workflow fragment. Use the library to browse certified, 
 
 1. Open **Subflows** and select **New subflow**. Enter a name and create it to open the draft editor.
 2. Add and connect the steps on the canvas. Subflows cannot contain another subflow.
-3. In **Interface**, declare any input and output ports, their types, and cardinality. Connect each input to a consuming step and each output to the step that produces it.
+3. In **Interface**, declare any inputs and outputs, their types, and cardinality. For each one, choose the step and the field it goes to or comes from. If only one field goes by its name, a button offers that field. The step's own setting changes with it, so the step uses the input you connected. A warning marks an input or output that no step uses or gives yet, and one whose step or field is no longer in the diagram.
 4. Save and validate the draft. Resolve reported configuration, connection, and interface errors, then publish it.
 
 A published revision is read-only. Select **Edit** to start a new draft; publishing validates it again. Deprecating a subflow hides it from the designer palette while retaining its history.

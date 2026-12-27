@@ -58,6 +58,18 @@ If no VAT rate covers the date, the bill can't be posted. Add the rate in **Fina
 
 **Finance → Purchases → Payables** shows it by supplier and by how late it is. Choose an earlier day under **At** to see how it stood then. Select a supplier to see the open bills, to **Pay**, or to open the [statement of account](./finance-sales.md#statement).
 
+## Compare a supplier's statement {#statement}
+
+When a supplier sends their statement of account, compare it with your books. Most differences are a bill that never arrived.
+
+1. On the supplier's page, select **Compare their statement** and choose the file, Excel or CSV.
+2. Check which column holds what, and select **Compare**.
+3. Go through **Different**. Each line says what is wrong and offers what to do, for example **Enter the bill** or **Open our bill**.
+
+The bar at the bottom leads from your balance to theirs, reason by reason. If nothing agrees, debit and credit may stand the other way round in the file: switch on **Swap debit and credit**.
+
+With **Excel** you get the differences as a file to send to the supplier. Eduba doesn't store the comparison.
+
 ## Related
 
 - [Receipts and payments](./finance-payments.md)
