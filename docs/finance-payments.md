@@ -25,7 +25,7 @@ Eduba records a payment. It never moves money: you make the transfer at your ban
 
 What is not matched stays **on account**, as an advance.
 
-A cheque can't be recorded here yet. Enter it as a [voucher](./finance-vouchers.md).
+To receive or write a cheque, choose **Cheque** as the way. See [Cheques](./finance-cheques.md). To pay many suppliers at once, use a [payment run](./finance-payment-runs.md).
 
 ## The second person {#second-person}
 
@@ -47,6 +47,9 @@ A payment that went through an approval can't be taken back by one person.
 
 ## Related
 
+- [Cheques](./finance-cheques.md)
+- [Payment runs](./finance-payment-runs.md)
+- [Bank and cash](./finance-bank.md)
 - [Suppliers and bills](./finance-purchases.md)
 - [Invoices and receivables](./finance-sales.md)
 - [Approvals and workflows](./finance-approvals.md)
