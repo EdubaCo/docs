@@ -91,7 +91,7 @@ The platform operator confirms each request. Until then nothing changes, and you
 
 ## Configure security
 
-With permission to manage security settings, open **Settings → Security**. Set the password rules and session lifetime, and decide whether members must use multi-factor authentication. Under **Personal data**, choose whether people can download their own data; it is on unless you turn it off. To use single sign-on, select the configured protocol, enter the identity-provider details, and save. A saved client secret is preserved when its field is left blank. Verify sign-in and the administrator password fallback before enforcing SSO for all members; otherwise an incorrect provider configuration can prevent ordinary password sign-in.
+With permission to manage security settings, open **Settings → Security**. Set the password rules and session lifetime, and decide whether members must use multi-factor authentication. Under **Personal data**, choose whether people can download their own data; it is on unless you turn it off. Under **Phones**, choose whether people can [answer steps offline](./task-detail.md#offline); this is on too. To use single sign-on, select the configured protocol, enter the identity-provider details, and save. A saved client secret is preserved when its field is left blank. Verify sign-in and the administrator password fallback before enforcing SSO for all members; otherwise an incorrect provider configuration can prevent ordinary password sign-in.
 
 Use **Audit logs** and **Security events** to filter and review recorded events or export the list as CSV. If a setting cannot be saved, check the highlighted fields and your permissions.
 
