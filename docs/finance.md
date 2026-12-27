@@ -9,7 +9,7 @@ description: Start finance, decide who may do what, and set up your company, its
 
 # Finance
 
-Finance keeps your company's books: bills, invoices, receipts and payments, the vouchers made from them, the chart of accounts and the reports.
+Finance keeps your company's books: bills, invoices, receipts and payments, cheques, bank statements, the vouchers made from them, the chart of accounts and the reports.
 
 :::note
 Finance is not generally available yet. It is switched on for each workspace separately. If **Finance** isn't in your menu, your workspace doesn't have it, or you don't have the permission to see it.
@@ -21,7 +21,7 @@ You can't run all of your accounting here yet. These parts are missing:
 
 - closing a year
 - the balance sheet, the income statement and other statements
-- cheques, bank statements and expense claims
+- expense claims and petty cash
 - the VAT return, tax withheld on payments, and sending invoices to the tax service
 - documents in another currency than the one of the books
 
