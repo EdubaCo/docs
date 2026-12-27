@@ -11,7 +11,7 @@ description: Paid something for the company yourself? Claim it, with a photo of 
 
 Under **Expenses** you claim what you paid for the company yourself, such as a hotel or a train ticket. You need the permission **Claim own expenses**. It shows you your own claims and nothing else of finance.
 
-What you paid from petty cash isn't a claim. It belongs in the [petty cash fund](/finance-petty-cash).
+What you paid from petty cash isn't a claim. It belongs in the [petty cash fund](./finance-petty-cash.md).
 
 ## Claim an expense {#claim}
 
@@ -43,7 +43,7 @@ Under **Paid to**, enter an account in your own name. Somebody in finance checks
 | **Paid** | The money is on its way to your account. |
 | **Sent back** | Something isn't right. Read the reason, change the claim and send it again. |
 
-Without a unit head, the claim goes to finance at once. If your company has set up an [approval route](/finance-approvals) for expense claims, that route decides instead. Nobody decides on their own claim.
+Without a unit head, the claim goes to finance at once. If your company has set up an [approval route](./finance-approvals.md) for expense claims, that route decides instead. Nobody decides on their own claim.
 
 ## Decide on a claim {#approve}
 
@@ -53,7 +53,7 @@ If something is missing, select **Send back** and say what. The claim goes back 
 
 ## Pay it {#pay}
 
-In the books, an approved claim is money that the company owes to the person. It appears in [payment runs](/finance-payment-runs) and can be paid like a bill. Finance finds the claims under **To be paid**.
+In the books, an approved claim is money that the company owes to the person. It appears in [payment runs](./finance-payment-runs.md) and can be paid like a bill. Finance finds the claims under **To be paid**.
 
 ## Kinds and limits {#kinds}
 

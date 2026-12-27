@@ -48,4 +48,4 @@ A customer gets at most one a day, on working days only. **Eduba leaves out anyb
 
 It also leaves out customers in dispute, those who promised a later day, and those you have excluded. The list shows the reason for each.
 
-Import your [bank statements](/finance-bank) regularly, so that nobody is reminded of an invoice they have paid.
+Import your [bank statements](./finance-bank.md) regularly, so that nobody is reminded of an invoice they have paid.

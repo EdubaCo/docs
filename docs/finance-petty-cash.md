@@ -23,7 +23,7 @@ You need **Manage accounts and finance rules**.
 
 ## Add receipts {#receipts}
 
-Select **Add a receipt** for each purchase. Enter the day, the amount and the kind, and add a photo. The receipts can't come to more than the fund holds. If you paid the rest yourself, that is an [expense claim](/finance-expenses).
+Select **Add a receipt** for each purchase. Enter the day, the amount and the kind, and add a photo. The receipts can't come to more than the fund holds. If you paid the rest yourself, that is an [expense claim](./finance-expenses.md).
 
 When little is left, Eduba reminds you to top up.
 
