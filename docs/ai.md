@@ -70,6 +70,8 @@ The run's record shows how many tokens the step used, and what it cost with Edub
 
 Rira is in the app when the plan includes the chat assistant and AI is set up. Open it with the button beside **Help** in the top bar, type your question or request and press Enter (Shift+Enter starts a new line). Rira works with your own permissions and uses the workspace's AI credit. Check what it tells you.
 
+Before first use, Rira shows what it can read and which AI provider it goes to, and asks you to confirm. An administrator confirms once for the workspace, in Rira or in **Settings → AI**; then each person confirms once. Until both have, Rira reads and sends nothing. Comments and reasons written on tasks, the audit log and finance records that show bank account numbers are left out. You are asked again only if the provider changes or Rira can read a new kind of data.
+
 Ask how to do something in Eduba and Rira looks it up in this guide, in your language or else in English, and puts a link to the page under its answer. It reads only the pages you may open. If it cannot search the guide, it says so.
 
 During a [lesson](./getting-started/your-first-task.md) Rira knows which lesson and step you are on. When it cannot help, **Send to support** opens the [feedback form](./help-and-support.md) with your question in it, where the form is switched on; you can change the question before you send it, and nothing else from the chat goes with it.
