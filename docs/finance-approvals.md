@@ -15,11 +15,13 @@ A voucher, a bill, an invoice or a payment can go through a workflow before it i
 
 ### 1. Get a workflow
 
-Draw one with the finance steps, as [Your own approval workflow](#own-workflow) shows, and publish it.
+The pack **Finance workflows** has five ready-made ones: **Voucher approval**, **Bill approval**, **Payment approval**, **Payment run approval** and **Expense claim approval**. In all of them the finance manager approves, and above their limit the finance director does too. For an expense claim the person's unit head is asked first. The finance manager can take that step too, as not everybody has a unit head. [Install the pack](./packs.md#import-and-activate) and choose who holds its two roles.
+
+To draw your own, see [Your own approval workflow](#own-workflow).
 
 ### 2. Set the limits {#limits}
 
-You need **Manage accounts and finance rules**. In **Settings → Limits and duties**, set for each role the amount its holders may approve. Under **Other limit than the role**, one person can have a limit of their own, which then counts instead.
+You need **Manage accounts and finance rules**. In **Settings → Limits and duties**, set for each role the amount its holders may approve. Under **Other limit than the role**, one person can have a limit of their own, which then counts instead. Each kind of document has its own limit: one for vouchers doesn't count for bills or payments.
 
 Someone without a limit may approve no amount alone: the workflow asks the second person every time.
 
