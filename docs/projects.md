@@ -28,7 +28,7 @@ To change or clear a project's customer, select the pencil, **Edit project**, on
 
 ## Follow project work
 
-On the project page, use **Tasks**, **Product runs**, **Documents**, and **History** to inspect related work. Filter the task list by priority, open a task for its details, and use the project description to record context. The activity history shows changes as tasks are created and progress. The documents tab shows project documents; see [Documents](./documents.md) for upload and sharing instructions.
+On the project page, use **Tasks**, **Product runs**, **Documents**, and **History** to inspect related work. Filter the task list by priority, open a task for its details, and use the project description to record context. **History** shows who did what and when: tasks created, paused, resumed, handed over or cancelled, changed due dates, and changes to the project's target date, status, unit and customer, with the old and the new value. The documents tab shows project documents; see [Documents](./documents.md) for upload and sharing instructions.
 
 You can pin or unpin a project from its card or project page. Pinning changes your navigation shortcut; it does not assign a task or change its workflow.
 

@@ -65,7 +65,7 @@ How deadlines are counted:
 - A step that opens at night or on a day off starts counting at the next opening time.
 - A change to the calendar holds for steps that open after it. Deadlines that are already set stay as they are, and so does a deadline with a fixed date.
 
-Hours must start and end on the same day, and a break in the day can't be entered. The colours that warn before a deadline, the times on the **Performance** page and **Arriving this week** use the same calendar.
+Hours must start and end on the same day, and a break in the day can't be entered. The colours that warn before a deadline, the times on the **Performance** page, **Arriving this week**, and a project's planned progress and delay use the same calendar.
 
 ## Export the workspace {#export-workspace}
 
