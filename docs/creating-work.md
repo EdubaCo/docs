@@ -9,7 +9,7 @@ description: Start a task from a published workflow and assign its work.
 
 # Creating tasks and product runs
 
-Creating a task starts its governing workflow run. You need the `createTask` and `startRun` capabilities and an available published workflow. An administrator can help if either permission or a suitable workflow is missing.
+Creating a task starts its governing workflow run. You need the `createTask` and `startRun` capabilities and an available published workflow. An administrator can help if either permission or a suitable workflow is missing. A project manager or deputy can add a task to [their own project](./projects.md#manager-rights) without these capabilities.
 
 ## Create a task
 

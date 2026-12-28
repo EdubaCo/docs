@@ -32,6 +32,31 @@ On the project page, use **Tasks**, **Product runs**, **Documents**, and **Histo
 
 You can pin or unpin a project from its card or project page. Pinning changes your navigation shortcut; it does not assign a task or change its workflow.
 
+## What a project manager may do {#manager-rights}
+
+The project manager and their deputies may do these on their own project, without a role that allows them:
+
+- change the project's target date, with **Edit project**;
+- add a task to the project;
+- change a task's due date and planned start, and cancel a task;
+- hand an open step over to somebody else, with a reason;
+- change who holds a place in a task;
+- [pause and resume](./task-detail.md#pause) the work.
+
+They cannot decide, check or approve a step that belongs to somebody else, and cannot give such a step, or a place in a task, to themselves. On other projects they may do only what their roles allow. The history records that they acted as project manager, and a role that denies an action takes it away here too.
+
+## The project's people {#people}
+
+The **Team** tab lists who is on the project, with their part (manager, deputy, member or viewer), how many steps each holds now and how many of those are late. People who worked on its tasks without a part are listed below them. The project's header names the manager; **New project** has a **Manager** field, filled with you.
+
+The manager, a deputy, or somebody whose role allows it can:
+
+- **Add people** in one part, and change a part;
+- remove somebody. If they hold open steps, Eduba asks who takes each one first;
+- **Change the manager**, choosing what the old manager stays as and whether their open steps move to the new one. This needs the manager or a role that allows it.
+
+On a task of the project, when somebody else holds the open step, the manager sees who holds it and when it is due, and can remind them, hand the step over, pause the work or cancel it.
+
 ## Assign and reopen work
 
 Where available and permitted, select tasks and use the bulk assignment action to set a responsible person and/or reviewer. The workflow determines which later steps use those assignments; see [Creating work](./creating-work.md).

@@ -83,6 +83,8 @@ tasks only in projects whose team the person is on. Denying it also stops people
 could pause a task for another reason, such as its creator. See
 [Pausing the work](./task-detail.md#pause).
 
+A project manager and their deputies hold some rights on their own project without any role: see [What a project manager may do](./projects.md#manager-rights). A deny rule for the same capability still wins, for example a role that denies **manageProject** also stops its holder from changing the people of a project they manage.
+
 ## The audit trail
 
 Every policy evaluation for a sensitive action is recorded as an immutable
