@@ -167,13 +167,17 @@ on a phone you see **Page 2 of 4** and a **Pages** button that opens the list.
 - The decision is on the last page, together with the note, files and signature
   the step asks for. If a page still has a problem when you send, that page
   opens.
+- Going to another page saves your draft. When you open the step again, also on
+  another device, you are on the page where you were. If that page is no longer
+  needed, the one before it opens.
 
 A page can depend on an earlier answer. When it is not needed, it is not in the
 list.
 
 ## Saving a draft {#draft}
 
-Select **Save draft** to finish the step later. The draft keeps the fields, the
+Select **Save draft** to finish the step later. A form with several pages is also
+saved each time you go to another page. The draft keeps the fields, the
 note and the answers of a linked form, even when some are missing.
 Open the step on your phone or another computer and you go on from there. Under
 the button you see when it was saved.
