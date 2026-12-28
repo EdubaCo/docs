@@ -40,6 +40,8 @@ vertical, per-step view with the actor and outcome where available —
 useful when you need to know why the task reached you in its current shape, and
 which step is *your turn*.
 
+When a workflow has phases, their names stand above the steps, with the current one marked.
+
 ## The tabs
 
 The body of the screen has four tabs:
