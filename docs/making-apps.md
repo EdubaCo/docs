@@ -26,7 +26,7 @@ You can change everything about a ready-made app, as with your own.
 
 Press **New app**. It has three steps.
 
-1. **Form.** Give the app a name, a sign and the letters its numbers start with, such as `LV`. Choose a published form, or make a new one. A form that asks for a file cannot be used yet.
+1. **Form.** Give the app a name, a sign and the letters its numbers start with, such as `LV`. Choose a published form, or make a new one.
 2. **After it is sent.** Choose what happens:
    - **Only collect the answers:** nobody has to decide.
    - **One approval** or **Two approvals:** choose the sender's manager, a role or a person.
@@ -49,6 +49,10 @@ Press **New app**. It has three steps.
 - **Pause** stops new requests. Open ones go on.
 - **Archive** ends the app for good. Its requests stay readable.
 - **Open in the designer** opens the workflow. To show how a request ended, set **Result** on each End step to Approved, Rejected or Done. If you change a ready-made workflow there, Eduba keeps your version.
+
+## People outside your company
+
+An app can also be open to customers and suppliers, who need no account. See [Apps for people outside](./public-apps.md).
 
 ## When nobody can take a step
 
