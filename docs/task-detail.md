@@ -287,7 +287,7 @@ time that was left. You can also cancel a paused task.
 These people can pause and resume a task:
 
 - the person who created it
-- the owner of its project
+- the project manager and their deputies
 - members of the project's team whose role has **Pause and resume work**
 - the head of a unit above the task's creator, responsible or reviewer
 - workflow admins and workspace administrators
