@@ -79,6 +79,16 @@ To ask everyone for approval, choose **Outcome** under **Approval** and tick wha
 
 A repeated subflow needs to know which row or person it is for. Press **Edit inputs** and set an input to **From the row**. A repeated step cannot have another repeated step in it, and work cannot be sent back into one.
 
+## Send documents by email {#email-deliver}
+
+**Send documents by email**, under **More**, emails the documents of the task to one address, for example a finished report to your customer. In the step you write the address, the subject and the message, and choose which documents to attach. A document that was formally issued goes at its issued revision, any other at its latest upload.
+
+The address is written in the step itself. No answer in a form can change it, so nobody who fills in the work can send your files elsewhere. For several people, use a mailing list address.
+
+**Needs an approval first** is on: a **Decision** step must come before this one on every path, or the workflow does not publish. The check cannot know which answer means yes, so put a **Branch** after the Decision and draw this step on the approved line. A repeated Decision does not count.
+
+The documents are read as the person who last completed a step, so that person must be allowed to open them. If the email cannot go, for example because the documents are too large or the server refuses the address, a task opens with the reason. **Retry** sends again, and **Abandon** ends the work. A sent step means that the mail server took the email, not that it was read.
+
 ## Use the same fields in several forms
 
 When several forms ask for the same fields, such as a supplier's details, keep them once as a **reusable group**.
