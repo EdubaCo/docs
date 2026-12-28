@@ -18,7 +18,7 @@ Your plan decides which AI features the workspace has, whoever provides the AI. 
 An authorized workspace administrator opens **Settings → AI assistant**, enables the assistant, chooses who provides AI, and saves:
 
 - **Eduba AI** needs no setup. It uses [AI credit](#ai-credit). If it cannot be selected, the platform operator has not set it up; see [App admin](./app-admin.md#ai-and-credit).
-- **Your own provider and key** uses a model you select and the settings that model needs. An Ollama configuration (your own model server) requires its base URL. Saved API keys are not shown again; leave a saved key field blank to keep it. You pay the provider directly, and Eduba does not measure or limit this use.
+- **Your own provider and key** uses a model you select and the settings that model needs. An Ollama configuration (your own model server) requires its base URL: a public `https` address. Addresses on a private network are refused. Ollama asks for no key, so limit who can reach the server. Saved API keys are not shown again; leave a saved key field blank to keep it. You pay the provider directly, and Eduba does not measure or limit this use.
 
 ### Where your text goes {#where-text-goes}
 
@@ -69,6 +69,8 @@ The run's record shows how many tokens the step used, and what it cost with Edub
 ## Rira, the chat assistant {#rira}
 
 Rira is in the app when the plan includes the chat assistant and AI is set up. Open it with the button beside **Help** in the top bar, type your question or request and press Enter (Shift+Enter starts a new line). Rira works with your own permissions and uses the workspace's AI credit. Check what it tells you.
+
+Before first use, Rira shows what it can read and which AI provider it goes to, and asks you to confirm. An administrator confirms once for the workspace, in Rira or in **Settings → AI**; then each person confirms once. Until both have, Rira reads and sends nothing. Comments and reasons written on tasks, the audit log and finance records that show bank account numbers are left out. You are asked again only if the provider changes or Rira can read a new kind of data.
 
 Ask how to do something in Eduba and Rira looks it up in this guide, in your language or else in English, and puts a link to the page under its answer. It reads only the pages you may open. If it cannot search the guide, it says so.
 
