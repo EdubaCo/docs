@@ -18,7 +18,7 @@ Your plan decides which AI features the workspace has, whoever provides the AI. 
 An authorized workspace administrator opens **Settings → AI assistant**, enables the assistant, chooses who provides AI, and saves:
 
 - **Eduba AI** needs no setup. It uses [AI credit](#ai-credit). If it cannot be selected, the platform operator has not set it up; see [App admin](./app-admin.md#ai-and-credit).
-- **Your own provider and key** uses a model you select and the settings that model needs. An Ollama configuration (your own model server) requires its base URL. Saved API keys are not shown again; leave a saved key field blank to keep it. You pay the provider directly, and Eduba does not measure or limit this use.
+- **Your own provider and key** uses a model you select and the settings that model needs. An Ollama configuration (your own model server) requires its base URL: a public `https` address. Addresses on a private network are refused. Ollama asks for no key, so limit who can reach the server. Saved API keys are not shown again; leave a saved key field blank to keep it. You pay the provider directly, and Eduba does not measure or limit this use.
 
 ### Where your text goes {#where-text-goes}
 
