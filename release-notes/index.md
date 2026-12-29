@@ -34,7 +34,7 @@ What changed in each release, newest first. The user menu shows the version you 
 - **Repeat a step for each row or person.** Draw the step once. Eduba opens one copy for each row of a list, or one for each person.
 
   ![Repeating a step in the designer](/img/release-notes/0.23.0/repeat-en.png)
-- **AI answer.** A step where AI reads earlier answers and gives answers of the types you choose. When AI cannot answer, the work goes to a person.
+- **AI answer.** A step where AI reads earlier answers and gives answers of the types you choose. Add a decision on **answered** to send the work to a person if AI cannot answer.
 
   ![Setting up an AI answer step](/img/release-notes/0.23.0/ai-answer-en.png)
 - **Send documents by email.** A workflow step emails the documents of a task to one address, by default only after an approval.
@@ -43,7 +43,7 @@ What changed in each release, newest first. The user menu shows the version you 
 - **Export and import workflows as a file**, to move them to another workspace or keep a copy.
 
   ![Importing workflows from a file](/img/release-notes/0.23.0/import-en.png)
-- **Work without a connection.** On a phone or tablet you can open your own steps and answer them without a signal. The answers are sent when you are connected again.
+- **Work without a connection.** Open Eduba on your phone or tablet while online to save up to 30 eligible steps. You can answer those steps offline. Eduba sends your answers automatically when the app is open and connected. On an iPhone, reopen Eduba when you reconnect.
 
   ![A step answered without a connection](/img/release-notes/0.23.0/offline-en.png)
 - **A project's team and manager.** The **Team** tab shows who is on the project and what each holds. The manager can hand steps over and pause the work without an extra role.
@@ -59,7 +59,7 @@ What changed in each release, newest first. The user menu shows the version you 
 - **Back up now.** A workspace administrator can ask for a backup and see the latest ones.
 
   ![The backup settings](/img/release-notes/0.23.0/backups-en.png)
-- **Test a workflow.** Save a walk through **Try it** as a test, and run the tests after you change the workflow.
+- **Test a workflow.** Walk through the workflow in **Try it**, then choose **Save as a test**. Run the tests after you change the workflow.
 - **Drafts follow you.** A saved draft of a step opens on your other devices too.
 
 ### Changed
