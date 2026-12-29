@@ -10,6 +10,81 @@ description: What changed in each Eduba release, newest first.
 
 What changed in each release, newest first. The user menu shows the version you are running, for example **Version 0.1.0+7e687a2b**: the number is the release, and the part after the plus sign identifies the exact build.
 
+## 0.23.0 {#v0-23-0}
+
+*29 December 2026.*
+
+### New
+
+- **Apps for people outside your company.** Open an app to customers and suppliers at an address of its own. They need no account, and can send a form, fetch files, or both. Choose who may open it: anyone with the link, anyone who signs in with an emailed code, or only the people on your list. **Comments**, **Issue report**, **Survey** and **File pickup** come ready made.
+
+  ![A page that people outside open](/img/release-notes/0.23.0/public-page-en.png)
+- **Lessons.** **Your first task** teaches the basics in eight short lessons on a practice task. Helpers answer the steps that are not yours, and nobody else sees it. Open it from **Help**. It replaces the old lessons.
+
+  ![A lesson beside the page](/img/release-notes/0.23.0/lesson-en.png)
+- **Rira does more.** It can tell you what is waiting for you, remember things you tell it, and send a problem report for you.
+
+  ![What Rira remembers about you](/img/release-notes/0.23.0/rira-en.png)
+- **Forms with several pages.** Split a long form into pages, and show a page only when it is needed.
+
+  ![A form with pages](/img/release-notes/0.23.0/form-pages-en.png)
+- **Reusable groups of fields.** Keep fields that many forms ask for in one place, and update the forms when the group changes.
+
+  ![A reusable group](/img/release-notes/0.23.0/reusable-groups-en.png)
+- **Repeat a step for each row or person.** Draw the step once. Eduba opens one copy for each row of a list, or one for each person.
+
+  ![Repeating a step in the designer](/img/release-notes/0.23.0/repeat-en.png)
+- **AI answer.** A step where AI reads earlier answers and gives answers of the types you choose. When AI cannot answer, the work goes to a person.
+
+  ![Setting up an AI answer step](/img/release-notes/0.23.0/ai-answer-en.png)
+- **Send documents by email.** A workflow step emails the documents of a task to one address, by default only after an approval.
+
+  ![The email step in the designer](/img/release-notes/0.23.0/email-step-en.png)
+- **Export and import workflows as a file**, to move them to another workspace or keep a copy.
+
+  ![Importing workflows from a file](/img/release-notes/0.23.0/import-en.png)
+- **Work without a connection.** On a phone or tablet you can open your own steps and answer them without a signal. The answers are sent when you are connected again.
+
+  ![A step answered without a connection](/img/release-notes/0.23.0/offline-en.png)
+- **A project's team and manager.** The **Team** tab shows who is on the project and what each holds. The manager can hand steps over and pause the work without an extra role.
+
+  ![The Team tab of a project](/img/release-notes/0.23.0/team-en.png)
+- **Change a task's due date** on the task page, with a reason. The people who hold its open steps are told.
+
+  ![Changing a due date](/img/release-notes/0.23.0/due-date-en.png)
+- **Phases on the task page.** A task shows the phases of its workflow and where it is now.
+
+  ![A task with phases](/img/release-notes/0.23.0/phases-en.png)
+- **Your own mail server.** A company can send its mail through its own server, and check it with a test mail.
+- **Back up now.** A workspace administrator can ask for a backup and see the latest ones.
+
+  ![The backup settings](/img/release-notes/0.23.0/backups-en.png)
+- **Test a workflow.** Save a walk through **Try it** as a test, and run the tests after you change the workflow.
+- **Drafts follow you.** A saved draft of a step opens on your other devices too.
+
+### Changed
+
+- **The designer** is easier to work in: name a step as you place it, connect a subflow's inputs by picking them, draw an empty subflow and choose it later, and give a step its own progress weight.
+- **Planned progress and delay** count working time, from your working calendar.
+- **Late and due-soon notices** reach the people on the step.
+- **The form that starts a request or a workflow** can take files, and a wrong file can be removed.
+- **Project history** shows changes to the project and to due dates.
+- A rejected request now shows why it was rejected.
+- Optional fields of a new task, project and step are under **Advanced**.
+
+### Fixed
+
+- Some AI steps failed with Anthropic models.
+- A database that stops answering no longer leaves requests or timed steps waiting for hours.
+
+### For administrators
+
+- **Rira asks first.** An administrator confirms once for the workspace, then each person confirms once. Until both have, Rira reads and sends nothing. Comments on tasks are not sent.
+- Eduba shows the address that AI text goes to. **Never use Eduba AI** keeps the workspace on your own provider.
+- A workspace's own Ollama server now needs a public `https` address. A private network address is refused.
+- Public apps need the **managePublicApps** permission, which workflow administrators have. Your plan limits how many can be open and how many requests they take.
+- Answering without a connection can be turned off in the security settings.
+
 ## 0.22.0 {#v0-22-0}
 
 *26 December 2026.*
