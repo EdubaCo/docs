@@ -16,6 +16,8 @@ Open the help panel (the `?` button) and choose **Lessons**, then **Your first t
 
 If your workspace has the AI assistants, **Ask Rira** on that line opens [Rira](../ai.md#rira), and in the lesson about building a workflow **Draft it with AI** starts the designer's assistant, which asks you questions and then drafts it with you. The lessons work the same without them.
 
+People who can start tasks also get the chapter **Start work for others**. You press **New task**, start a practice task for bolts and do its first step, then follow it in My Work under **All I follow** while a helper has it. Doing its first lesson again starts a new practice task and the chapter begins again.
+
 You can stop at any time and go on later from the same list, or do a lesson again. The lessons about starting tasks and building workflows are there only if you have permission for them, and the workflow of the last one is a draft that other designers can see. To remove your practice work, open the practice task and choose **Delete practice project**.
 
 ## Find and open your work
