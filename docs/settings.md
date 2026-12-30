@@ -46,6 +46,8 @@ Under **Security**, authorized administrators can configure password and session
 
 Under **Storage & backups**, an authorized administrator can configure supported object storage. **Database connector** manages a supported external PostgreSQL connection and requires `manageDbConnector`. Availability depends on the plan and workspace configuration. Back up before changing databases; follow the on-screen connection validation and resolve any error before relying on a new connector. See [Storage and database connectors](./storage-and-connectors.md).
 
+Under **Address**, an administrator can give the workspace [an address in your own domain](./own-address.md) beside its Eduba address.
+
 **Plan & usage** shows subscription limits and usage, and **Referral & credits** lets administrators share their workspace referral code and review earned credits; see [Plan, usage, and referral credits](./subscription-and-referrals.md). Eligible workspaces can configure an AI provider under **AI assistant**; see [AI assistant](./ai.md). Administrators with `manageArticles` can create and publish workspace knowledge articles in **Articles**; see [Workspace knowledge base articles](./workspace-articles.md). For inbound messages that could not be routed, **Email & inbox** provides retry and dismiss actions to authorized operators; see [Inbound email](./inbound-email.md).
 
 
