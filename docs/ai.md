@@ -20,6 +20,15 @@ An authorized workspace administrator opens **Settings → AI assistant**, enabl
 - **Eduba AI** needs no setup. It uses [AI credit](#ai-credit). If it cannot be selected, the platform operator has not set it up; see [App admin](./app-admin.md#ai-and-credit).
 - **Your own provider and key** uses a model you select and the settings that model needs. An Ollama configuration (your own model server) requires its base URL: a public `https` address. Addresses on a private network are refused. Ollama asks for no key, so limit who can reach the server. Saved API keys are not shown again; leave a saved key field blank to keep it. You pay the provider directly, and Eduba does not measure or limit this use.
 
+### Test the key {#test-connection}
+
+With your own provider, choose **Test connection** to check the key and the setup, before or after you save. Eduba sends one small request to the model with the values in the form, and tells you:
+
+- whether the provider accepted the key;
+- whether the setup works, and if not, what to check: the model, the endpoint, or the server's connection. The provider's own status and message are shown.
+
+A saved key does not have to be entered again. If you change the endpoint, enter the key again: a saved key is only sent to the endpoint it was saved with. The provider may charge a tiny amount for the request; it uses no Eduba AI credit.
+
 ### Where your text goes {#where-text-goes}
 
 A hosted model runs outside Eduba, so the text it works on leaves the server. Eduba names the address in each place that can send something: on an AI step in the designer, in the publish dialog with the list of those steps, and on a mailbox that AI sorts. The address follows the workspace's current model, so it changes when an administrator changes the model.
