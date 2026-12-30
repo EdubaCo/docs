@@ -18,6 +18,10 @@ You need no permission of your own to send a request: **Apps** shows only the ap
 2. Fill in the form. **Who sees it next** shows the way your request will take.
 3. Press **Send**. Your request gets a number, such as `LV-0012`.
 
+## Try it first
+
+In the help panel (the `?` button), **Lessons** has the chapter **Use an app**. You send a leave request with an app marked **Practice**, correct it once and decide on somebody else's. The app and its requests are there only for you, and your real leave does not change. **Delete practice project** removes them with the rest of your [practice work](./getting-started/your-first-task.md).
+
 ## Follow it
 
 **My requests** on the Apps page lists what you have sent. Open a request to read your answers, see who has it now, and write in **Discussion**.
