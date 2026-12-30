@@ -55,7 +55,7 @@ If a workspace has to be kept, for example for a court case, open it under **Wor
 
 **AI and credit** sets the model and key behind Eduba AI, used by eligible workspaces without their own model. Each workspace still enables AI in its own settings.
 
-1. Choose the model, enter its key and save.
+1. Choose the model and enter its key. Choose **Test connection** to check them with one small request, then save.
 2. Under **Prices**, enter what the supplier charges per million input and output tokens, and your markup. **Eduba AI stays off until prices are saved.** Changing the model or its endpoint clears the prices, so enter them again.
 
 If the supplier reports the cost of each reply, you can use that cost instead. The prices still apply when a reply has none.
