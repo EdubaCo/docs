@@ -12,6 +12,8 @@ This walkthrough assumes a task has been created and its workflow has reached a 
 
 ## Learn on practice work first
 
+After you first sign in, **Home** offers the lessons. **Start** opens the first one; **Not now** closes the offer for good, on every device. The lessons stay in the help panel.
+
 Open the help panel (the `?` button) and choose **Lessons**, then **Your first task**. You ask for steel for a small workshop and do your own steps on the real screens, while a guide beside the page says what to do next. The other steps are done by Tara and Sam: they are helpers played by Eduba, not people. No colleague sees the task, and starting the chapter again replaces the practice task and its files.
 
 If your workspace has the AI assistants, **Ask Rira** on that line opens [Rira](../ai.md#rira), and in the lesson about building a workflow **Draft it with AI** starts the designer's assistant, which asks you questions and then drafts it with you. The lessons work the same without them.
