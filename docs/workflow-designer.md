@@ -42,7 +42,7 @@ On a wide screen, the **Blocks** panel stands open beside the canvas. Press the 
 
 ## Blocks you will use first
 
-**Start** and **End** bound the path. **Decision** asks a person to choose an outcome; **Branch** routes using that outcome. **Parallel** and **Join** split and reunite work. **Assign team** fills a task's Responsible and Reviewer slots. **Notification** sends an alert, **Wait** pauses for a configured duration, and a **Subflow** reuses a published set of steps. AI advisory blocks can prepare information for a person to review.
+**Start** and **End** bound the path. **Decision** asks a person to choose an outcome; **Branch** routes using that outcome. **Parallel** and **Join** split and reunite work. A **Task** with a form can ask who does the later steps. **Notification** sends an alert, **Wait** pauses for a configured duration, and a **Subflow** reuses a published set of steps. AI advisory blocks can prepare information for a person to review.
 
 You can draw the path before a subflow exists. In the blocks panel, under **Subflows**, add an **Empty subflow**, then name and connect it like any step. Select it when you are ready, and use **Choose a subflow** or **Create a new one**. A new one opens as a draft, and becomes usable once you publish it. The step keeps its name, place and connections, and one **Undo** takes the link back. You can save a draft with an empty subflow in it, but you cannot publish it.
 
