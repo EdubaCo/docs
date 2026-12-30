@@ -19,6 +19,12 @@ Use **Quick peek** on a row to preview progress and the latest activity without 
 
 When a step is offered to several people, **Claim** makes it yours alone until you **Release** it; submitting a shared step claims it for you. Only the person who claimed a step can submit it or hand it to another member of its pool. If someone holds a step and does not move it, a workspace administrator can take it back or hand it to anyone, giving a reason. The task's **Activity** tab records each claim, release and handoff.
 
+## Pin tasks to the top
+
+To keep a task at the top of the list, open its row's actions menu and choose **Pin to top**; **Unpin** puts it back. You can pin up to five tasks, and they stay in the order you pinned them, above whatever order you sort by. Pins are yours alone and follow you to your other devices. A pin that has no open step left does not count towards the five. Grouped views show no pin actions.
+
+While you take a [lesson](./getting-started/your-first-task.md), its practice task is above your pins, marked **Lesson task**, and does not count towards the five.
+
 ## See what is coming to your team
 
 If you head a unit, **Team work** shows **Arriving this week**: how many steps will reach you or your team on each of the next five working days of the [working calendar](./settings.md#working-calendar). A step counts when the one before it is open and has a deadline in the next seven days, and is counted on that day. If that earlier step is late, it counts today.
